@@ -1,0 +1,156 @@
+name: Scheduled daily/weekly update
+
+on:
+  schedule:
+    - cron: "15 7 * * *"   # daily 06:00 UTC (change to "0 6 * * 5" for weekly)
+  workflow_dispatch:
+    inputs:
+      cadence:
+        description: "Update cadence"
+        type: choice
+        options: [daily, weekly]
+        default: daily
+
+concurrency:
+  group: research-update-${{ github.repository }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve repository names
+        run: |
+          MIRROR="${{ github.event.repository.name }}"
+          echo "MIRROR_REPO=$MIRROR" >> "$GITHUB_ENV"
+          echo "SOURCE_REPO=${MIRROR%-site}" >> "$GITHUB_ENV"
+          echo "FORGE_BASE_PATH=/${MIRROR}" >> "$GITHUB_ENV"
+          echo "FORGE_CADENCE=${{ github.event.inputs.cadence || 'daily' }}" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Clone private source repository (ARtoRiAs10)
+        env:
+          FORGE_SYNC_TOKEN: ${{ secrets.FORGE_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          git clone --depth 1 "https://x-access-token:${FORGE_SYNC_TOKEN}@github.com/ARtoRiAs10/${SOURCE_REPO}.git" source
+      - name: Install core engine and site
+        env:
+          FORGE_SYNC_TOKEN: ${{ secrets.FORGE_SYNC_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ "$SOURCE_REPO" = "research-forge-core" ]; then
+            CORE_DIR="$GITHUB_WORKSPACE/source"
+          else
+            git clone --depth 1 "https://x-access-token:${FORGE_SYNC_TOKEN}@github.com/ARtoRiAs10/research-forge-core.git" /tmp/core
+            CORE_DIR=/tmp/core
+          fi
+          echo "CORE_DIR=$CORE_DIR" >> "$GITHUB_ENV"
+          cd "$CORE_DIR"
+          uv sync --extra dev
+          cd site && npm install --no-audit --no-fund
+      - name: Restore cache and database
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            source/.cache/research-forge
+            source/data/forge.db
+          key: forge-update-${{ github.repository }}-${{ github.run_id }}
+          restore-keys: |
+            forge-update-${{ github.repository }}-
+      - name: Run scheduled update (online, incremental)
+        run: |
+          set -o pipefail
+          if [ "$SOURCE_REPO" = "research-forge-core" ]; then
+            cd "$GITHUB_WORKSPACE/source"
+            uv run research-forge update \
+              --domain ai-research \
+              --domains-dir examples/domains \
+              --cadence "$FORGE_CADENCE" \
+              --refresh \
+              --prototype-limit 2 \
+              --out "$GITHUB_WORKSPACE/_site" \
+              --base-path "$FORGE_BASE_PATH" | tee /tmp/update.log
+          else
+            cd "$CORE_DIR"
+            uv run research-forge update \
+              --domain-dir "$GITHUB_WORKSPACE/source" \
+              --cadence "$FORGE_CADENCE" \
+              --refresh \
+              --prototype-limit 2 \
+              --out "$GITHUB_WORKSPACE/_site" \
+              --base-path "$FORGE_BASE_PATH" | tee /tmp/update.log
+          fi
+      - name: Save cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            source/.cache/research-forge
+            source/data/forge.db
+          key: forge-update-${{ github.repository }}-${{ github.run_id }}
+      - name: Persist prototypes and status in private source repo
+        if: success()
+        run: |
+          set -euo pipefail
+          cd source
+          git config user.name "research-forge-bot"
+          git config user.email "research-forge-bot@users.noreply.github.com"
+          git add -A data/update_status.json 2>/dev/null || true
+          if [ -d prototypes ]; then
+            if [ "$SOURCE_REPO" = "research-forge-core" ]; then
+              git add -f prototypes 2>/dev/null || true
+            else
+              git add -A prototypes 2>/dev/null || true
+            fi
+          fi
+          if git diff --cached --quiet; then
+            echo "no source artefacts changed"
+          else
+            git commit -m "chore: scheduled update $(date -u +%F)"
+            git fetch origin master >/dev/null 2>&1 || true
+            git rebase origin/master >/dev/null 2>&1 || true
+            git push origin "HEAD:master"
+          fi
+      - name: Publish updated site to this mirror
+        if: success()
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='LICENSE' --exclude='CNAME' --exclude='README.md' --exclude='_site' --exclude='source' _site/ ./
+          rm -rf _site source
+          git config user.name "research-forge-bot"
+          git config user.email "research-forge-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "site output unchanged"
+          else
+            git commit -m "chore: scheduled research update $(date -u +%F)"
+            git fetch origin "${DEFAULT_BRANCH}" >/dev/null 2>&1 || true
+            git rebase "origin/${DEFAULT_BRANCH}" >/dev/null 2>&1 || true
+            git push origin "HEAD:${DEFAULT_BRANCH}"
+          fi
+      - name: Open issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.FORGE_SYNC_TOKEN }}
+        run: |
+          LOG=$(tail -c 3500 /tmp/update.log 2>/dev/null || echo "no update log captured")
+          gh issue create --repo "ARtoRiAs10/${SOURCE_REPO}" \
+            --title "Scheduled update failed: $(date -u +%F)" \
+            --body "The scheduled research-forge update failed in [run ${{ github.run_id }}](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}).
+
+          \`\`\`
+          $LOG
+          \`\`\`" || true
