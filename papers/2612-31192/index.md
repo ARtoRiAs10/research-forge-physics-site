@@ -1,0 +1,16 @@
+# Multiresolution normalizing flows and training critical slowing down
+
+- Paper: [2612.31192](https://arxiv.org/abs/2612.31192v1)
+- Authors: Antonin Portelli
+- Published: 2026-12-18 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Normalizing flows have emerged as a promising machine-learning technique to escape critical slowing down in lattice field theory. We show that the problem resurfaces in their training: in two-dimensional $φ^4$ theory, flows built from standard affine coupling layers learn the long-distance physics increasingly poorly as the correlation length grows, for a given training budget. We propose a new class of models, multiresolution flows, which generate the field scale by scale with the wavelet transform, learn the long-distance physics equally well at all correlation lengths with the same training budget, and, after reweighting, give exact results at correlation lengths above a thousand lattice spacings.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

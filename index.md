@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W52 · Papers: 25 · Prototypes: 5 · Topics: 9
+Week: 2026-W52 · Papers: 60 · Prototypes: 2 · Topics: 9
 
 ## Top picks
 
-- [1. Q-gen: A Parameterized Quantum Circuit Generator](/research-forge-physics-site/papers/2407-18697/index.md) — score 0.204
-- [2. A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics](/research-forge-physics-site/papers/0710-0317/index.md) — score 0.091
-- [3. Quantum Gibbs ensemble Monte Carlo](/research-forge-physics-site/papers/1408-5640/index.md) — score 0.082
-- [4. The Persistence of Memory in Ionic Conduction Probed by Nonlinear Optics](/research-forge-physics-site/papers/2110-06522/index.md) — score 0.077
-- [5. DiFfRG: A Discretisation Framework for functional Renormalisation Group flows](/research-forge-physics-site/papers/2412-13043/index.md) — score 0.077
+- [1. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.385
+- [2. SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits](/research-forge-physics-site/papers/2612-31147/index.md) — score 0.365
+- [3. Osculatory Depth and Contact Loci of Multiqubit States](/research-forge-physics-site/papers/2612-31066/index.md) — score 0.346
+- [4. The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](/research-forge-physics-site/papers/2612-31334/index.md) — score 0.337
+- [5. Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — score 0.336
 
 ## Pages
 

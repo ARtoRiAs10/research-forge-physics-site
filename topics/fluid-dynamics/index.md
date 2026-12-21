@@ -2,7 +2,8 @@
 
 Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
 
-- [A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics](/research-forge-physics-site/papers/0710-0317/index.md) — score 0.091
-- [Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering](/research-forge-physics-site/papers/2309-17345/index.md) — score 0.073
-- [Q-gen: A Parameterized Quantum Circuit Generator](/research-forge-physics-site/papers/2407-18697/index.md) — score 0.204
-- [DiFfRG: A Discretisation Framework for functional Renormalisation Group flows](/research-forge-physics-site/papers/2412-13043/index.md) — score 0.077
+- [Integrable structures from holomorphic Chern-Simons](/research-forge-physics-site/papers/2612-31189/index.md) — score 0.315
+- [The anatomy of the multipolar planetary nebula NGC 2440: a JWST/NIRCam imaging study](/research-forge-physics-site/papers/2612-31214/index.md) — score 0.283
+- [Higher-form dualities for 2+1-dimensional stochastic fluids](/research-forge-physics-site/papers/2612-31217/index.md) — score 0.306
+- [An Applicability Criterion for Relativistic Fluids: From Multipole Dynamics to Neutrino Decoupling](/research-forge-physics-site/papers/2612-31233/index.md) — score 0.294
+- [An analytic model of the vortex coronagraph](/research-forge-physics-site/papers/2612-31235/index.md) — score 0.300

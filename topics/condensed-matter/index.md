@@ -2,9 +2,11 @@
 
 Solid-state, strongly correlated systems, magnetism, superconductivity.
 
-- [Relativistic Lattice Boltzmann Model with Improved Dissipation](/research-forge-physics-site/papers/1301-3423/index.md) — score 0.056
-- [Optoelectronic Response of Type-I Weyl Semimetals TaAs and NbAs from First Principles](/research-forge-physics-site/papers/1907-04348/index.md) — score 0.048
-- [Dynamic modulation of phonon-assisted transitions in quantum defects in monolayer transition-metal dichalcogenide semiconductors](/research-forge-physics-site/papers/2007-14399/index.md) — score 0.038
-- [Extended Falicov-Kimball model: Hartree-Fock vs DMFT approach](/research-forge-physics-site/papers/2011-07493/index.md) — score 0.062
-- [The Persistence of Memory in Ionic Conduction Probed by Nonlinear Optics](/research-forge-physics-site/papers/2110-06522/index.md) — score 0.077
-- [Robust purely optical signatures of Floquet states in laser-dressed crystals](/research-forge-physics-site/papers/2501-17095/index.md) — score 0.057
+- [Boundary and gate dependence of the dephasing response in kicked Ising circuits](/research-forge-physics-site/papers/2612-31086/index.md) — score 0.276
+- [Measurement order and the minimum number of syndrome extraction rounds](/research-forge-physics-site/papers/2612-31101/index.md) — score 0.275
+- [Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding](/research-forge-physics-site/papers/2612-31149/index.md) — score 0.288
+- [Spinor measures and the geometry of odd moduli](/research-forge-physics-site/papers/2612-31187/index.md) — score 0.309
+- [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](/research-forge-physics-site/papers/2612-31291/index.md) — score 0.286
+- [An exact solution to the three-dimensional Ising model: the arithmetic construction](/research-forge-physics-site/papers/2612-31314/index.md) — score 0.322
+- [Flexible quantum error correction in silicon](/research-forge-physics-site/papers/2612-31343/index.md) — score 0.302
+- [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](/research-forge-physics-site/papers/2612-31347/index.md) — score 0.312

@@ -5,117 +5,162 @@
       "id": "quantum-computing-simulation",
       "name": "Quantum Computing & Simulation",
       "description": "Quantum circuits, algorithms, open quantum systems, quantum simulation.",
-      "count": 6,
+      "count": 11,
       "paper_ids": [
-        "1110.2998",
-        "1412.7161",
-        "2007.14399",
-        "2407.11754",
-        "2407.18697",
-        "quant-ph/0702069"
+        "2612.31066",
+        "2612.31076",
+        "2612.31086",
+        "2612.31101",
+        "2612.31116",
+        "2612.31134",
+        "2612.31149",
+        "2612.31319",
+        "2612.31343",
+        "2612.31347",
+        "2612.31349"
       ]
     },
     {
       "id": "condensed-matter",
       "name": "Condensed Matter",
       "description": "Solid-state, strongly correlated systems, magnetism, superconductivity.",
-      "count": 6,
+      "count": 8,
       "paper_ids": [
-        "1301.3423",
-        "1907.04348",
-        "2007.14399",
-        "2011.07493",
-        "2110.06522",
-        "2501.17095"
+        "2612.31086",
+        "2612.31101",
+        "2612.31149",
+        "2612.31187",
+        "2612.31291",
+        "2612.31314",
+        "2612.31343",
+        "2612.31347"
       ]
     },
     {
       "id": "fluid-dynamics",
       "name": "Fluid Dynamics",
       "description": "Navier-Stokes, turbulence, multiphase flow, plasma fluid models.",
-      "count": 4,
+      "count": 5,
       "paper_ids": [
-        "0710.0317",
-        "2309.17345",
-        "2407.18697",
-        "2412.13043"
+        "2612.31189",
+        "2612.31214",
+        "2612.31217",
+        "2612.31233",
+        "2612.31235"
       ]
     },
     {
       "id": "plasma-fusion",
       "name": "Plasma & Fusion",
       "description": "Plasma physics, fusion confinement, kinetic and MHD models.",
-      "count": 4,
+      "count": 7,
       "paper_ids": [
-        "0710.0317",
-        "1301.3423",
-        "2110.06522",
-        "hep-th/0011065"
+        "2612.31044",
+        "2612.31217",
+        "2612.31229",
+        "2612.31233",
+        "2612.31269",
+        "2612.31282",
+        "2612.31353"
       ]
     },
     {
       "id": "computational-methods",
       "name": "Computational Methods",
       "description": "Numerical algorithms, PDE solvers, monte carlo, ML for simulation.",
-      "count": 5,
+      "count": 13,
       "paper_ids": [
-        "1408.5640",
-        "2309.17345",
-        "2407.18697",
-        "2412.05994",
-        "2412.13043"
+        "2612.31043",
+        "2612.31044",
+        "2612.31050",
+        "2612.31086",
+        "2612.31213",
+        "2612.31235",
+        "2612.31250",
+        "2612.31269",
+        "2612.31274",
+        "2612.31305",
+        "2612.31330",
+        "2612.31347",
+        "2612.31351"
       ]
     },
     {
       "id": "astrophysics",
       "name": "Astrophysics",
       "description": "Cosmology, galaxies, gravitational dynamics, compact objects.",
-      "count": 2,
+      "count": 12,
       "paper_ids": [
-        "1709.05931",
-        "2307.10881"
+        "2612.31043",
+        "2612.31044",
+        "2612.31050",
+        "2612.31147",
+        "2612.31197",
+        "2612.31214",
+        "2612.31235",
+        "2612.31250",
+        "2612.31257",
+        "2612.31325",
+        "2612.31351",
+        "2612.31355"
       ]
     },
     {
       "id": "statistical-mechanics",
       "name": "Statistical Mechanics",
       "description": "Ising models, phase transitions, entropy, non-equilibrium.",
-      "count": 6,
+      "count": 15,
       "paper_ids": [
-        "1208.4710",
-        "1709.05931",
-        "2007.14399",
-        "2110.06522",
-        "2412.05994",
-        "2501.17095"
+        "2612.31043",
+        "2612.31064",
+        "2612.31086",
+        "2612.31134",
+        "2612.31184",
+        "2612.31208",
+        "2612.31213",
+        "2612.31234",
+        "2612.31269",
+        "2612.31282",
+        "2612.31305",
+        "2612.31314",
+        "2612.31332",
+        "2612.31343",
+        "2612.31354"
       ]
     },
     {
       "id": "physics-informed-ml",
       "name": "Physics-Informed ML",
       "description": "PINNs, neural operators, symmetry-preserving and conservation-aware ML.",
-      "count": 5,
+      "count": 11,
       "paper_ids": [
-        "2209.11744",
-        "2309.17345",
-        "2412.05994",
-        "2412.13043",
-        "hep-th/0407100"
+        "2612.31091",
+        "2612.31208",
+        "2612.31217",
+        "2612.31235",
+        "2612.31247",
+        "2612.31305",
+        "2612.31317",
+        "2612.31334",
+        "2612.31340",
+        "2612.31353",
+        "2612.31354"
       ]
     },
     {
       "id": "optics-photonics",
       "name": "Optics & Photonics",
       "description": "Electromagnetics, photonics, optical cavities, imaging.",
-      "count": 7,
+      "count": 8,
       "paper_ids": [
-        "0910.3375",
-        "0912.4837",
-        "1907.04348",
-        "2007.14399",
-        "2110.06522",
-        "2405.05975",
-        "2501.17095"
+        "2612.31044",
+        "2612.31104",
+        "2612.31153",
+        "2612.31274",
+        "2612.31282",
+        "2612.31291",
+        "2612.31332",
+        "2612.31354"
       ]
     }
   ]

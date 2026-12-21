@@ -2,5 +2,4 @@
 
 Related repositories linked from screened papers.
 
-
-_No repositories found in this run._
+- [https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings](https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings) — from [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md)

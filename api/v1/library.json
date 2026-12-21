@@ -4,11 +4,7 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 2
-      },
-      {
-        "name": "This",
-        "count": 1
+        "count": 10
       }
     ],
     "tools": [

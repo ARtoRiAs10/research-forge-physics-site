@@ -6,90 +6,113 @@
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-21",
       "paper_ids": [
-        "2407.18697",
-        "0710.0317",
-        "1408.5640",
-        "2110.06522",
-        "2412.13043",
-        "hep-th/0011065",
-        "2309.17345",
-        "2412.05994",
-        "1709.05931",
-        "2011.07493",
-        "0912.4837",
-        "1208.4710",
-        "2501.17095",
-        "1301.3423",
-        "2307.10881",
-        "2209.11744",
-        "1907.04348",
-        "1110.2998",
-        "0910.3375",
-        "2405.05975",
-        "quant-ph/0702069",
-        "2007.14399",
-        "hep-th/0407100",
-        "2407.11754",
-        "1412.7161"
+        "2612.31208",
+        "2612.31147",
+        "2612.31066",
+        "2612.31334",
+        "2612.31234",
+        "2612.31282",
+        "2612.31319",
+        "2612.31353",
+        "2612.31314",
+        "2612.31076",
+        "2612.31317",
+        "2612.31330",
+        "2612.31153",
+        "2612.31189",
+        "2612.31347",
+        "2612.31064",
+        "2612.31044",
+        "2612.31187",
+        "2612.31229",
+        "2612.31217",
+        "2612.31043",
+        "2612.31091",
+        "2612.31343",
+        "2612.31247",
+        "2612.31235",
+        "2612.31340",
+        "2612.31250",
+        "2612.31213",
+        "2612.31233",
+        "2612.31269",
+        "2612.31349",
+        "2612.31184",
+        "2612.31149",
+        "2612.31351",
+        "2612.31291",
+        "2612.31134",
+        "2612.31354",
+        "2612.31325",
+        "2612.31214",
+        "2612.31355",
+        "2612.31332",
+        "2612.31197",
+        "2612.31305",
+        "2612.31257",
+        "2612.31116",
+        "2612.31274",
+        "2612.31050",
+        "2612.31086",
+        "2612.31104",
+        "2612.31101"
       ],
       "top_picks": [
         {
-          "paper_id": "2407.18697",
+          "paper_id": "2612.31208",
           "rank": 1,
-          "title": "Q-gen: A Parameterized Quantum Circuit Generator",
-          "score": 0.204151,
+          "title": "Complete D3-brane actions at order $(α')^2$",
+          "score": 0.384731,
           "topics": [
-            "quantum-computing-simulation",
-            "computational-methods",
-            "fluid-dynamics"
+            "physics-informed-ml",
+            "statistical-mechanics"
           ],
-          "one_line": "We kickstart the first step in this direction by introducing Q-gen, a high-level, parameterized quantum circuit generator incorporating 15 realistic quantum algorithms."
+          "one_line": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields."
         },
         {
-          "paper_id": "0710.0317",
+          "paper_id": "2612.31147",
           "rank": 2,
-          "title": "A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics",
-          "score": 0.090915,
+          "title": "SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits",
+          "score": 0.365135,
           "topics": [
-            "fluid-dynamics",
-            "plasma-fusion"
+            "astrophysics"
           ],
-          "one_line": "[2007] that appeared in Proceedings of the National Academy of Sciences in 2007 (doi: 10.1073/pnas.0611677104), with an electronic supplement at URL http://www.pnas.org/cgi/content/full/0611677104/DC1"
+          "one_line": "We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program."
         },
         {
-          "paper_id": "1408.5640",
+          "paper_id": "2612.31066",
           "rank": 3,
-          "title": "Quantum Gibbs ensemble Monte Carlo",
-          "score": 0.082161,
+          "title": "Osculatory Depth and Contact Loci of Multiqubit States",
+          "score": 0.345516,
           "topics": [
-            "computational-methods"
+            "quantum-computing-simulation"
           ],
-          "one_line": "This is demonstrated by an illustrative application to the gas-superfluid transition of $^4$He in two dimensions."
+          "one_line": "We refine this invariant by higher contact loci, obtained from the successive jet equations of the hyperplane section and encoding the separable points where a prescribed contact order is achieved."
         }
       ],
       "rising_topics": [
         {
-          "topic": "optics-photonics",
-          "count": 7
-        },
-        {
-          "topic": "quantum-computing-simulation",
-          "count": 6
-        },
-        {
-          "topic": "condensed-matter",
-          "count": 6
-        },
-        {
           "topic": "statistical-mechanics",
-          "count": 6
+          "count": 15
         },
         {
           "topic": "computational-methods",
-          "count": 5
+          "count": 13
+        },
+        {
+          "topic": "astrophysics",
+          "count": 12
+        },
+        {
+          "topic": "physics-informed-ml",
+          "count": 11
+        },
+        {
+          "topic": "quantum-computing-simulation",
+          "count": 11
         }
       ],
-      "text": "Weekly Letter 2026-W52: 25 papers ranked. Top picks: #1 Q-gen: A Parameterized Quantum Circuit Generator; #2 A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics; #3 Quantum Gibbs ensemble Monte Carlo. Active topics: optics-photonics (7), quantum-computing-simulation (6), condensed-matter (6), statistical-mechanics (6), computational-methods (5).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Complete D3-brane actions at order $(α')^2$; #2 SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits; #3 Osculatory Depth and Contact Loci of Multiqubit States. Active topics: statistical-mechanics (15), computational-methods (13), astrophysics (12), physics-informed-ml (11), quantum-computing-simulation (11).",
       "issue_number": 1
     }
   ]

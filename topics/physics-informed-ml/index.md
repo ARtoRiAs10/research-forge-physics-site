@@ -2,8 +2,14 @@
 
 PINNs, neural operators, symmetry-preserving and conservation-aware ML.
 
-- [Thermodynamics of a quantum ring modified by Lorentz violation](/research-forge-physics-site/papers/2209-11744/index.md) — score 0.049
-- [Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering](/research-forge-physics-site/papers/2309-17345/index.md) — score 0.073
-- [PIG: Physics-Informed Gaussians as Adaptive Parametric Mesh Representations](/research-forge-physics-site/papers/2412-05994/index.md) — score 0.068
-- [DiFfRG: A Discretisation Framework for functional Renormalisation Group flows](/research-forge-physics-site/papers/2412-13043/index.md) — score 0.077
-- [Quartic anharmonic many-body oscillator](/research-forge-physics-site/papers/hep-th-0407100/index.md) — score 0.037
+- [Zeta annihilation operator on phase space and the Riemann zeros](/research-forge-physics-site/papers/2612-31091/index.md) — score 0.302
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.385
+- [Higher-form dualities for 2+1-dimensional stochastic fluids](/research-forge-physics-site/papers/2612-31217/index.md) — score 0.306
+- [An analytic model of the vortex coronagraph](/research-forge-physics-site/papers/2612-31235/index.md) — score 0.300
+- [Radiative memory from light-front constraints in phase space](/research-forge-physics-site/papers/2612-31247/index.md) — score 0.302
+- [Spectral chaos in discrete classical systems](/research-forge-physics-site/papers/2612-31305/index.md) — score 0.280
+- [Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM](/research-forge-physics-site/papers/2612-31317/index.md) — score 0.321
+- [The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](/research-forge-physics-site/papers/2612-31334/index.md) — score 0.337
+- [Massive amplitude relations in type IIB superstring theory](/research-forge-physics-site/papers/2612-31340/index.md) — score 0.299
+- [The generalized Landau paradigm for quasi-local algebras](/research-forge-physics-site/papers/2612-31353/index.md) — score 0.333
+- [Bypassing slow metastable relaxation by shaping quantum fluctuations](/research-forge-physics-site/papers/2612-31354/index.md) — score 0.285
