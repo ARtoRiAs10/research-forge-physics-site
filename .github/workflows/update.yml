@@ -126,12 +126,14 @@ jobs:
         if: success()
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          FORGE_SYNC_TOKEN: ${{ secrets.FORGE_SYNC_TOKEN }}
         run: |
           set -euo pipefail
           rsync -a --delete --exclude='.git' --exclude='.github' --exclude='LICENSE' --exclude='CNAME' --exclude='README.md' --exclude='_site' --exclude='source' _site/ ./
           rm -rf _site source
           git config user.name "research-forge-bot"
           git config user.email "research-forge-bot@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${FORGE_SYNC_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git add -A
           if git diff --cached --quiet; then
             echo "site output unchanged"
