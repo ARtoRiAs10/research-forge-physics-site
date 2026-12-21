@@ -1,0 +1,26 @@
+{
+  "name": "Research Forge — Physics",
+  "domain": "physics",
+  "description": "Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.",
+  "updated": "2026-12-21",
+  "build": "2026-12-21T10:36:22.653971+00:00",
+  "counts": {
+    "papers": 25,
+    "topics": 9,
+    "prototypes": 5,
+    "issues": 1,
+    "repos": 0
+  },
+  "endpoints": {
+    "papers": "/research-forge-physics-site/api/v1/papers.json",
+    "topics": "/research-forge-physics-site/api/v1/topics.json",
+    "prototypes": "/research-forge-physics-site/api/v1/prototypes.json",
+    "issues": "/research-forge-physics-site/api/v1/issues.json",
+    "search": "/research-forge-physics-site/api/v1/search.json",
+    "library": "/research-forge-physics-site/api/v1/library.json"
+  },
+  "llms": "/research-forge-physics-site/llms.txt",
+  "rss": "/research-forge-physics-site/feed.xml",
+  "sitemap": "/research-forge-physics-site/sitemap.xml",
+  "markdown_convention": "Append index.md to any page route for the Markdown twin."
+}

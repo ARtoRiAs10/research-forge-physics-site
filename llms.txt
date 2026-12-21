@@ -1,0 +1,59 @@
+# Research Forge — Physics
+
+> Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
+
+Weekly screened research for the Physics domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-physics-site/api/v1/index.json`.
+
+Counts: 25 papers, 9 topics, 5 prototypes, 0 repositories, 1 issue(s).
+
+## This week
+
+- [Weekly Letter — 2026-W52](/research-forge-physics-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 25 papers ranked. Top picks: #1 Q-gen: A Parameterized Quantum Circuit Generator; #2 A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics; #3 Quantum Gibbs ensemble Monte Carlo. Active topics: optics-photonics (7), quantum-computing-simulation (6), condensed-matter (6), statistical-mechanics (6), computational-methods (5).
+
+## Topics
+
+- [Quantum Computing & Simulation](/research-forge-physics-site/topics/quantum-computing-simulation/index.md): 6 papers. Quantum circuits, algorithms, open quantum systems, quantum simulation.
+- [Condensed Matter](/research-forge-physics-site/topics/condensed-matter/index.md): 6 papers. Solid-state, strongly correlated systems, magnetism, superconductivity.
+- [Fluid Dynamics](/research-forge-physics-site/topics/fluid-dynamics/index.md): 4 papers. Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
+- [Plasma & Fusion](/research-forge-physics-site/topics/plasma-fusion/index.md): 4 papers. Plasma physics, fusion confinement, kinetic and MHD models.
+- [Computational Methods](/research-forge-physics-site/topics/computational-methods/index.md): 5 papers. Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
+- [Astrophysics](/research-forge-physics-site/topics/astrophysics/index.md): 2 papers. Cosmology, galaxies, gravitational dynamics, compact objects.
+- [Statistical Mechanics](/research-forge-physics-site/topics/statistical-mechanics/index.md): 6 papers. Ising models, phase transitions, entropy, non-equilibrium.
+- [Physics-Informed ML](/research-forge-physics-site/topics/physics-informed-ml/index.md): 5 papers. PINNs, neural operators, symmetry-preserving and conservation-aware ML.
+- [Optics & Photonics](/research-forge-physics-site/topics/optics-photonics/index.md): 7 papers. Electromagnetics, photonics, optical cavities, imaging.
+
+## Top papers
+
+- [Q-gen: A Parameterized Quantum Circuit Generator](/research-forge-physics-site/papers/2407-18697/index.md) — score 0.204, 0 citations
+- [A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics](/research-forge-physics-site/papers/0710-0317/index.md) — score 0.091, 0 citations
+- [Quantum Gibbs ensemble Monte Carlo](/research-forge-physics-site/papers/1408-5640/index.md) — score 0.082, 0 citations
+- [The Persistence of Memory in Ionic Conduction Probed by Nonlinear Optics](/research-forge-physics-site/papers/2110-06522/index.md) — score 0.077, 0 citations
+- [DiFfRG: A Discretisation Framework for functional Renormalisation Group flows](/research-forge-physics-site/papers/2412-13043/index.md) — score 0.077, 0 citations
+
+## Prototypes
+
+- [Q-gen: A Parameterized Quantum Circuit Generator](/research-forge-physics-site/prototypes/2407-18697/index.md): template `quantum_circuit`, status not_attempted
+- [A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics](/research-forge-physics-site/prototypes/0710-0317/index.md): template `schrodinger_solver`, status not_attempted
+- [Quantum Gibbs ensemble Monte Carlo](/research-forge-physics-site/prototypes/1408-5640/index.md): template `ising_mc`, status not_attempted
+- [Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering](/research-forge-physics-site/prototypes/2309-17345/index.md): template `pinn_pde`, status not_attempted
+- [A Circular Restricted n-body Problem](/research-forge-physics-site/prototypes/2307-10881/index.md): template `nbody_integrator`, status not_attempted
+
+## Pages
+
+- [Papers](/research-forge-physics-site/research-forge-physics-site/papers/index.md)
+- [Topics](/research-forge-physics-site/research-forge-physics-site/topics/index.md)
+- [Radar](/research-forge-physics-site/research-forge-physics-site/radar/index.md)
+- [Prototypes](/research-forge-physics-site/research-forge-physics-site/prototypes/index.md)
+- [Library](/research-forge-physics-site/research-forge-physics-site/library/index.md)
+- [Weekly Letter](/research-forge-physics-site/research-forge-physics-site/issues/index.md)
+- [About](/research-forge-physics-site/research-forge-physics-site/about/index.md)
+
+## Data
+
+- [API index](/research-forge-physics-site/research-forge-physics-site/api/v1/index.json)
+- [Papers JSON](/research-forge-physics-site/research-forge-physics-site/api/v1/papers.json)
+- [Topics JSON](/research-forge-physics-site/research-forge-physics-site/api/v1/topics.json)
+- [Prototypes JSON](/research-forge-physics-site/research-forge-physics-site/api/v1/prototypes.json)
+- [Search index](/research-forge-physics-site/research-forge-physics-site/api/v1/search.json)
+- [RSS](/research-forge-physics-site/research-forge-physics-site/feed.xml)
+- [Sitemap](/research-forge-physics-site/research-forge-physics-site/sitemap.xml)

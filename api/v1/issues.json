@@ -1,0 +1,96 @@
+{
+  "domain": "physics",
+  "issues": [
+    {
+      "week": "2026-W52",
+      "title": "Weekly Letter — 2026-W52",
+      "date": "2026-12-21",
+      "paper_ids": [
+        "2407.18697",
+        "0710.0317",
+        "1408.5640",
+        "2110.06522",
+        "2412.13043",
+        "hep-th/0011065",
+        "2309.17345",
+        "2412.05994",
+        "1709.05931",
+        "2011.07493",
+        "0912.4837",
+        "1208.4710",
+        "2501.17095",
+        "1301.3423",
+        "2307.10881",
+        "2209.11744",
+        "1907.04348",
+        "1110.2998",
+        "0910.3375",
+        "2405.05975",
+        "quant-ph/0702069",
+        "2007.14399",
+        "hep-th/0407100",
+        "2407.11754",
+        "1412.7161"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2407.18697",
+          "rank": 1,
+          "title": "Q-gen: A Parameterized Quantum Circuit Generator",
+          "score": 0.204151,
+          "topics": [
+            "quantum-computing-simulation",
+            "computational-methods",
+            "fluid-dynamics"
+          ],
+          "one_line": "We kickstart the first step in this direction by introducing Q-gen, a high-level, parameterized quantum circuit generator incorporating 15 realistic quantum algorithms."
+        },
+        {
+          "paper_id": "0710.0317",
+          "rank": 2,
+          "title": "A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics",
+          "score": 0.090915,
+          "topics": [
+            "fluid-dynamics",
+            "plasma-fusion"
+          ],
+          "one_line": "[2007] that appeared in Proceedings of the National Academy of Sciences in 2007 (doi: 10.1073/pnas.0611677104), with an electronic supplement at URL http://www.pnas.org/cgi/content/full/0611677104/DC1"
+        },
+        {
+          "paper_id": "1408.5640",
+          "rank": 3,
+          "title": "Quantum Gibbs ensemble Monte Carlo",
+          "score": 0.082161,
+          "topics": [
+            "computational-methods"
+          ],
+          "one_line": "This is demonstrated by an illustrative application to the gas-superfluid transition of $^4$He in two dimensions."
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "optics-photonics",
+          "count": 7
+        },
+        {
+          "topic": "quantum-computing-simulation",
+          "count": 6
+        },
+        {
+          "topic": "condensed-matter",
+          "count": 6
+        },
+        {
+          "topic": "statistical-mechanics",
+          "count": 6
+        },
+        {
+          "topic": "computational-methods",
+          "count": 5
+        }
+      ],
+      "text": "Weekly Letter 2026-W52: 25 papers ranked. Top picks: #1 Q-gen: A Parameterized Quantum Circuit Generator; #2 A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics; #3 Quantum Gibbs ensemble Monte Carlo. Active topics: optics-photonics (7), quantum-computing-simulation (6), condensed-matter (6), statistical-mechanics (6), computational-methods (5).",
+      "issue_number": 1
+    }
+  ]
+}

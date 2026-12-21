@@ -1,0 +1,379 @@
+{
+  "domain": "physics",
+  "papers": [
+    {
+      "id": "2407.18697",
+      "title": "Q-gen: A Parameterized Quantum Circuit Generator",
+      "url": "/research-forge-physics-site/papers/2407-18697/",
+      "topics": [
+        "quantum-computing-simulation",
+        "computational-methods",
+        "fluid-dynamics"
+      ],
+      "abstract": "Unlike most classical algorithms that take an input and give the solution directly as an output, quantum algorithms produce a quantum circuit that works as an indirect solution to computationally hard problems. In the full quantum computing workflow, most data processing remains in the classical domain except for running the quantum circuit in the quantum processor. This leaves massive opportuniti",
+      "score": 0.204151,
+      "citations": 0
+    },
+    {
+      "id": "0710.0317",
+      "title": "A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics",
+      "url": "/research-forge-physics-site/papers/0710-0317/",
+      "topics": [
+        "fluid-dynamics",
+        "plasma-fusion"
+      ],
+      "abstract": "Validation is often defined as the process of determining the degree to which a model is an accurate representation of the real world from the perspective of its intended uses. Validation is crucial as industries and governments depend increasingly on predictions by computer models to justify their decisions. In this article, we survey the model validation literature and propose to formulate valid",
+      "score": 0.090915,
+      "citations": 0
+    },
+    {
+      "id": "1408.5640",
+      "title": "Quantum Gibbs ensemble Monte Carlo",
+      "url": "/research-forge-physics-site/papers/1408-5640/",
+      "topics": [
+        "computational-methods"
+      ],
+      "abstract": "We present a path integral Monte Carlo method which is the full quantum analogue of the Gibbs ensemble Monte Carlo method of Panagiotopoulos to study the gas-liquid coexistence line of a classical fluid. Unlike previous extensions of Gibbs ensemble Monte Carlo to include quantum effects, our scheme is viable even for systems with strong quantum delocalization in the degenerate regime of temperatur",
+      "score": 0.082161,
+      "citations": 0
+    },
+    {
+      "id": "2110.06522",
+      "title": "The Persistence of Memory in Ionic Conduction Probed by Nonlinear Optics",
+      "url": "/research-forge-physics-site/papers/2110-06522/",
+      "topics": [
+        "optics-photonics",
+        "plasma-fusion",
+        "condensed-matter",
+        "statistical-mechanics"
+      ],
+      "abstract": "Predicting practical rates of ion transport from atomistic descriptors enables the rational design of materials, devices, and processes, which is especially critical to developing low-carbon energy technologies such as rechargeable batteries. The correlated mechanisms of ionic conduction, variation of conductivity with timescale and confinement, and ambiguity in the vibrational origin of translati",
+      "score": 0.077047,
+      "citations": 0
+    },
+    {
+      "id": "2412.13043",
+      "title": "DiFfRG: A Discretisation Framework for functional Renormalisation Group flows",
+      "url": "/research-forge-physics-site/papers/2412-13043/",
+      "topics": [
+        "fluid-dynamics",
+        "physics-informed-ml",
+        "computational-methods"
+      ],
+      "abstract": "We introduce DiFfRG (Discretisation Framework for functional Renormalisation Group flows), a comprehensive computational C++ framework for solving functional Renormalisation Group flows in very general truncation schemes. Its central features are threefold: Firstly, the use of Finite Element Methods (FEM) for efficient, easy to set up and quantitatively reliable computations of field dependences. ",
+      "score": 0.07661,
+      "citations": 0
+    },
+    {
+      "id": "hep-th/0011065",
+      "title": "Strings from Logic",
+      "url": "/research-forge-physics-site/papers/hep-th-0011065/",
+      "topics": [
+        "plasma-fusion"
+      ],
+      "abstract": "What are strings made of? The possibility is discussed that strings are purely mathematical objects, made of logical axioms. More precisely, proofs in simple logical calculi are represented by graphs that can be interpreted as the Feynman diagrams of certain large-N field theories. Each vertex represents an axiom. Strings arise, because these large-N theories are dual to string theories. These ``l",
+      "score": 0.075804,
+      "citations": 0
+    },
+    {
+      "id": "2309.17345",
+      "title": "Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering",
+      "url": "/research-forge-physics-site/papers/2309-17345/",
+      "topics": [
+        "physics-informed-ml",
+        "computational-methods",
+        "fluid-dynamics"
+      ],
+      "abstract": "Physics-Informed machine learning models have recently emerged with some interesting and unique features that can be applied to reservoir engineering. In particular, physics-informed neural networks (PINN) leverage the fact that neural networks are a type of universal function approximators that can embed the knowledge of any physical laws that govern a given data-set in the learning process, and ",
+      "score": 0.072713,
+      "citations": 0
+    },
+    {
+      "id": "2412.05994",
+      "title": "PIG: Physics-Informed Gaussians as Adaptive Parametric Mesh Representations",
+      "url": "/research-forge-physics-site/papers/2412-05994/",
+      "topics": [
+        "physics-informed-ml",
+        "computational-methods",
+        "statistical-mechanics"
+      ],
+      "abstract": "The numerical approximation of partial differential equations (PDEs) using neural networks has seen significant advancements through Physics-Informed Neural Networks (PINNs). Despite their straightforward optimization framework and flexibility in implementing various PDEs, PINNs often suffer from limited accuracy due to the spectral bias of Multi-Layer Perceptrons (MLPs), which struggle to effecti",
+      "score": 0.067798,
+      "citations": 0
+    },
+    {
+      "id": "1709.05931",
+      "title": "The use of $μ$-Bose gas model for effective modeling of dark matter",
+      "url": "/research-forge-physics-site/papers/1709-05931/",
+      "topics": [
+        "statistical-mechanics",
+        "astrophysics"
+      ],
+      "abstract": "For the recently introduced $μ$-deformed analog of Bose gas model ($μ$-Bose gas model), its thermodynamical aspects e.g. total number of particles and the partition function are certain functions of the parameter $μ$. This basic $μ$-dependence of thermodynamics of the $μ$-Bose gas arises through the so-called $μ$-calculus, an alternative to the known $q$-calculus (Jackson derivative, etc.), so we ",
+      "score": 0.06292,
+      "citations": 0
+    },
+    {
+      "id": "2011.07493",
+      "title": "Extended Falicov-Kimball model: Hartree-Fock vs DMFT approach",
+      "url": "/research-forge-physics-site/papers/2011-07493/",
+      "topics": [
+        "condensed-matter"
+      ],
+      "abstract": "In this work, we study the extended Falicov-Kimball model at half-filling within the Hartree-Fock approach (HFA) (for various crystal lattices) and compare the results obtained with the rigorous ones derived within the dynamical mean field theory (DMFT). The model describes a system, where electrons with spin-$\\downarrow$ are itinerant (with hopping amplitude $t$), whereas those with spin-$\\uparro",
+      "score": 0.061742,
+      "citations": 0
+    },
+    {
+      "id": "0912.4837",
+      "title": "More studies on Metamaterials Mimicking de Sitter space",
+      "url": "/research-forge-physics-site/papers/0912-4837/",
+      "topics": [
+        "optics-photonics"
+      ],
+      "abstract": "We estimate the dominating frequencies contributing to the Casimir energy in a cavity of metamaterials mimicking de Sitter space, by solving the eigenvalue problem of Maxwell equations. It turns out the dominating frequencies are the inverse of the size of the cavity, and the degeneracy of these frequencies also explains our previous result on the unusually large Casimir energy. Our result suggest",
+      "score": 0.059582,
+      "citations": 0
+    },
+    {
+      "id": "1208.4710",
+      "title": "Information Geometry and Quantum Phase Transitions in the Dicke Model",
+      "url": "/research-forge-physics-site/papers/1208-4710/",
+      "topics": [
+        "statistical-mechanics"
+      ],
+      "abstract": "We study information geometry of the Dicke model, in the thermodynamic limit. The scalar curvature $R$ of the Riemannian metric tensor induced on the parameter space of the model is calculated. We analyze this both with and without the rotating wave approximation, and show that the parameter manifold is smooth even at the phase transition, and that the scalar curvature is continuous across the pha",
+      "score": 0.059238,
+      "citations": 0
+    },
+    {
+      "id": "2501.17095",
+      "title": "Robust purely optical signatures of Floquet states in laser-dressed crystals",
+      "url": "/research-forge-physics-site/papers/2501-17095/",
+      "topics": [
+        "optics-photonics",
+        "condensed-matter",
+        "statistical-mechanics"
+      ],
+      "abstract": "Strong light-matter interactions can create non-equilibrium materials with on-demand novel functionalities. For periodically driven solids, the Floquet theorem provides the natural states to characterize the physical properties of these laser-dressed systems. However, signatures of the Floquet states are needed, as common experimental conditions, such as pulsed laser excitation and dissipative man",
+      "score": 0.05691,
+      "citations": 0
+    },
+    {
+      "id": "1301.3423",
+      "title": "Relativistic Lattice Boltzmann Model with Improved Dissipation",
+      "url": "/research-forge-physics-site/papers/1301-3423/",
+      "topics": [
+        "condensed-matter",
+        "plasma-fusion"
+      ],
+      "abstract": "We develop a relativistic lattice Boltzmann (LB) model, providing a more accurate description of dissipative phenomena in relativistic hydrodynamics than previously available with existing LB schemes. The procedure applies to the ultra-relativistic regime, in which the kinetic energy (temperature) far exceeds the rest mass energy, although the extension to massive particles and/or low temperatures",
+      "score": 0.055545,
+      "citations": 0
+    },
+    {
+      "id": "2307.10881",
+      "title": "A Circular Restricted n-body Problem",
+      "url": "/research-forge-physics-site/papers/2307-10881/",
+      "topics": [
+        "astrophysics"
+      ],
+      "abstract": "This paper introduces the Circular Restricted n-Body Problem (CRNBP), an extension of the bicircular restricted four-body problem (BCR4BP) designed to describe the dynamics of an n-body system. In the CRNBP, each massive body in the system is constrained to follow a Keplerian motion, similar to the BCR4BP's artificial constraint. The CRNBP is an efficient alternative for trajectory design in multi",
+      "score": 0.055416,
+      "citations": 0
+    },
+    {
+      "id": "2209.11744",
+      "title": "Thermodynamics of a quantum ring modified by Lorentz violation",
+      "url": "/research-forge-physics-site/papers/2209-11744/",
+      "topics": [
+        "physics-informed-ml"
+      ],
+      "abstract": "In this work, we investigate the consequences of Lorentz-violating terms in the thermodynamic properties of a 1-dimensional quantum ring. Particularly, we use the ensemble theory to obtain our results of interest. The thermodynamic functions as well as the spin currents are calculated as a function of the temperature. We observe that parameter $ξ$, which triggers the Lorentz symmetry breaking, pla",
+      "score": 0.04942,
+      "citations": 0
+    },
+    {
+      "id": "1907.04348",
+      "title": "Optoelectronic Response of Type-I Weyl Semimetals TaAs and NbAs from First Principles",
+      "url": "/research-forge-physics-site/papers/1907-04348/",
+      "topics": [
+        "condensed-matter",
+        "optics-photonics"
+      ],
+      "abstract": "Weyl semimetals are materials with topologically nontrivial band structure both in the bulk and on the surface, hosting chiral nodes which are sinks and sources of Berry curvature. Weyl semimetals have been predicted, and recently measured, to exhibit large nonlinear optical responses. This discovery, along with their high mobilities, makes Weyl semimetals relevant to a broad spectrum of applicati",
+      "score": 0.047751,
+      "citations": 0
+    },
+    {
+      "id": "1110.2998",
+      "title": "Equivalent Quantum Circuits",
+      "url": "/research-forge-physics-site/papers/1110-2998/",
+      "topics": [
+        "quantum-computing-simulation"
+      ],
+      "abstract": "Quantum algorithms and protocols are often presented as quantum circuits for a better understanding. We give a list of equivalence rules which can help in the analysis and design of quantum circuits. As example applications we study quantum teleportation and dense coding protocols in terms of a simple XOR swapping circuit and give an intuitive picture of a basic gate teleportation circuit.",
+      "score": 0.044306,
+      "citations": 0
+    },
+    {
+      "id": "0910.3375",
+      "title": "Casimir Energy, Holographic Dark Energy and Electromagnetic Metamaterial Mimicking de Sitter",
+      "url": "/research-forge-physics-site/papers/0910-3375/",
+      "topics": [
+        "optics-photonics"
+      ],
+      "abstract": "We compute the Casimir energy of the photon field in a de Sitter space and find it to be proportional to the size of the horizon, the same form of the holographic dark energy. We suggest to make metamaterials to mimic de Sitter space in laboratory and measure the predicted Casimir energy.",
+      "score": 0.04282,
+      "citations": 0
+    },
+    {
+      "id": "2405.05975",
+      "title": "Deep-learning design of graphene metasurfaces for quantum control and Dirac electron holography",
+      "url": "/research-forge-physics-site/papers/2405-05975/",
+      "topics": [
+        "optics-photonics"
+      ],
+      "abstract": "Metasurfaces are sub-wavelength patterned layers for controlling waves in physical systems. In optics, meta-surfaces are created by materials with different dielectric constants and are capable of unconventional functionalities. We develop a deep-learning framework for Dirac-material metasurface design for controlling electronic waves. The metasurface is a configuration of circular graphene quantu",
+      "score": 0.042421,
+      "citations": 0
+    },
+    {
+      "id": "quant-ph/0702069",
+      "title": "Entanglement of Gaussian states",
+      "url": "/research-forge-physics-site/papers/quant-ph-0702069/",
+      "topics": [
+        "quantum-computing-simulation"
+      ],
+      "abstract": "This Dissertation collects my results on the interpretation, characterization, quantification and application of bipartite and multipartite entanglement in Gaussian states of continuous variable systems.",
+      "score": 0.040835,
+      "citations": 0
+    },
+    {
+      "id": "2007.14399",
+      "title": "Dynamic modulation of phonon-assisted transitions in quantum defects in monolayer transition-metal dichalcogenide semiconductors",
+      "url": "/research-forge-physics-site/papers/2007-14399/",
+      "topics": [
+        "condensed-matter",
+        "quantum-computing-simulation",
+        "optics-photonics",
+        "statistical-mechanics"
+      ],
+      "abstract": "Quantum localization via atomic point defects in semiconductors is of significant fundamental and technological importance. Quantum defects in monolayer transition-metal dichalcogenide semiconductors have been proposed as stable and scalable optically-addressable spin qubits. Yet, the impact of strong spin-orbit coupling on their dynamical response, for example under optical excitation, has remain",
+      "score": 0.037842,
+      "citations": 0
+    },
+    {
+      "id": "hep-th/0407100",
+      "title": "Quartic anharmonic many-body oscillator",
+      "url": "/research-forge-physics-site/papers/hep-th-0407100/",
+      "topics": [
+        "physics-informed-ml"
+      ],
+      "abstract": "Two quantum quartic anharmonic many-body oscillators are introduced. One of them is the celebrated Calogero model (rational $A_n$ model) modified by quartic anharmonic two-body interactions which support the same symmetry as the Calogero model. Another model is the three-body Wolfes model (rational $G_2$ model) with quartic anharmonic interaction added which has the same symmetry as the Wolfes mod",
+      "score": 0.037299,
+      "citations": 0
+    },
+    {
+      "id": "2407.11754",
+      "title": "Hexagonal boron nitride based photonic quantum technologies",
+      "url": "/research-forge-physics-site/papers/2407-11754/",
+      "topics": [
+        "quantum-computing-simulation"
+      ],
+      "abstract": "Hexagonal boron nitride is rapidly gaining interest as a platform for photonic quantum technologies, due to its two-dimensional nature and its ability to host defects deep within its large band gap that may act as room-temperature single-photon emitters. In this review paper we provide an overview of (1) the structure, properties, growth and transfer of hexagonal boron nitride; (2) the creation an",
+      "score": 0.030673,
+      "citations": 0
+    },
+    {
+      "id": "1412.7161",
+      "title": "Frozen Quantum Coherence",
+      "url": "/research-forge-physics-site/papers/1412-7161/",
+      "topics": [
+        "quantum-computing-simulation"
+      ],
+      "abstract": "We analyse under which dynamical conditions the coherence of an open quantum system is totally unaffected by noise. For a single qubit, specific measures of coherence are found to freeze under different conditions, with no general agreement between them. Conversely, for an N-qubit system with even N, we identify universal conditions in terms of initial states and local incoherent channels such tha",
+      "score": 0.027335,
+      "citations": 0
+    }
+  ],
+  "topics": [
+    {
+      "id": "quantum-computing-simulation",
+      "name": "Quantum Computing & Simulation",
+      "url": "/research-forge-physics-site/topics/quantum-computing-simulation/"
+    },
+    {
+      "id": "condensed-matter",
+      "name": "Condensed Matter",
+      "url": "/research-forge-physics-site/topics/condensed-matter/"
+    },
+    {
+      "id": "fluid-dynamics",
+      "name": "Fluid Dynamics",
+      "url": "/research-forge-physics-site/topics/fluid-dynamics/"
+    },
+    {
+      "id": "plasma-fusion",
+      "name": "Plasma & Fusion",
+      "url": "/research-forge-physics-site/topics/plasma-fusion/"
+    },
+    {
+      "id": "computational-methods",
+      "name": "Computational Methods",
+      "url": "/research-forge-physics-site/topics/computational-methods/"
+    },
+    {
+      "id": "astrophysics",
+      "name": "Astrophysics",
+      "url": "/research-forge-physics-site/topics/astrophysics/"
+    },
+    {
+      "id": "statistical-mechanics",
+      "name": "Statistical Mechanics",
+      "url": "/research-forge-physics-site/topics/statistical-mechanics/"
+    },
+    {
+      "id": "physics-informed-ml",
+      "name": "Physics-Informed ML",
+      "url": "/research-forge-physics-site/topics/physics-informed-ml/"
+    },
+    {
+      "id": "optics-photonics",
+      "name": "Optics & Photonics",
+      "url": "/research-forge-physics-site/topics/optics-photonics/"
+    }
+  ],
+  "prototypes": [
+    {
+      "slug": "2407-18697",
+      "title": "Q-gen: A Parameterized Quantum Circuit Generator",
+      "url": "/research-forge-physics-site/prototypes/2407-18697/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "0710-0317",
+      "title": "A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics",
+      "url": "/research-forge-physics-site/prototypes/0710-0317/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "1408-5640",
+      "title": "Quantum Gibbs ensemble Monte Carlo",
+      "url": "/research-forge-physics-site/prototypes/1408-5640/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2309-17345",
+      "title": "Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering",
+      "url": "/research-forge-physics-site/prototypes/2309-17345/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2307-10881",
+      "title": "A Circular Restricted n-body Problem",
+      "url": "/research-forge-physics-site/prototypes/2307-10881/",
+      "status": "not_attempted"
+    }
+  ]
+}

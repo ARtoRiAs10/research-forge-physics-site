@@ -1,0 +1,27 @@
+# Papers — Physics
+
+- [Q-gen: A Parameterized Quantum Circuit Generator](/research-forge-physics-site/papers/2407-18697/index.md) — 2024-07-26 · 0 citations · score 0.204 · Quantum Computing & Simulation
+- [A General Strategy for Physics-Based Model Validation Illustrated with Earthquake Phenomenology, Atmospheric Radiative Transfer, and Computational Fluid Dynamics](/research-forge-physics-site/papers/0710-0317/index.md) — 2007-10-01 · 0 citations · score 0.091 · Fluid Dynamics
+- [Quantum Gibbs ensemble Monte Carlo](/research-forge-physics-site/papers/1408-5640/index.md) — 2014-08-24 · 0 citations · score 0.082 · Computational Methods
+- [The Persistence of Memory in Ionic Conduction Probed by Nonlinear Optics](/research-forge-physics-site/papers/2110-06522/index.md) — 2021-10-13 · 0 citations · score 0.077 · Optics & Photonics
+- [DiFfRG: A Discretisation Framework for functional Renormalisation Group flows](/research-forge-physics-site/papers/2412-13043/index.md) — 2024-12-17 · 0 citations · score 0.077 · Fluid Dynamics
+- [Strings from Logic](/research-forge-physics-site/papers/hep-th-0011065/index.md) — 2000-11-09 · 0 citations · score 0.076 · Plasma & Fusion
+- [Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering](/research-forge-physics-site/papers/2309-17345/index.md) — 2023-09-29 · 0 citations · score 0.073 · Physics-Informed ML
+- [PIG: Physics-Informed Gaussians as Adaptive Parametric Mesh Representations](/research-forge-physics-site/papers/2412-05994/index.md) — 2024-12-08 · 0 citations · score 0.068 · Physics-Informed ML
+- [The use of $μ$-Bose gas model for effective modeling of dark matter](/research-forge-physics-site/papers/1709-05931/index.md) — 2017-09-18 · 0 citations · score 0.063 · Statistical Mechanics
+- [Extended Falicov-Kimball model: Hartree-Fock vs DMFT approach](/research-forge-physics-site/papers/2011-07493/index.md) — 2020-11-15 · 0 citations · score 0.062 · Condensed Matter
+- [More studies on Metamaterials Mimicking de Sitter space](/research-forge-physics-site/papers/0912-4837/index.md) — 2009-12-24 · 0 citations · score 0.060 · Optics & Photonics
+- [Information Geometry and Quantum Phase Transitions in the Dicke Model](/research-forge-physics-site/papers/1208-4710/index.md) — 2012-08-23 · 0 citations · score 0.059 · Statistical Mechanics
+- [Robust purely optical signatures of Floquet states in laser-dressed crystals](/research-forge-physics-site/papers/2501-17095/index.md) — 2025-01-28 · 0 citations · score 0.057 · Optics & Photonics
+- [Relativistic Lattice Boltzmann Model with Improved Dissipation](/research-forge-physics-site/papers/1301-3423/index.md) — 2013-01-15 · 0 citations · score 0.056 · Condensed Matter
+- [A Circular Restricted n-body Problem](/research-forge-physics-site/papers/2307-10881/index.md) — 2023-07-20 · 0 citations · score 0.055 · Astrophysics
+- [Thermodynamics of a quantum ring modified by Lorentz violation](/research-forge-physics-site/papers/2209-11744/index.md) — 2022-09-23 · 0 citations · score 0.049 · Physics-Informed ML
+- [Optoelectronic Response of Type-I Weyl Semimetals TaAs and NbAs from First Principles](/research-forge-physics-site/papers/1907-04348/index.md) — 2019-07-09 · 0 citations · score 0.048 · Condensed Matter
+- [Equivalent Quantum Circuits](/research-forge-physics-site/papers/1110-2998/index.md) — 2011-10-13 · 0 citations · score 0.044 · Quantum Computing & Simulation
+- [Casimir Energy, Holographic Dark Energy and Electromagnetic Metamaterial Mimicking de Sitter](/research-forge-physics-site/papers/0910-3375/index.md) — 2009-10-18 · 0 citations · score 0.043 · Optics & Photonics
+- [Deep-learning design of graphene metasurfaces for quantum control and Dirac electron holography](/research-forge-physics-site/papers/2405-05975/index.md) — 2024-05-01 · 0 citations · score 0.042 · Optics & Photonics
+- [Entanglement of Gaussian states](/research-forge-physics-site/papers/quant-ph-0702069/index.md) — 2007-02-07 · 0 citations · score 0.041 · Quantum Computing & Simulation
+- [Dynamic modulation of phonon-assisted transitions in quantum defects in monolayer transition-metal dichalcogenide semiconductors](/research-forge-physics-site/papers/2007-14399/index.md) — 2020-07-28 · 0 citations · score 0.038 · Condensed Matter
+- [Quartic anharmonic many-body oscillator](/research-forge-physics-site/papers/hep-th-0407100/index.md) — 2004-07-13 · 0 citations · score 0.037 · Physics-Informed ML
+- [Hexagonal boron nitride based photonic quantum technologies](/research-forge-physics-site/papers/2407-11754/index.md) — 2024-07-16 · 0 citations · score 0.031 · Quantum Computing & Simulation
+- [Frozen Quantum Coherence](/research-forge-physics-site/papers/1412-7161/index.md) — 2014-12-22 · 0 citations · score 0.027 · Quantum Computing & Simulation

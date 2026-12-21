@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: /research-forge-physics-site/sitemap.xml
