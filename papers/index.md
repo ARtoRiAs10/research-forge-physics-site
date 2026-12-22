@@ -1,54 +1,83 @@
 # Papers — Physics
 
-- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — 2026-12-18 · 0 citations · score 0.385 · Physics-Informed ML
-- [SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits](/research-forge-physics-site/papers/2612-31147/index.md) — 2026-12-18 · 0 citations · score 0.365 · Astrophysics
-- [Osculatory Depth and Contact Loci of Multiqubit States](/research-forge-physics-site/papers/2612-31066/index.md) — 2026-12-18 · 0 citations · score 0.346 · Quantum Computing & Simulation
-- [The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](/research-forge-physics-site/papers/2612-31334/index.md) — 2026-12-18 · 0 citations · score 0.337 · Physics-Informed ML
-- [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — 2026-12-18 · 0 citations · score 0.336 · Statistical Mechanics
-- [Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices](/research-forge-physics-site/papers/2612-31282/index.md) — 2026-12-18 · 0 citations · score 0.333 · Optics & Photonics
-- [Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States](/research-forge-physics-site/papers/2612-31319/index.md) — 2026-12-18 · 0 citations · score 0.333 · Quantum Computing & Simulation
-- [The generalized Landau paradigm for quasi-local algebras](/research-forge-physics-site/papers/2612-31353/index.md) — 2026-12-18 · 0 citations · score 0.333 · Plasma & Fusion
-- [An exact solution to the three-dimensional Ising model: the arithmetic construction](/research-forge-physics-site/papers/2612-31314/index.md) — 2026-12-18 · 0 citations · score 0.322 · Statistical Mechanics
-- [The double category of quantum functions and relations](/research-forge-physics-site/papers/2612-31076/index.md) — 2026-12-18 · 0 citations · score 0.322 · Quantum Computing & Simulation
-- [Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM](/research-forge-physics-site/papers/2612-31317/index.md) — 2026-12-18 · 0 citations · score 0.321 · Physics-Informed ML
-- [Computational complexity of sample-based quantum diagonalization](/research-forge-physics-site/papers/2612-31330/index.md) — 2026-12-18 · 0 citations · score 0.317 · Computational Methods
-- [Emerging new metrics to link Optical Quality and Computer Vision Performance](/research-forge-physics-site/papers/2612-31153/index.md) — 2026-12-18 · 0 citations · score 0.316 · Optics & Photonics
-- [Integrable structures from holomorphic Chern-Simons](/research-forge-physics-site/papers/2612-31189/index.md) — 2026-12-18 · 0 citations · score 0.315 · Fluid Dynamics
-- [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](/research-forge-physics-site/papers/2612-31347/index.md) — 2026-12-18 · 0 citations · score 0.312 · Computational Methods
-- [Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection](/research-forge-physics-site/papers/2612-31064/index.md) — 2026-12-18 · 0 citations · score 0.311 · Statistical Mechanics
-- [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-physics-site/papers/2612-31044/index.md) — 2026-12-18 · 0 citations · score 0.310 · Plasma & Fusion
-- [Spinor measures and the geometry of odd moduli](/research-forge-physics-site/papers/2612-31187/index.md) — 2026-12-18 · 0 citations · score 0.309 · Condensed Matter
-- [Gauge-field production in hybrid inflation with kinetic coupling](/research-forge-physics-site/papers/2612-31229/index.md) — 2026-12-18 · 0 citations · score 0.308 · Plasma & Fusion
-- [Higher-form dualities for 2+1-dimensional stochastic fluids](/research-forge-physics-site/papers/2612-31217/index.md) — 2026-12-18 · 0 citations · score 0.306 · Physics-Informed ML
-- [Matsubara modes of Kerr black holes: Bounce radii and convergence thresholds](/research-forge-physics-site/papers/2612-31043/index.md) — 2026-12-18 · 0 citations · score 0.303 · Computational Methods
+- [Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — 2026-12-21 · 0 citations · score 0.388 · Astrophysics
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — 2026-12-18 · 0 citations · score 0.381 · Physics-Informed ML
+- [SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits](/research-forge-physics-site/papers/2612-31147/index.md) — 2026-12-18 · 0 citations · score 0.361 · Astrophysics
+- [The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](/research-forge-physics-site/papers/2612-35380/index.md) — 2026-12-21 · 0 citations · score 0.361 · Computational Methods
+- [Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4](/research-forge-physics-site/papers/2612-35461/index.md) — 2026-12-21 · 0 citations · score 0.355 · Astrophysics
+- [Why the Milky Way-M31 orbit is nearly radial](/research-forge-physics-site/papers/2612-35499/index.md) — 2026-12-21 · 0 citations · score 0.347 · Computational Methods
+- [Statistical and numerical precision for scaling classical IQP training on GPUs](/research-forge-physics-site/papers/2612-35464/index.md) — 2026-12-21 · 0 citations · score 0.345 · Computational Methods
+- [Osculatory Depth and Contact Loci of Multiqubit States](/research-forge-physics-site/papers/2612-31066/index.md) — 2026-12-18 · 0 citations · score 0.342 · Quantum Computing & Simulation
+- [Towards $p$-adic Supersymmetric Gauge Theories](/research-forge-physics-site/papers/2612-35492/index.md) — 2026-12-21 · 0 citations · score 0.341 · Statistical Mechanics
+- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-physics-site/papers/2612-35517/index.md) — 2026-12-21 · 0 citations · score 0.340 · Condensed Matter
+- [Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems](/research-forge-physics-site/papers/2612-35339/index.md) — 2026-12-21 · 0 citations · score 0.338 · Quantum Computing & Simulation
+- [Exact Sum Rules on the Coulomb Branch of $\mathcal{N}=4$ Super Yang-Mills](/research-forge-physics-site/papers/2612-35403/index.md) — 2026-12-21 · 0 citations · score 0.336 · Astrophysics
+- [Gauge-invariant off-shell actions for massive $4D,\mathcal N=2$ BPS higher-spin supermultiplets](/research-forge-physics-site/papers/2612-35496/index.md) — 2026-12-21 · 0 citations · score 0.334 · Physics-Informed ML
+- [The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](/research-forge-physics-site/papers/2612-31334/index.md) — 2026-12-18 · 0 citations · score 0.333 · Physics-Informed ML
+- [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — 2026-12-18 · 0 citations · score 0.333 · Statistical Mechanics
+- [Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity](/research-forge-physics-site/papers/2612-35453/index.md) — 2026-12-21 · 0 citations · score 0.331 · Condensed Matter
+- [Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices](/research-forge-physics-site/papers/2612-31282/index.md) — 2026-12-18 · 0 citations · score 0.330 · Optics & Photonics
+- [Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States](/research-forge-physics-site/papers/2612-31319/index.md) — 2026-12-18 · 0 citations · score 0.330 · Quantum Computing & Simulation
+- [The generalized Landau paradigm for quasi-local algebras](/research-forge-physics-site/papers/2612-31353/index.md) — 2026-12-18 · 0 citations · score 0.329 · Plasma & Fusion
+- [Noncommutative curvature and phase structure: an exactly solvable quartic matrix model](/research-forge-physics-site/papers/2612-35490/index.md) — 2026-12-21 · 0 citations · score 0.329 · Computational Methods
+- [An Exponential Lower Bound for Parity in $\mathsf{QAC}^0$](/research-forge-physics-site/papers/2612-35356/index.md) — 2026-12-21 · 0 citations · score 0.326 · Quantum Computing & Simulation
+- [SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy](/research-forge-physics-site/papers/2612-35441/index.md) — 2026-12-21 · 0 citations · score 0.325 · Computational Methods
 - [Zeta annihilation operator on phase space and the Riemann zeros](/research-forge-physics-site/papers/2612-31091/index.md) — 2026-12-18 · 0 citations · score 0.302 · Physics-Informed ML
+- [Quantum capacity of qubit channels in Gaussian-land](/research-forge-physics-site/papers/2612-35474/index.md) — 2026-12-21 · 0 citations · score 0.321 · Quantum Computing & Simulation
 - [Flexible quantum error correction in silicon](/research-forge-physics-site/papers/2612-31343/index.md) — 2026-12-18 · 0 citations · score 0.302 · Quantum Computing & Simulation
+- [Torsional Carroll Supergravity](/research-forge-physics-site/papers/2612-35434/index.md) — 2026-12-21 · 0 citations · score 0.320 · Physics-Informed ML
 - [Radiative memory from light-front constraints in phase space](/research-forge-physics-site/papers/2612-31247/index.md) — 2026-12-18 · 0 citations · score 0.302 · Physics-Informed ML
+- [An exact solution to the three-dimensional Ising model: the arithmetic construction](/research-forge-physics-site/papers/2612-31314/index.md) — 2026-12-18 · 0 citations · score 0.318 · Statistical Mechanics
 - [An analytic model of the vortex coronagraph](/research-forge-physics-site/papers/2612-31235/index.md) — 2026-12-18 · 0 citations · score 0.300 · Computational Methods
+- [The double category of quantum functions and relations](/research-forge-physics-site/papers/2612-31076/index.md) — 2026-12-18 · 0 citations · score 0.318 · Quantum Computing & Simulation
 - [Massive amplitude relations in type IIB superstring theory](/research-forge-physics-site/papers/2612-31340/index.md) — 2026-12-18 · 0 citations · score 0.299 · Physics-Informed ML
+- [Birth radius trends of giant planets reflect the Galactic metallicity gradient](/research-forge-physics-site/papers/2612-35518/index.md) — 2026-12-21 · 0 citations · score 0.318 · Condensed Matter
 - [A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing](/research-forge-physics-site/papers/2612-31250/index.md) — 2026-12-18 · 0 citations · score 0.296 · Astrophysics
+- [Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM](/research-forge-physics-site/papers/2612-31317/index.md) — 2026-12-18 · 0 citations · score 0.318 · Physics-Informed ML
 - [Conifold Cartography and Monodromy Staircases in the Flux Landscape](/research-forge-physics-site/papers/2612-31213/index.md) — 2026-12-18 · 0 citations · score 0.296 · Computational Methods
+- [Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions](/research-forge-physics-site/papers/2612-35359/index.md) — 2026-12-21 · 0 citations · score 0.317 · Condensed Matter
 - [An Applicability Criterion for Relativistic Fluids: From Multipole Dynamics to Neutrino Decoupling](/research-forge-physics-site/papers/2612-31233/index.md) — 2026-12-18 · 0 citations · score 0.294 · Plasma & Fusion
+- [An implementation of the Semi-RMHD equations in the PLUTO code](/research-forge-physics-site/papers/2612-35422/index.md) — 2026-12-21 · 0 citations · score 0.317 · Plasma & Fusion
 - [One-loop effective potential for the non-local scalar electrodynamics](/research-forge-physics-site/papers/2612-31269/index.md) — 2026-12-18 · 0 citations · score 0.293 · Plasma & Fusion
+- [Loop-linear graft blend improves the mechanical properties of polymer nanocomposites](/research-forge-physics-site/papers/2612-35321/index.md) — 2026-12-21 · 0 citations · score 0.313 · Computational Methods
 - [An exponential gap in fixed-block estimates of quantum capacity](/research-forge-physics-site/papers/2612-31349/index.md) — 2026-12-18 · 0 citations · score 0.291 · Quantum Computing & Simulation
+- [Computational complexity of sample-based quantum diagonalization](/research-forge-physics-site/papers/2612-31330/index.md) — 2026-12-18 · 0 citations · score 0.313 · Computational Methods
 - [A random matrix theory of cellular memory](/research-forge-physics-site/papers/2612-31184/index.md) — 2026-12-18 · 0 citations · score 0.288 · Statistical Mechanics
+- [Emerging new metrics to link Optical Quality and Computer Vision Performance](/research-forge-physics-site/papers/2612-31153/index.md) — 2026-12-18 · 0 citations · score 0.312 · Optics & Photonics
 - [Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding](/research-forge-physics-site/papers/2612-31149/index.md) — 2026-12-18 · 0 citations · score 0.288 · Quantum Computing & Simulation
+- [Integrable structures from holomorphic Chern-Simons](/research-forge-physics-site/papers/2612-31189/index.md) — 2026-12-18 · 0 citations · score 0.311 · Fluid Dynamics
 - [Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations](/research-forge-physics-site/papers/2612-31351/index.md) — 2026-12-18 · 0 citations · score 0.288 · Astrophysics
+- [Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators](/research-forge-physics-site/papers/2612-35322/index.md) — 2026-12-21 · 0 citations · score 0.310 · Optics & Photonics
 - [Anisotropic Terahertz Lattice Modes of $α$-Benzophenone](/research-forge-physics-site/papers/2612-31291/index.md) — 2026-12-18 · 0 citations · score 0.286 · Condensed Matter
+- [Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices](/research-forge-physics-site/papers/2612-31347/index.md) — 2026-12-18 · 0 citations · score 0.308 · Computational Methods
 - [Compression of 2D quantum circuits with belief propagation](/research-forge-physics-site/papers/2612-31134/index.md) — 2026-12-18 · 0 citations · score 0.285 · Quantum Computing & Simulation
+- [Josephson dynamics in a continuously driven polariton molecule revealed by multiport homodyne detection](/research-forge-physics-site/papers/2612-31064/index.md) — 2026-12-18 · 0 citations · score 0.307 · Statistical Mechanics
 - [Bypassing slow metastable relaxation by shaping quantum fluctuations](/research-forge-physics-site/papers/2612-31354/index.md) — 2026-12-18 · 0 citations · score 0.285 · Physics-Informed ML
+- [Controlling spurious higher-order interactions in sampled time series via generator moment analysis](/research-forge-physics-site/papers/2612-35502/index.md) — 2026-12-21 · 0 citations · score 0.307 · Plasma & Fusion
 - [Minkowski cores in regular black holes: a geometric classification of convergence conditions](/research-forge-physics-site/papers/2612-31325/index.md) — 2026-12-18 · 0 citations · score 0.285 · Astrophysics
+- [The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources](/research-forge-physics-site/papers/2612-31044/index.md) — 2026-12-18 · 0 citations · score 0.306 · Plasma & Fusion
 - [The anatomy of the multipolar planetary nebula NGC 2440: a JWST/NIRCam imaging study](/research-forge-physics-site/papers/2612-31214/index.md) — 2026-12-18 · 0 citations · score 0.283 · Fluid Dynamics
+- [Relativistic Navier-Stokes description of heavy-ion collisions](/research-forge-physics-site/papers/2612-35303/index.md) — 2026-12-21 · 0 citations · score 0.305 · Fluid Dynamics
 - [Stasis in the string landscape](/research-forge-physics-site/papers/2612-31355/index.md) — 2026-12-18 · 0 citations · score 0.283 · Astrophysics
+- [Spinor measures and the geometry of odd moduli](/research-forge-physics-site/papers/2612-31187/index.md) — 2026-12-18 · 0 citations · score 0.305 · Condensed Matter
 - [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](/research-forge-physics-site/papers/2612-31332/index.md) — 2026-12-18 · 0 citations · score 0.280 · Optics & Photonics
+- [Fast evaluation of spherical harmonic models at scattered points in a spherical shell](/research-forge-physics-site/papers/2612-35446/index.md) — 2026-12-21 · 0 citations · score 0.305 · Astrophysics
 - [Low-Schmidt-rank approximation of bipartite pure quantum states](/research-forge-physics-site/papers/2612-31197/index.md) — 2026-12-18 · 0 citations · score 0.280 · Astrophysics
+- [Gauge-field production in hybrid inflation with kinetic coupling](/research-forge-physics-site/papers/2612-31229/index.md) — 2026-12-18 · 0 citations · score 0.304 · Plasma & Fusion
 - [Spectral chaos in discrete classical systems](/research-forge-physics-site/papers/2612-31305/index.md) — 2026-12-18 · 0 citations · score 0.280 · Computational Methods
+- [From image shape to photon counts: efficient adaptive optics across fluorescence microscopy](/research-forge-physics-site/papers/2612-35435/index.md) — 2026-12-21 · 0 citations · score 0.304 · Computational Methods
 - [A toy model for finite gravitational algebras from finite clocks](/research-forge-physics-site/papers/2612-31257/index.md) — 2026-12-18 · 0 citations · score 0.279 · Astrophysics
+- [Higher-form dualities for 2+1-dimensional stochastic fluids](/research-forge-physics-site/papers/2612-31217/index.md) — 2026-12-18 · 0 citations · score 0.303 · Physics-Informed ML
 - [Quantum repeater false heralds: high-loss channel impacts](/research-forge-physics-site/papers/2612-31116/index.md) — 2026-12-18 · 0 citations · score 0.279 · Quantum Computing & Simulation
+- [Transverse Collective Dynamics in Iron Melt Near the Melting Point](/research-forge-physics-site/papers/2612-35419/index.md) — 2026-12-21 · 0 citations · score 0.301 · Computational Methods
 - [Primitive Gates for $Σ(36\times 3)$ on a Heterogeneous Qudit Architecture](/research-forge-physics-site/papers/2612-31274/index.md) — 2026-12-18 · 0 citations · score 0.277 · Computational Methods
+- [Matsubara modes of Kerr black holes: Bounce radii and convergence thresholds](/research-forge-physics-site/papers/2612-31043/index.md) — 2026-12-18 · 0 citations · score 0.300 · Computational Methods
 - [MockKATs: Comparing mock MeerKAT HI-21cm samples to MIGHTEE-HI galaxies](/research-forge-physics-site/papers/2612-31050/index.md) — 2026-12-18 · 0 citations · score 0.277 · Astrophysics
+- [Error-bounded adaptive quantum simulation of open quantum dynamics](/research-forge-physics-site/papers/2612-35373/index.md) — 2026-12-21 · 0 citations · score 0.300 · Quantum Computing & Simulation
 - [Boundary and gate dependence of the dephasing response in kicked Ising circuits](/research-forge-physics-site/papers/2612-31086/index.md) — 2026-12-18 · 0 citations · score 0.276 · Computational Methods
+- [Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations](/research-forge-physics-site/papers/2612-35400/index.md) — 2026-12-21 · 0 citations · score 0.299 · Condensed Matter
 - [Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum](/research-forge-physics-site/papers/2612-31104/index.md) — 2026-12-18 · 0 citations · score 0.276 · Optics & Photonics
+- [Persistent spin dynamics in the disordered kagome lattice antiferromagnet K2Co2Mg3Si12O30](/research-forge-physics-site/papers/2612-35467/index.md) — 2026-12-21 · 0 citations · score 0.299 · Condensed Matter
 - [Measurement order and the minimum number of syndrome extraction rounds](/research-forge-physics-site/papers/2612-31101/index.md) — 2026-12-18 · 0 citations · score 0.275 · Condensed Matter
 - [Probing phonon polariton nonlocality with X rays](/research-forge-physics-site/papers/2612-31078/index.md) — 2026-12-18 · 0 citations · score 0.000 · unclassified
 - [Quantum Kovacs Effect and the Role of Bath-Induced Coherence](/research-forge-physics-site/papers/2612-31182/index.md) — 2026-12-18 · 0 citations · score 0.000 · unclassified
@@ -60,3 +89,34 @@
 - [Mirrors of Reid's pagodas from five-brane webs with seven-branes](/research-forge-physics-site/papers/2612-31261/index.md) — 2026-12-18 · 0 citations · score 0.000 · unclassified
 - [Bifurcation & Stability of Wave Trains in Dispersion Generalized Ostrovsky Equations](/research-forge-physics-site/papers/2612-31281/index.md) — 2026-12-18 · 0 citations · score 0.000 · unclassified
 - [Two Resource Thresholds for Entanglement in Collective Atomic Dark States](/research-forge-physics-site/papers/2612-31320/index.md) — 2026-12-18 · 0 citations · score 0.000 · unclassified
+- [Wide-Field Quantum Imaging with Undetected Photons for Macroscopic Binary Objects](/research-forge-physics-site/papers/2612-35293/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Symmetry-protected entanglement in quantum registers: global versus independent local Markovian noise](/research-forge-physics-site/papers/2612-35308/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Evidence for a Hierarchy of Gravitational Deficits in Milky Way Dwarf Spheroidals](/research-forge-physics-site/papers/2612-35316/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Photon-statistics control of a photoinduced magnetic phase transition](/research-forge-physics-site/papers/2612-35327/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Fault-Tolerant Quantum Chemistry in Contextual Subspaces](/research-forge-physics-site/papers/2612-35351/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources](/research-forge-physics-site/papers/2612-35360/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Cubic couplings of Kaluza--Klein scalars on AdS$_5\times S^5$ from Exceptional Field Theory](/research-forge-physics-site/papers/2612-35362/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Local Connectivity in Quantum Generative Models: When Less Is Enough](/research-forge-physics-site/papers/2612-35363/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure](/research-forge-physics-site/papers/2612-35383/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control](/research-forge-physics-site/papers/2612-35384/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [EFTs in de Sitter: Limits on Locality and a Path towards Positivity](/research-forge-physics-site/papers/2612-35392/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Multipartite entanglement under relativistic mode decomposition](/research-forge-physics-site/papers/2612-35401/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Computational Complexity of Optimally Encoding a Qubit](/research-forge-physics-site/papers/2612-35413/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Linear and nonlinear stability of stratified laminar flows with a free surface](/research-forge-physics-site/papers/2612-35414/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Approximate quantum Fourier transform with linear gate complexity](/research-forge-physics-site/papers/2612-35432/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [SIE-GSTC Formulation for Closed Bianisotropic Metasurfaces with Passive Lossless Synthesis](/research-forge-physics-site/papers/2612-35442/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning](/research-forge-physics-site/papers/2612-35443/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-physics-site/papers/2612-35451/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Complete Fick diffusion matrices of multicomponent liquid alloys from equilibrium molecular dynamics](/research-forge-physics-site/papers/2612-35458/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf](/research-forge-physics-site/papers/2612-35463/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks](/research-forge-physics-site/papers/2612-35472/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [AdS Virasoro-Shapiro Order 4: A New Hope](/research-forge-physics-site/papers/2612-35480/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Super- to Subradiance - Catch and Release in a Programmable Atomic Array](/research-forge-physics-site/papers/2612-35481/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Coherent out-of-light-cone excitations in a subwavelength atom array](/research-forge-physics-site/papers/2612-35486/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width](/research-forge-physics-site/papers/2612-35487/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at $z=1.45$ behind ACT-CL J0330.9-5228](/research-forge-physics-site/papers/2612-35507/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing](/research-forge-physics-site/papers/2612-35515/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Agentic Nanoindentation](/research-forge-physics-site/papers/2612-35516/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Peccei-Quinn Symmetry Restoration During Inflation](/research-forge-physics-site/papers/2612-35521/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Volume oscillations sustain more replicating templates than any equilibrium in a reversible autocatalytic network](/research-forge-physics-site/papers/2612-35522/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified
+- [Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers](/research-forge-physics-site/papers/2612-35526/index.md) — 2026-12-21 · 0 citations · score 0.000 · unclassified

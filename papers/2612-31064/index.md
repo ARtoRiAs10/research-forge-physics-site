@@ -4,7 +4,7 @@
 - Authors: Elena Rozas, Enrico Greppi, Juliane Rütter, Siddhartha Dam, Simon Betzold, Sven Höfling, Guillaume Malpuech, Dmitry Solnyshkov, Marc Aßmann
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3108
+- Rank: #37 · Score: 0.3071
 - Topics: Statistical Mechanics
 
 ## Abstract

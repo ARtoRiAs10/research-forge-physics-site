@@ -4,7 +4,7 @@
 - Authors: Anastasia V. Lysenko, Oleksandr O. Sobol, Stanislav I. Vilchinskii
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3078
+- Rank: #43 · Score: 0.3042
 - Topics: Plasma & Fusion
 
 ## Abstract

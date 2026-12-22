@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W52 · Papers: 60 · Prototypes: 2 · Topics: 9
+Week: 2026-W52 · Papers: 120 · Prototypes: 4 · Topics: 9
 
 ## Top picks
 
-- [1. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.385
-- [2. SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits](/research-forge-physics-site/papers/2612-31147/index.md) — score 0.365
-- [3. Osculatory Depth and Contact Loci of Multiqubit States](/research-forge-physics-site/papers/2612-31066/index.md) — score 0.346
-- [4. The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4](/research-forge-physics-site/papers/2612-31334/index.md) — score 0.337
-- [5. Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — score 0.336
+- [1. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.388
+- [2. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.381
+- [3. SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits](/research-forge-physics-site/papers/2612-31147/index.md) — score 0.361
+- [4. The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](/research-forge-physics-site/papers/2612-35380/index.md) — score 0.361
+- [5. Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4](/research-forge-physics-site/papers/2612-35461/index.md) — score 0.355
 
 ## Pages
 

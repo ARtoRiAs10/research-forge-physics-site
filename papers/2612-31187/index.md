@@ -4,7 +4,7 @@
 - Authors: Mauricio Corrêa, Ron Donagi, Simone Noja
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3087
+- Rank: #41 · Score: 0.3050
 - Topics: Condensed Matter
 
 ## Abstract

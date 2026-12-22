@@ -4,7 +4,7 @@
 - Authors: Adina Goldberg
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3219
+- Rank: #26 · Score: 0.3182
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

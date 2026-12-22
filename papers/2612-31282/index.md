@@ -4,7 +4,7 @@
 - Authors: Dominic P. Goronzy, Mitchell J. Walker, Peter G. Lim, André Vallières, David A. Garcia-Wetten, Carlos G. Torres-Castanedo, Celeo D. Matute Diaz, Anthony McFadden, Paul Masih Das, Nikolay Zhelev, Michael J. Bedzyk, Jens Koch, Vinayak P. Dravid, Mark C. Hersam
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3333
+- Rank: #17 · Score: 0.3297
 - Topics: Optics & Photonics, Plasma & Fusion, Statistical Mechanics
 
 ## Abstract

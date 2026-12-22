@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIE-GSTC Formulation for Closed Bianisotropic Metasurfaces with Passive Lossless Synthesis · Research Forge — Physics</title>
+  <meta name="description" content="SIE-GSTC Formulation for Closed Bianisotropic Metasurfaces with Passive Lossless Synthesis — Modeling closed bianisotropic metasurfaces using surface integral equations (SIEs) requires coupling the interior and exterior fields through the electric, mag…">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-physics-site">
+  <link rel="stylesheet" href="/research-forge-physics-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-physics-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-physics-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-physics-site/papers/2612-35442/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-physics-site/assets/logos/physics.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-physics-site/" aria-label="Research Forge — Physics home">
+      <img class="mark" src="/research-forge-physics-site/assets/logos/physics.svg" alt="" width="28" height="28">
+      <span>Research Forge — Physics</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-physics-site/papers/">Papers</a><a href="/research-forge-physics-site/topics/">Topics</a><a href="/research-forge-physics-site/radar/">Radar</a><a href="/research-forge-physics-site/prototypes/">Prototypes</a><a href="/research-forge-physics-site/library/">Library</a><a href="/research-forge-physics-site/issues/">Weekly Letter</a><a href="/research-forge-physics-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-physics-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-physics-site/papers/">Papers</a><a href="/research-forge-physics-site/topics/">Topics</a><a href="/research-forge-physics-site/radar/">Radar</a><a href="/research-forge-physics-site/prototypes/">Prototypes</a><a href="/research-forge-physics-site/library/">Library</a><a href="/research-forge-physics-site/issues/">Weekly Letter</a><a href="/research-forge-physics-site/about/">About</a>
+        <a href="/research-forge-physics-site/llms.txt">llms.txt</a><a href="/research-forge-physics-site/api/v1/index.json">JSON API</a><a href="/research-forge-physics-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-physics-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-physics-site/papers/">Papers</a><span aria-hidden="true">/</span><span>2612.35442</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><span>Rank #0</span></p>
+  <h1>SIE-GSTC Formulation for Closed Bianisotropic Metasurfaces with Passive Lossless Synthesis</h1>
+  
+  <p class="authors">German Farinas Perez, Jordan Budhu</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/2612.35442v1" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/2612.35442v1" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-physics-site/papers/2612-35442/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-physics-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week  · rank #0 · score 0.0000 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">Modeling closed bianisotropic metasurfaces using surface integral equations (SIEs) requires coupling the interior and exterior fields through the electric, magnetic, and magnetoelectric surface tensors. We present an SIE formulation incorporating generalized sheet transition conditions (GSTCs) with normal surface polarizations omitted. The GSTCs express the boundary fields in terms of equivalent currents, and these relations are substituted into the interior and exterior SIEs. This preserves standard SIE operator assembly and confines the surface-parameter dependence to local coupling terms. The same GSTCs are recast as a least-squares problem for reciprocal surface parameters, with emphasis on passive lossless synthesis. These designs require local conservation of normal power. One or several prescribed transformations are fitted using a common tensor set. Spherical and circular-arc spindle examples demonstrate dipole impedance matching and polarization conversion for uniform and spatially varying sheets, with simulated fields agreeing with prescribed targets and independent reference solutions. In the polarization-conversion example, adding a complementary transformation uniquely determines the surface parameters within the reciprocal lossless model.</p>
+      
+
+      
+      
+
+      
+
+      
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2026-12-21</dd></div>
+        <div><dt>Rank</dt><dd>#0 · 0.0000</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 2612.35442v1</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+      </ul>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/2612.35442v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-physics-site/">
+          <img class="mark" src="/research-forge-physics-site/assets/logos/physics.svg" alt="" width="28" height="28">
+          <span>Research Forge — Physics</span>
+        </a>
+        <p>Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.</p>
+        <p class="muted">Week 2026-W52 · 120 papers · 9 topics · 4 prototypes · 2 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-physics-site/papers/">Papers</a><a href="/research-forge-physics-site/topics/">Topics</a><a href="/research-forge-physics-site/radar/">Code Radar</a><a href="/research-forge-physics-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-physics-site/library/">Datasets &amp; tools</a><a href="/research-forge-physics-site/issues/">Weekly Letter</a><a href="/research-forge-physics-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-physics-site/llms.txt">llms.txt</a><a href="/research-forge-physics-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-physics-site/api/v1/index.json">JSON API</a><a href="/research-forge-physics-site/feed.xml">RSS</a><a href="/research-forge-physics-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-physics-site/assets/site.js" defer></script>
+</body>
+</html>

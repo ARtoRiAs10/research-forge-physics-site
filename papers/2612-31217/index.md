@@ -4,7 +4,7 @@
 - Authors: Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3065
+- Rank: #45 · Score: 0.3028
 - Topics: Physics-Informed ML, Plasma & Fusion, Fluid Dynamics
 
 ## Abstract

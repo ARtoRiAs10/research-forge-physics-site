@@ -4,7 +4,7 @@
 - Authors: J. J. Lou, R. M. Oszwaldowski, A. R. Mills, E. Acuna, M. D. Reed, J. J. Lutz, S. Misra, W. Mengesha, P. A. Sharma, D. R. Luhman, R. M. Jock, S. G. Carter
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3116
+- Rank: #36 · Score: 0.3080
 - Topics: Computational Methods, Condensed Matter, Quantum Computing & Simulation
 
 ## Abstract

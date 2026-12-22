@@ -4,7 +4,7 @@
 - Authors: Hayato Motohashi
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3034
+- Rank: #47 · Score: 0.2997
 - Topics: Computational Methods, Astrophysics, Statistical Mechanics
 
 ## Abstract
