@@ -2,14 +2,14 @@
   "name": "Research Forge — Physics",
   "domain": "physics",
   "description": "Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.",
-  "updated": "2026-12-22",
-  "build": "2026-12-22T15:03:17.677435+00:00",
+  "updated": "2026-12-23",
+  "build": "2026-12-23T14:56:26.798249+00:00",
   "counts": {
-    "papers": 120,
+    "papers": 180,
     "topics": 9,
-    "prototypes": 4,
+    "prototypes": 6,
     "issues": 1,
-    "repos": 2
+    "repos": 3
   },
   "endpoints": {
     "papers": "/research-forge-physics-site/api/v1/papers.json",

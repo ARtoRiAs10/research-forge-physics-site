@@ -4,7 +4,7 @@
 - Authors: Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3183
+- Rank: #38 · Score: 0.3147
 - Topics: Statistical Mechanics, Condensed Matter
 
 ## Abstract

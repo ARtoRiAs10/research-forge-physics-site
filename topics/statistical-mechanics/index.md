@@ -7,18 +7,20 @@ Ising models, phase transitions, entropy, non-equilibrium.
 - [Boundary and gate dependence of the dephasing response in kicked Ising circuits](/research-forge-physics-site/papers/2612-31086/index.md) — score 0.276
 - [Compression of 2D quantum circuits with belief propagation](/research-forge-physics-site/papers/2612-31134/index.md) — score 0.285
 - [A random matrix theory of cellular memory](/research-forge-physics-site/papers/2612-31184/index.md) — score 0.288
-- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.381
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.377
 - [Conifold Cartography and Monodromy Staircases in the Flux Landscape](/research-forge-physics-site/papers/2612-31213/index.md) — score 0.296
-- [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — score 0.333
+- [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — score 0.329
 - [One-loop effective potential for the non-local scalar electrodynamics](/research-forge-physics-site/papers/2612-31269/index.md) — score 0.293
-- [Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices](/research-forge-physics-site/papers/2612-31282/index.md) — score 0.330
+- [Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices](/research-forge-physics-site/papers/2612-31282/index.md) — score 0.326
 - [Spectral chaos in discrete classical systems](/research-forge-physics-site/papers/2612-31305/index.md) — score 0.280
-- [An exact solution to the three-dimensional Ising model: the arithmetic construction](/research-forge-physics-site/papers/2612-31314/index.md) — score 0.318
+- [An exact solution to the three-dimensional Ising model: the arithmetic construction](/research-forge-physics-site/papers/2612-31314/index.md) — score 0.315
 - [Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures](/research-forge-physics-site/papers/2612-31332/index.md) — score 0.280
 - [Flexible quantum error correction in silicon](/research-forge-physics-site/papers/2612-31343/index.md) — score 0.302
 - [Bypassing slow metastable relaxation by shaping quantum fluctuations](/research-forge-physics-site/papers/2612-31354/index.md) — score 0.285
 - [Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators](/research-forge-physics-site/papers/2612-35322/index.md) — score 0.310
 - [Persistent spin dynamics in the disordered kagome lattice antiferromagnet K2Co2Mg3Si12O30](/research-forge-physics-site/papers/2612-35467/index.md) — score 0.299
-- [Noncommutative curvature and phase structure: an exactly solvable quartic matrix model](/research-forge-physics-site/papers/2612-35490/index.md) — score 0.329
-- [Towards $p$-adic Supersymmetric Gauge Theories](/research-forge-physics-site/papers/2612-35492/index.md) — score 0.341
-- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-physics-site/papers/2612-35517/index.md) — score 0.340
+- [Noncommutative curvature and phase structure: an exactly solvable quartic matrix model](/research-forge-physics-site/papers/2612-35490/index.md) — score 0.325
+- [Towards $p$-adic Supersymmetric Gauge Theories](/research-forge-physics-site/papers/2612-35492/index.md) — score 0.337
+- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-physics-site/papers/2612-35517/index.md) — score 0.336
+- [Null Cone Quantization and the Counting of States in Three-Dimensional Gravity](/research-forge-physics-site/papers/2612-37643/index.md) — score 0.342
+- [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](/research-forge-physics-site/papers/2612-37680/index.md) — score 0.357

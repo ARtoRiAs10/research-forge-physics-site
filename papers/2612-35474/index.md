@@ -4,7 +4,7 @@
 - Authors: Rabsan Galib Ahmed, Sujeet Bhalerao, Sungjai Lee, Felix Leditzky, Debbie Leung, Luke Schaeffer, Graeme Smith
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3213
+- Rank: #35 · Score: 0.3175
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

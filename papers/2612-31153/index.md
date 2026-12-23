@@ -4,7 +4,7 @@
 - Authors: Alexander Braun
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3123
+- Rank: #48 · Score: 0.3087
 - Topics: Optics & Photonics
 
 ## Abstract

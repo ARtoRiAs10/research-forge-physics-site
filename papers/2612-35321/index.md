@@ -4,7 +4,7 @@
 - Authors: Sri Maddukuri, Pinar Akcora, Sinan Keten
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3134
+- Rank: #46 · Score: 0.3096
 - Topics: Computational Methods, Quantum Computing & Simulation
 
 ## Abstract

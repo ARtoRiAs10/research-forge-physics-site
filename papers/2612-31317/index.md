@@ -4,7 +4,7 @@
 - Authors: Stefano Giusto, Anthony Houppe, Rodolfo Russo
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3178
+- Rank: #41 · Score: 0.3142
 - Topics: Physics-Informed ML
 
 ## Abstract

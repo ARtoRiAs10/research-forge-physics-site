@@ -4,7 +4,7 @@
 - Authors: Ryu Hayakawa
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3327
+- Rank: #26 · Score: 0.3291
 - Topics: Statistical Mechanics
 
 ## Abstract

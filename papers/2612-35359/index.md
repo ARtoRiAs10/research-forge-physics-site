@@ -4,7 +4,7 @@
 - Authors: Ivan Dornic
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3171
+- Rank: #42 · Score: 0.3134
 - Topics: Condensed Matter
 
 ## Abstract

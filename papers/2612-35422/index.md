@@ -4,7 +4,7 @@
 - Authors: Saurabh Yeole, Dipanjan Mukherjee, Andrea Mignone, Gianluigi Bodo, Ameya Uday Nagdeo
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #30 · Score: 0.3166
+- Rank: #43 · Score: 0.3129
 - Topics: Plasma & Fusion, Computational Methods
 
 ## Abstract

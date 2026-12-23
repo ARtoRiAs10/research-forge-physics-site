@@ -4,18 +4,29 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "paper_ids": [
+        "2612.37649",
         "2612.35386",
         "2612.31208",
+        "2612.37728",
         "2612.31147",
         "2612.35380",
+        "2612.37680",
+        "2612.37571",
         "2612.35461",
+        "2612.37557",
         "2612.35499",
+        "2612.37643",
         "2612.35464",
+        "2612.37460",
         "2612.31066",
+        "2612.37708",
         "2612.35492",
+        "2612.37712",
         "2612.35517",
+        "2612.37742",
+        "2612.37677",
         "2612.35339",
         "2612.35403",
         "2612.35496",
@@ -24,45 +35,44 @@
         "2612.35453",
         "2612.31282",
         "2612.31319",
+        "2612.37743",
         "2612.31353",
         "2612.35490",
         "2612.35356",
         "2612.35441",
         "2612.35474",
         "2612.35434",
+        "2612.37495",
         "2612.31314",
         "2612.31076",
         "2612.35518",
         "2612.31317",
         "2612.35359",
         "2612.35422",
+        "2612.37498",
+        "2612.37474",
         "2612.35321",
         "2612.31330",
         "2612.31153",
-        "2612.31189",
-        "2612.35322",
-        "2612.31347",
-        "2612.31064",
-        "2612.35502",
-        "2612.31044",
-        "2612.35303",
-        "2612.31187",
-        "2612.35446",
-        "2612.31229",
-        "2612.35435",
-        "2612.31217",
-        "2612.35419",
-        "2612.31043",
-        "2612.35373",
-        "2612.35400",
-        "2612.35467"
+        "2612.37454",
+        "2612.37663"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.35386",
+          "paper_id": "2612.37649",
           "rank": 1,
+          "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
+          "score": 0.400252,
+          "topics": [
+            "condensed-matter"
+          ],
+          "one_line": "Practically, we show that a few iterations of OQSD can prepare a QPE initial state that reduces the total time of QPE by a factor of ten to a few hundred on a 14-site Hubbard chain and a $4\\times6$ $J"
+        },
+        {
+          "paper_id": "2612.35386",
+          "rank": 2,
           "title": "Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity",
-          "score": 0.387705,
+          "score": 0.383942,
           "topics": [
             "astrophysics"
           ],
@@ -70,49 +80,39 @@
         },
         {
           "paper_id": "2612.31208",
-          "rank": 2,
+          "rank": 3,
           "title": "Complete D3-brane actions at order $(α')^2$",
-          "score": 0.381082,
+          "score": 0.377489,
           "topics": [
             "physics-informed-ml",
             "statistical-mechanics"
           ],
           "one_line": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields."
-        },
-        {
-          "paper_id": "2612.31147",
-          "rank": 3,
-          "title": "SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits",
-          "score": 0.361487,
-          "topics": [
-            "astrophysics"
-          ],
-          "one_line": "We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program."
         }
       ],
       "rising_topics": [
         {
           "topic": "computational-methods",
-          "count": 17
-        },
-        {
-          "topic": "quantum-computing-simulation",
-          "count": 12
-        },
-        {
-          "topic": "statistical-mechanics",
-          "count": 11
+          "count": 14
         },
         {
           "topic": "condensed-matter",
-          "count": 9
+          "count": 13
         },
         {
-          "topic": "plasma-fusion",
+          "topic": "physics-informed-ml",
+          "count": 12
+        },
+        {
+          "topic": "quantum-computing-simulation",
+          "count": 10
+        },
+        {
+          "topic": "statistical-mechanics",
           "count": 9
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity; #2 Complete D3-brane actions at order $(α')^2$; #3 SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits. Active topics: computational-methods (17), quantum-computing-simulation (12), statistical-mechanics (11), condensed-matter (9), plasma-fusion (9).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #2 Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity; #3 Complete D3-brane actions at order $(α')^2$. Active topics: computational-methods (14), condensed-matter (13), physics-informed-ml (12), quantum-computing-simulation (10), statistical-mechanics (9).",
       "issue_number": 1
     }
   ]

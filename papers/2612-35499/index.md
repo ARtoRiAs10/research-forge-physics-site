@@ -4,7 +4,7 @@
 - Authors: Ewoud Wempe, Chervin F. P. Laporte
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3472
+- Rank: #11 · Score: 0.3435
 - Topics: Computational Methods, Fluid Dynamics
 
 ## Abstract
