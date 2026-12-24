@@ -4,7 +4,7 @@
 - Authors: Tomáš Bezděk, Tobias Köppl, Barbara Wohlmuth
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3569
+- Rank: #8 · Score: 0.3532
 - Topics: Computational Methods, Quantum Computing & Simulation, Fluid Dynamics
 
 ## Abstract

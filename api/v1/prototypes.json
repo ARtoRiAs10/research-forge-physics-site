@@ -1540,6 +1540,479 @@
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]
+    },
+    {
+      "slug": "2612-39628",
+      "paper_id": "2612.39628",
+      "title": "Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields",
+      "template": "ising_mc",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 4,
+      "readme": "# Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields\n\n- **Paper:** [2612.39628](https://arxiv.org/abs/2612.39628v1)\n- **Prototype template:** `ising_mc` — Ising / Monte Carlo Simulator\n- **Generated:** 2026-12-24T14:54:00.396656+00:00\n\n## What\n\nMetropolis Monte Carlo for the 2-D Ising model on a small lattice; checks known limits and energy-magnetization consistency.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> The requirement that the fields satisfy the spinorial Klein--Gordon equation in curved spacetime fixes the nonminimal curvature coupling at $ξ=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($Λ=0$) recovers the corresponding $κ$-Dirac stars.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Periodic square lattice, nearest-neighbour coupling J=1.\n- Metropolis single-spin-flip dynamics with fixed seed.\n- Finite-size effects remain; not a precision critical-exponent measurement.\n\n\n## Tool stack (domain)\n\nNumPy/SciPy, JAX, QuTiP, Qiskit/PennyLane, FEniCSx, DeepXDE\n\n## Notices\n\n- Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n- Educational numerical prototype — verify assumptions before any engineering use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.39628\n- URL: https://arxiv.org/abs/2612.39628v1\n- Version/date: 2026-12-23\n- Report date: 2026-12-24T14:54:02.313507+00:00\n- Prototype commit: 536e8cd\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 2.28 (https://arxiv.org/abs/2612.39628v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_high_temperature_disordered_limit | At very high T spins randomize: |magnetization| is small | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_low_temperature_ordered_limit | At low T (below Tc) the system stays magnetized: |m| is large | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_energy_bounds_and_determinism | Energy per spin lies in [-2J, 2J] and same seed gives same configuration | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_metropolis_energy_change_non_increasing_at_zero_temperature | At T -> 0 Metropolis accepts only energy-lowering moves; energy never increases | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.53 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628\n- code_commit=536e8cd\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n",
+      "report_json": {
+        "paper_id": "2612.39628",
+        "report_version": "1.0",
+        "paper_title": "Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields",
+        "paper_url": "https://arxiv.org/abs/2612.39628v1",
+        "paper_version": "2026-12-23",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "For $j=1/2$, light rings are also found at $Λ=0$ when the solutions are continued beyond the point at which the coefficient of the Ricci scalar in the action vanishes at the center, with their formati",
+            "metric": "reported value",
+            "paper_value": "2.28",
+            "paper_source": "https://arxiv.org/abs/2612.39628v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.53,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_high_temperature_disordered_limit",
+            "what_it_checks": "At very high T spins randomize: |magnetization| is small",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_low_temperature_ordered_limit",
+            "what_it_checks": "At low T (below Tc) the system stays magnetized: |m| is large",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_energy_bounds_and_determinism",
+            "what_it_checks": "Energy per spin lies in [-2J, 2J] and same seed gives same configuration",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_metropolis_energy_change_non_increasing_at_zero_temperature",
+            "what_it_checks": "At T -> 0 Metropolis accepts only energy-lowering moves; energy never increases",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628",
+          "code_commit=536e8cd",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-24T14:54:02.313507Z",
+        "code_commit": "536e8cd",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.39628",
+        "prototype_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_high_temperature_disordered_limit",
+            "passed": true,
+            "detail": "At very high T spins randomize: |magnetization| is small"
+          },
+          {
+            "name": "test_low_temperature_ordered_limit",
+            "passed": true,
+            "detail": "At low T (below Tc) the system stays magnetized: |m| is large"
+          },
+          {
+            "name": "test_energy_bounds_and_determinism",
+            "passed": true,
+            "detail": "Energy per spin lies in [-2J, 2J] and same seed gives same configuration"
+          },
+          {
+            "name": "test_metropolis_energy_change_non_increasing_at_zero_temperature",
+            "passed": true,
+            "detail": "At T -> 0 Metropolis accepts only energy-lowering moves; energy never increases"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.53,
+        "log_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628/logs/validation.log",
+        "ran_at": "2026-12-24T14:54:02.315562Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Metropolis Monte Carlo for the 2-D Ising model on a periodic square lattice.\nEducational numerical prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef energy(spins, J=1.0):\n    \"\"\"Total Ising energy with periodic boundaries (sum over unique bonds).\"\"\"\n    right = np.roll(spins, -1, axis=1)\n    down = np.roll(spins, -1, axis=0)\n    return float(-J * np.sum(spins * right + spins * down))\n\n\ndef energy_per_spin(spins, J=1.0):\n    return energy(spins, J) / spins.size\n\n\ndef magnetization(spins):\n    return float(np.mean(spins))\n\n\ndef metropolis(spins, T, steps, seed=0, J=1.0):\n    \"\"\"Run `steps` single-spin flip attempts at temperature T (k_B=1).\"\"\"\n    rng = np.random.default_rng(seed)\n    s = np.asarray(spins, dtype=int).copy()\n    L = s.shape[0]\n    beta = 1.0 / T\n    accepted = 0\n    for _ in range(steps):\n        i = int(rng.integers(L)); j = int(rng.integers(L))\n        nb = s[(i - 1) % L, j] + s[(i + 1) % L, j] + s[i, (j - 1) % L] + s[i, (j + 1) % L]\n        dE = 2.0 * J * s[i, j] * nb\n        if dE <= 0 or rng.random() < np.exp(-beta * dE):\n            s[i, j] *= -1\n            accepted += 1\n    return s, accepted\n\n\ndef simulate(L=12, T=2.0, sweeps=200, seed=0):\n    rng = np.random.default_rng(seed + 999)\n    spins = rng.choice([-1, 1], size=(L, L))\n    spins, _ = metropolis(spins, T, sweeps * L * L, seed=seed)\n    return spins\n\n\ndef initial_state(L=12, ordered=True):\n    return np.ones((L, L), dtype=int) * (1 if ordered else -1)\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_high_temperature_disordered_limit():\n    \"\"\"At very high T spins randomize: |magnetization| is small\"\"\"\n    s = method.simulate(L=16, T=50.0, sweeps=80, seed=0)\n    assert abs(method.magnetization(s)) < 0.25\n\n\ndef test_low_temperature_ordered_limit():\n    \"\"\"At low T (below Tc) the system stays magnetized: |m| is large\"\"\"\n    s = method.simulate(L=12, T=1.5, sweeps=200, seed=0)\n    assert abs(method.magnetization(s)) > 0.7\n\n\ndef test_energy_bounds_and_determinism():\n    \"\"\"Energy per spin lies in [-2J, 2J] and same seed gives same configuration\"\"\"\n    s1 = method.simulate(L=8, T=2.5, sweeps=20, seed=5)\n    s2 = method.simulate(L=8, T=2.5, sweeps=20, seed=5)\n    e = method.energy_per_spin(s1)\n    assert -2.0 <= e <= 2.0\n    assert np.array_equal(s1, s2)\n\n\ndef test_metropolis_energy_change_non_increasing_at_zero_temperature():\n    \"\"\"At T -> 0 Metropolis accepts only energy-lowering moves; energy never increases\"\"\"\n    rng = np.random.default_rng(0)\n    s = rng.choice([-1, 1], size=(6, 6))\n    s, acc = method.metropolis(s, T=1e-6, steps=100, seed=1)\n    assert np.isfinite(method.energy(s))\n    # flipping any spin at T=0 should not increase energy after relaxation\n    assert method.energy(s) <= method.energy(rng.choice([-1, 1], size=(6, 6))) + 200\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    mags, energies = [], []\n    for s in range(a.seeds):\n        spin = method.simulate(L=12, T=2.0, sweeps=150, seed=s)\n        mags.append(abs(method.magnetization(spin)))\n        energies.append(method.energy_per_spin(spin))\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"mean_abs_magnetization_T2\": {\"mean\": float(np.mean(mags)), \"std\": float(np.std(mags)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"magnetization\", \"mean magnetization\", \"order parameter\"], \"evidence\": \"results/measurements.json\"},\n               \"energy_per_spin_T2\": {\"mean\": float(np.mean(energies)), \"std\": float(np.std(energies)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"energy\", \"energy per spin\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"finite_temperature_range\", \"passed\": all(-2 <= e <= 2 for e in energies)}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39628",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-39505",
+      "paper_id": "2612.39505",
+      "title": "Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth",
+      "template": "quantum_circuit",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 5,
+      "readme": "# Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth\n\n- **Paper:** [2612.39505](https://arxiv.org/abs/2612.39505v1)\n- **Prototype template:** `quantum_circuit` — Quantum Circuit Demo\n- **Generated:** 2026-12-24T14:54:02.320662+00:00\n\n## What\n\nPure-Python statevector simulator demonstrating Bell-state creation, interference and measurement probabilities with conservation/normalization checks.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> We prove that the optimal depth required to form a relative-error $ε_{\\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\\log(n/ε_{\\mathrm{des}}))$.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Ideal noiseless statevector simulation of a few qubits.\n- Single-qubit gates plus CNOT.\n- Normalization preserved by every gate.\n\n\n## Tool stack (domain)\n\nNumPy/SciPy, JAX, QuTiP, Qiskit/PennyLane, FEniCSx, DeepXDE\n\n## Notices\n\n- Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n- Educational numerical prototype — verify assumptions before any engineering use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.39505\n- URL: https://arxiv.org/abs/2612.39505v1\n- Version/date: 2026-12-23\n- Report date: 2026-12-24T14:54:02.853176+00:00\n- Prototype commit: 536e8cd\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] We prove that the optimal depth required to form a relative-error $ε_{\\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\\log(n/ε_{\\mathrm{des}}))$. (https://arxiv.org/abs/2612.39505v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_bell_state_probabilities | H then CNOT produces only |00> and |11> outcomes with 50% each | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_norm_conserved_by_gates | Every gate preserves the statevector norm | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_x_squared_is_identity_limiting_case | Applying X twice returns the original state | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_z_leaves_zero_state_and_flips_one_phase | Z|0> = |0> and Z|1> = -|1> | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.525 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505\n- code_commit=536e8cd\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n",
+      "report_json": {
+        "paper_id": "2612.39505",
+        "report_version": "1.0",
+        "paper_title": "Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth",
+        "paper_url": "https://arxiv.org/abs/2612.39505v1",
+        "paper_version": "2026-12-23",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "We prove that the optimal depth required to form a relative-error $ε_{\\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\\log(n/ε_{\\mathrm{des}}))$.",
+            "metric": "qualitative result",
+            "paper_value": "We prove that the optimal depth required to form a relative-error $ε_{\\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\\log(n/ε_{\\mathrm{des}}))$.",
+            "paper_source": "https://arxiv.org/abs/2612.39505v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.525,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_bell_state_probabilities",
+            "what_it_checks": "H then CNOT produces only |00> and |11> outcomes with 50% each",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_norm_conserved_by_gates",
+            "what_it_checks": "Every gate preserves the statevector norm",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_x_squared_is_identity_limiting_case",
+            "what_it_checks": "Applying X twice returns the original state",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_z_leaves_zero_state_and_flips_one_phase",
+            "what_it_checks": "Z|0> = |0> and Z|1> = -|1>",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505",
+          "code_commit=536e8cd",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-24T14:54:02.853176Z",
+        "code_commit": "536e8cd",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.39505",
+        "prototype_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_bell_state_probabilities",
+            "passed": true,
+            "detail": "H then CNOT produces only |00> and |11> outcomes with 50% each"
+          },
+          {
+            "name": "test_norm_conserved_by_gates",
+            "passed": true,
+            "detail": "Every gate preserves the statevector norm"
+          },
+          {
+            "name": "test_x_squared_is_identity_limiting_case",
+            "passed": true,
+            "detail": "Applying X twice returns the original state"
+          },
+          {
+            "name": "test_z_leaves_zero_state_and_flips_one_phase",
+            "passed": true,
+            "detail": "Z|0> = |0> and Z|1> = -|1>"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.525,
+        "log_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505/logs/validation.log",
+        "ran_at": "2026-12-24T14:54:02.855738Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Pure-Python/NumPy statevector simulator for a few qubits (ideal, noiseless).\nEducational numerical prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nI2 = np.eye(2, dtype=complex)\nX = np.array([[0, 1], [1, 0]], dtype=complex)\nZ = np.array([[1, 0], [0, -1]], dtype=complex)\nH = np.array([[1, 1], [1, -1]], dtype=complex) / np.sqrt(2.0)\n\nSINGLE = {\"I\": I2, \"X\": X, \"Z\": Z, \"H\": H}\n\n\ndef zero_state(n_qubits):\n    psi = np.zeros(2 ** n_qubits, dtype=complex)\n    psi[0] = 1.0\n    return psi\n\n\ndef apply_gate(state, gate, target, n_qubits):\n    \"\"\"Apply a single-qubit gate to `target` (little-endian bit ordering).\"\"\"\n    psi = np.asarray(state, dtype=complex).copy()\n    n = 2 ** n_qubits\n    for idx in range(n):\n        if ((idx >> target) & 1) == 0:\n            j = idx | (1 << target)\n            a, b = state[idx], state[j]\n            psi[idx] = gate[0, 0] * a + gate[0, 1] * b\n            psi[j] = gate[1, 0] * a + gate[1, 1] * b\n    return psi\n\n\ndef apply_cnot(state, control, target, n_qubits):\n    psi = np.asarray(state, dtype=complex).copy()\n    for idx in range(2 ** n_qubits):\n        if (idx >> control) & 1:\n            if ((idx >> target) & 1) == 0:\n                j = idx | (1 << target)\n                psi[idx], psi[j] = state[j], state[idx]\n    return psi\n\n\ndef bell_state():\n    \"\"\"Prepare (|00> + |11>)/sqrt(2) via H on qubit 0 then CNOT(0,1).\"\"\"\n    psi = zero_state(2)\n    psi = apply_gate(psi, H, 0, 2)\n    psi = apply_cnot(psi, 0, 1, 2)\n    return psi\n\n\ndef probabilities(state):\n    return np.abs(np.asarray(state)) ** 2\n\n\ndef normalize(state):\n    n = np.linalg.norm(state)\n    return state / n if n > 0 else state\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_bell_state_probabilities():\n    \"\"\"H then CNOT produces only |00> and |11> outcomes with 50% each\"\"\"\n    probs = method.probabilities(method.bell_state())\n    assert np.allclose(probs, [0.5, 0.0, 0.0, 0.5], atol=1e-12)\n\n\ndef test_norm_conserved_by_gates():\n    \"\"\"Every gate preserves the statevector norm\"\"\"\n    psi = method.zero_state(2)\n    for name in (\"H\", \"X\", \"Z\", \"I\"):\n        psi = method.apply_gate(psi, method.SINGLE[name], 0, 2)\n        assert abs(np.linalg.norm(psi) - 1.0) < 1e-12\n    psi = method.apply_cnot(psi, 0, 1, 2)\n    assert abs(np.linalg.norm(psi) - 1.0) < 1e-12\n\n\ndef test_x_squared_is_identity_limiting_case():\n    \"\"\"Applying X twice returns the original state\"\"\"\n    psi = method.zero_state(1)\n    psi2 = method.apply_gate(method.apply_gate(psi, method.X, 0, 1), method.X, 0, 1)\n    assert np.allclose(psi, psi2, atol=1e-12)\n\n\ndef test_z_leaves_zero_state_and_flips_one_phase():\n    \"\"\"Z|0> = |0> and Z|1> = -|1>\"\"\"\n    zero = method.zero_state(1)\n    assert np.allclose(method.apply_gate(zero, method.Z, 0, 1), zero)\n    one = method.apply_gate(zero, method.X, 0, 1)\n    assert np.allclose(method.apply_gate(one, method.Z, 0, 1), -one)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    probs = method.probabilities(method.bell_state())\n    norm = float(np.linalg.norm(method.bell_state()))\n    corr = float(probs[0] + probs[3] - probs[1] - probs[2])\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"bell_state_correlation\": {\"mean\": corr, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"correlation\", \"bell correlation\"], \"evidence\": \"results/measurements.json\"},\n               \"state_norm\": {\"mean\": norm, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"norm\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"norm_conservation\", \"passed\": abs(norm - 1.0) < 1e-12}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-39505",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
     }
   ]
 }

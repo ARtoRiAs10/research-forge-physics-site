@@ -4,7 +4,7 @@
 - Authors: Alexander Schmidhuber, Aram W. Harrow
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3355
+- Rank: #28 · Score: 0.3317
 - Topics: Physics-Informed ML, Computational Methods, Condensed Matter
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: V. Lenzotti, R. Fioresi
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3260
+- Rank: #37 · Score: 0.3225
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

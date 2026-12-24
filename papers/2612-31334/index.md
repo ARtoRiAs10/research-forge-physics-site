@@ -4,7 +4,7 @@
 - Authors: Giacomo Monari
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3297
+- Rank: #33 · Score: 0.3262
 - Topics: Physics-Informed ML
 
 ## Abstract

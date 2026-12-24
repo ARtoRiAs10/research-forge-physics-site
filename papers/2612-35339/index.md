@@ -4,7 +4,7 @@
 - Authors: Wen-jun Shi, Carlo Cafaro
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3342
+- Rank: #30 · Score: 0.3305
 - Topics: Quantum Computing & Simulation, Computational Methods
 
 ## Abstract

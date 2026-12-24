@@ -4,7 +4,7 @@
 - Authors: Nikita Zaigraev
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3302
+- Rank: #32 · Score: 0.3265
 - Topics: Physics-Informed ML
 
 ## Abstract

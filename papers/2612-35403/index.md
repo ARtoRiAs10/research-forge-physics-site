@@ -4,7 +4,7 @@
 - Authors: Bruno Fernandes, Vasco Gonçalves, Shota Komatsu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3323
+- Rank: #31 · Score: 0.3286
 - Topics: Astrophysics
 
 ## Abstract

@@ -5,7 +5,7 @@
       "id": "quantum-computing-simulation",
       "name": "Quantum Computing & Simulation",
       "description": "Quantum circuits, algorithms, open quantum systems, quantum simulation.",
-      "count": 20,
+      "count": 22,
       "paper_ids": [
         "2612.31066",
         "2612.31076",
@@ -26,14 +26,16 @@
         "2612.35380",
         "2612.35464",
         "2612.35474",
-        "2612.37663"
+        "2612.37663",
+        "2612.39471",
+        "2612.39505"
       ]
     },
     {
       "id": "condensed-matter",
       "name": "Condensed Matter",
       "description": "Solid-state, strongly correlated systems, magnetism, superconductivity.",
-      "count": 22,
+      "count": 27,
       "paper_ids": [
         "2612.31086",
         "2612.31101",
@@ -56,14 +58,19 @@
         "2612.37649",
         "2612.37677",
         "2612.37680",
-        "2612.37712"
+        "2612.37712",
+        "2612.39471",
+        "2612.39505",
+        "2612.39546",
+        "2612.39561",
+        "2612.39674"
       ]
     },
     {
       "id": "fluid-dynamics",
       "name": "Fluid Dynamics",
       "description": "Navier-Stokes, turbulence, multiphase flow, plasma fluid models.",
-      "count": 12,
+      "count": 13,
       "paper_ids": [
         "2612.31189",
         "2612.31214",
@@ -76,14 +83,15 @@
         "2612.35499",
         "2612.37495",
         "2612.37728",
-        "2612.37742"
+        "2612.37742",
+        "2612.39672"
       ]
     },
     {
       "id": "plasma-fusion",
       "name": "Plasma & Fusion",
       "description": "Plasma physics, fusion confinement, kinetic and MHD models.",
-      "count": 12,
+      "count": 14,
       "paper_ids": [
         "2612.31044",
         "2612.31217",
@@ -96,14 +104,16 @@
         "2612.35422",
         "2612.35490",
         "2612.35502",
-        "2612.37495"
+        "2612.37495",
+        "2612.39546",
+        "2612.39621"
       ]
     },
     {
       "id": "computational-methods",
       "name": "Computational Methods",
       "description": "Numerical algorithms, PDE solvers, monte carlo, ML for simulation.",
-      "count": 30,
+      "count": 33,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -134,14 +144,17 @@
         "2612.37557",
         "2612.37663",
         "2612.37677",
-        "2612.37743"
+        "2612.37743",
+        "2612.39471",
+        "2612.39526",
+        "2612.39700"
       ]
     },
     {
       "id": "astrophysics",
       "name": "Astrophysics",
       "description": "Cosmology, galaxies, gravitational dynamics, compact objects.",
-      "count": 19,
+      "count": 20,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -161,14 +174,15 @@
         "2612.35461",
         "2612.37454",
         "2612.37643",
-        "2612.37742"
+        "2612.37742",
+        "2612.39677"
       ]
     },
     {
       "id": "statistical-mechanics",
       "name": "Statistical Mechanics",
       "description": "Ising models, phase transitions, entropy, non-equilibrium.",
-      "count": 22,
+      "count": 25,
       "paper_ids": [
         "2612.31043",
         "2612.31064",
@@ -191,14 +205,17 @@
         "2612.35492",
         "2612.35517",
         "2612.37643",
-        "2612.37680"
+        "2612.37680",
+        "2612.39546",
+        "2612.39628",
+        "2612.39674"
       ]
     },
     {
       "id": "physics-informed-ml",
       "name": "Physics-Informed ML",
       "description": "PINNs, neural operators, symmetry-preserving and conservation-aware ML.",
-      "count": 20,
+      "count": 23,
       "paper_ids": [
         "2612.31091",
         "2612.31208",
@@ -219,14 +236,17 @@
         "2612.37571",
         "2612.37677",
         "2612.37708",
-        "2612.37728"
+        "2612.37728",
+        "2612.39518",
+        "2612.39546",
+        "2612.39767"
       ]
     },
     {
       "id": "optics-photonics",
       "name": "Optics & Photonics",
       "description": "Electromagnetics, photonics, optical cavities, imaging.",
-      "count": 11,
+      "count": 12,
       "paper_ids": [
         "2612.31044",
         "2612.31104",
@@ -238,7 +258,8 @@
         "2612.31354",
         "2612.35322",
         "2612.35435",
-        "2612.37663"
+        "2612.37663",
+        "2612.39644"
       ]
     }
   ]

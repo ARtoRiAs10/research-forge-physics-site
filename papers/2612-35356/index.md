@@ -4,7 +4,7 @@
 - Authors: Fernando Granha Jeronimo
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3220
+- Rank: #43 · Score: 0.3183
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

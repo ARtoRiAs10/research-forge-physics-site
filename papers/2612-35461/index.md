@@ -4,7 +4,7 @@
 - Authors: Vedant Chandra, William Cerny, Rohan P. Naidu, Charlie Conroy, Marla Geha, Risa H. Wechsler, Phillip A. Cargile, Alexander P. Ji, Ana Bonaca, Lina Necib, Jacob Nibauer
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3515
+- Rank: #12 · Score: 0.3478
 - Topics: Astrophysics
 
 ## Abstract

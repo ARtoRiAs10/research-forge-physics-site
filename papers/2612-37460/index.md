@@ -4,7 +4,7 @@
 - Authors: Vincent Steffan, Shin Ho Choe
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.3402
+- Rank: #19 · Score: 0.3364
 - Topics: Condensed Matter
 
 ## Abstract

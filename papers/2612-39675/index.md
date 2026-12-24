@@ -1,0 +1,16 @@
+# Where does the charge go? Encrypted quantum cloning under a conservation law
+
+- Paper: [2612.39675](https://arxiv.org/abs/2612.39675v1)
+- Authors: Nalan Kandirmaz
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Encrypted quantum cloning distributes an unknown qubit among several encrypted signals, each recoverable with a shared key. We ask what quantum confidentiality costs when the encoder must respect a conservation law and so be covariant under a $U(1)$ symmetry with a transversal charge, and answer it by following where the logical charge goes. A charge budget set by the access structure shows that perfect recovery confines the input-dependent charge to the intersection of the authorized sets, which in encrypted cloning is the key; covariance, perfect recovery and a secret key are therefore incompatible. Perfect secrecy of every individual share instead forces the whole logical charge into a discarded reservoir, rules out isometric encoders, and limits the recovery fidelity to $F_e\le\frac12[1+\sqrt{1-(ΔT_L/ΔT_R)^2}]$. For two clones and a two-qubit key we construct explicit covariant encoders and decoders from the Higuchi-Sudbery state: one keeps every output qubit secret, the other keeps the whole key and every signal secret, by pairing that state with its complex conjugate so that the key's coherences cancel, and pays for it in fidelity. A concave relaxation bounds every scheme from above; evaluated numerically, it gives evidence that enlarging the key improves the attainable fidelity for three clones under qubit secrecy. Dropping covariance, secrecy still leaves an exact imprint on any charge-conserving implementation driven by a control field: the discarded degrees of freedom hold on average one quantum more for input $|1\rangle$ than for $|0\rangle$, and their energy fluctuations limit recovery. For a coherent field of $\bar N$ photons this gives $1-F_e\gtrsim1/(16\bar N)$, whose leading coefficient an explicit scheme attains asymptotically. Encoding the qubit within a single charge sector, as in dual-rail qubits, removes the obstruction.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

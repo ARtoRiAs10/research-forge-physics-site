@@ -4,29 +4,37 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "paper_ids": [
+        "2612.39674",
         "2612.37649",
+        "2612.39526",
         "2612.35386",
         "2612.31208",
         "2612.37728",
         "2612.31147",
         "2612.35380",
         "2612.37680",
+        "2612.39546",
         "2612.37571",
         "2612.35461",
         "2612.37557",
+        "2612.39677",
         "2612.35499",
         "2612.37643",
         "2612.35464",
+        "2612.39700",
         "2612.37460",
+        "2612.39518",
         "2612.31066",
         "2612.37708",
         "2612.35492",
         "2612.37712",
+        "2612.39644",
         "2612.35517",
         "2612.37742",
         "2612.37677",
+        "2612.39672",
         "2612.35339",
         "2612.35403",
         "2612.35496",
@@ -35,84 +43,76 @@
         "2612.35453",
         "2612.31282",
         "2612.31319",
-        "2612.37743",
         "2612.31353",
+        "2612.37743",
+        "2612.39561",
         "2612.35490",
+        "2612.39628",
         "2612.35356",
         "2612.35441",
+        "2612.39505",
+        "2612.39621",
+        "2612.39767",
+        "2612.39471",
         "2612.35474",
-        "2612.35434",
-        "2612.37495",
-        "2612.31314",
-        "2612.31076",
-        "2612.35518",
-        "2612.31317",
-        "2612.35359",
-        "2612.35422",
-        "2612.37498",
-        "2612.37474",
-        "2612.35321",
-        "2612.31330",
-        "2612.31153",
-        "2612.37454",
-        "2612.37663"
+        "2612.35434"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.37649",
+          "paper_id": "2612.39674",
           "rank": 1,
+          "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+          "score": 0.43342,
+          "topics": [
+            "condensed-matter",
+            "statistical-mechanics"
+          ],
+          "one_line": "For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bo"
+        },
+        {
+          "paper_id": "2612.37649",
+          "rank": 2,
           "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
-          "score": 0.400252,
+          "score": 0.396489,
           "topics": [
             "condensed-matter"
           ],
           "one_line": "Practically, we show that a few iterations of OQSD can prepare a QPE initial state that reduces the total time of QPE by a factor of ten to a few hundred on a 14-site Hubbard chain and a $4\\times6$ $J"
         },
         {
-          "paper_id": "2612.35386",
-          "rank": 2,
-          "title": "Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity",
-          "score": 0.383942,
-          "topics": [
-            "astrophysics"
-          ],
-          "one_line": "After integrating over frequency, we use twisted cohomology to reduce the solution to eight master integrals at all PM orders, and we evaluate them by solving canonical differential equations."
-        },
-        {
-          "paper_id": "2612.31208",
+          "paper_id": "2612.39526",
           "rank": 3,
-          "title": "Complete D3-brane actions at order $(α')^2$",
-          "score": 0.377489,
+          "title": "Machine learning holomorphic modular forms via eta products",
+          "score": 0.38536,
           "topics": [
-            "physics-informed-ml",
-            "statistical-mechanics"
+            "computational-methods"
           ],
-          "one_line": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields."
+          "one_line": "We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods."
         }
       ],
       "rising_topics": [
-        {
-          "topic": "computational-methods",
-          "count": 14
-        },
         {
           "topic": "condensed-matter",
           "count": 13
         },
         {
-          "topic": "physics-informed-ml",
-          "count": 12
+          "topic": "computational-methods",
+          "count": 13
         },
         {
-          "topic": "quantum-computing-simulation",
-          "count": 10
+          "topic": "physics-informed-ml",
+          "count": 13
         },
         {
           "topic": "statistical-mechanics",
+          "count": 11
+        },
+        {
+          "topic": "quantum-computing-simulation",
           "count": 9
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #2 Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity; #3 Complete D3-brane actions at order $(α')^2$. Active topics: computational-methods (14), condensed-matter (13), physics-informed-ml (12), quantum-computing-simulation (10), statistical-mechanics (9).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Complexity of Real-Time Quantum Impurity Dynamics; #2 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #3 Machine learning holomorphic modular forms via eta products. Active topics: condensed-matter (13), computational-methods (13), physics-informed-ml (13), statistical-mechanics (11), quantum-computing-simulation (9).",
       "issue_number": 1
     }
   ]

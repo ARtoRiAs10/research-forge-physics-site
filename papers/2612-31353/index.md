@@ -4,7 +4,7 @@
 - Authors: Corey Jones
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3255
+- Rank: #38 · Score: 0.3220
 - Topics: Plasma & Fusion, Physics-Informed ML
 
 ## Abstract
