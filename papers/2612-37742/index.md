@@ -4,7 +4,7 @@
 - Authors: Mai Liao, Roberto J. Assef, Chao-Wei Tsai, Manuel Aravena, Román Fernández Aranda, Andrew W. Blain, Tanio Díaz-Santos, Peter Eisenhardt, J. González-López, Hyunsung D. Jun, Xiaofeng Li, Guodong Li, Lee R. Martin, Ana Posses, Devika Shobhana, Manuel Solimano, Daniel Stern, Andrey Vayner, Jingwen Wu, Dejene Zewdie
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3322
+- Rank: #34 · Score: 0.3285
 - Topics: Astrophysics, Fluid Dynamics
 
 ## Abstract

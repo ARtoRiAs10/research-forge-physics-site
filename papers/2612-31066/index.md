@@ -4,7 +4,7 @@
 - Authors: Charlie Petitjean, Frédéric Holweck
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3347
+- Rank: #28 · Score: 0.3313
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

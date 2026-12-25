@@ -4,7 +4,7 @@
 - Authors: Ilmar Gahramanov, Firdevs Karakus
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3334
+- Rank: #30 · Score: 0.3298
 - Topics: Statistical Mechanics, Fluid Dynamics
 
 ## Abstract

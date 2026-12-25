@@ -4,7 +4,7 @@
 - Authors: Bastien Duboeuf, Abhiram Kidambi, Axel Kleinschmidt
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3854
+- Rank: #3 · Score: 0.3816
 - Topics: Computational Methods
 
 ## Abstract

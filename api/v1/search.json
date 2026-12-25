@@ -10,7 +10,7 @@
         "statistical-mechanics"
       ],
       "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ ",
-      "score": 0.43342,
+      "score": 0.429657,
       "citations": 0
     },
     {
@@ -21,7 +21,7 @@
         "condensed-matter"
       ],
       "abstract": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized eigenvalue problem. Orthogonal QKD (OQKD) overcomes this challenge by preparing orthonormal Lanczos vectors, at the price of a block encoding of the Hamiltonian $H$. In this paper we propose an implementation of OQKD in wh",
-      "score": 0.396489,
+      "score": 0.392784,
       "citations": 0
     },
     {
@@ -32,7 +32,7 @@
         "computational-methods"
       ],
       "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also ",
-      "score": 0.38536,
+      "score": 0.381597,
       "citations": 0
     },
     {
@@ -43,7 +43,7 @@
         "astrophysics"
       ],
       "abstract": "We present the first analytic self-force calculation of a gravitational waveform with full velocity dependence. For a compact object scattering off a Schwarzschild black hole, we compute the quadrupolar waveform in retarded time at first order in the mass ratio. Our expansion in Newton's constant $G$ at fixed incoming velocity $v$ extends through sixth post-Minkowskian (PM) order, corresponding to",
-      "score": 0.380236,
+      "score": 0.376588,
       "citations": 0
     },
     {
@@ -55,7 +55,19 @@
         "statistical-mechanics"
       ],
       "abstract": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields. The M-theory calculation of the companion paper arXiv:2612.27028 determines these interactions for a restricted set of light-cone polarisations. To obtain a covariant action, including the worldvolume gauge field, we combine th",
-      "score": 0.373951,
+      "score": 0.370467,
+      "citations": 0
+    },
+    {
+      "id": "2612.41239",
+      "title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
+      "url": "/research-forge-physics-site/papers/2612-41239/",
+      "topics": [
+        "astrophysics",
+        "computational-methods"
+      ],
+      "abstract": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten o",
+      "score": 0.368705,
       "citations": 0
     },
     {
@@ -67,7 +79,18 @@
         "fluid-dynamics"
       ],
       "abstract": "We show that the nonlocal reductions of the nonlinear Schrödinger (NLS) equation follow from discrete symmetries of four-dimensional Chern-Simons theory. The singular background ties reflections of space and time to a transformation of the spectral parameter. For the positive AKNS flows the order of the pole determines both the Lax pair and the allowed reflections. An equivariant theory on a doubl",
-      "score": 0.364584,
+      "score": 0.360878,
+      "citations": 0
+    },
+    {
+      "id": "2612.41418",
+      "title": "Worldsheet constructions and multiplet splitting in MSW theory",
+      "url": "/research-forge-physics-site/papers/2612-41418/",
+      "topics": [
+        "condensed-matter"
+      ],
+      "abstract": "An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states. We construct compact $(0,4)$ worldsheet models whose protected traces reproduce this genus for one unit of D4 charge on the quintic, sextic, octic and decantic. Locally the harmonic fields split into a universal multiplet, one hypermul",
+      "score": 0.354333,
       "citations": 0
     },
     {
@@ -78,7 +101,7 @@
         "astrophysics"
       ],
       "abstract": "We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program. Both $L_\\mathrm{[CII]}$ and $L_\\mathrm{[OIII]}$ increase with the total (UV+infrared) star formation rate (SFR), but fall below the extrapolations of the local relations at $\\mathrm{SFR}\\gtrsim100\\ M_",
-      "score": 0.354356,
+      "score": 0.350872,
       "citations": 0
     },
     {
@@ -91,7 +114,7 @@
         "fluid-dynamics"
       ],
       "abstract": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PDEs). However, extracting quantities of interest without reconstructing the complete solution remains a central challenge, as readout costs may diminish the potential quantum advantage. In this work, we formulate the local",
-      "score": 0.353217,
+      "score": 0.349568,
       "citations": 0
     },
     {
@@ -103,7 +126,7 @@
         "condensed-matter"
       ],
       "abstract": "We revisit the wave function transformation relating the holomorphic limits of the topological string partition function in different frames. Working in the big moduli space, we formulate it rigorously as an operation on formal power series, and recast the perturbative solution of the holomorphic anomaly equations in this framework. In the non-perturbative sector, we show that the differential ope",
-      "score": 0.35284,
+      "score": 0.349135,
       "citations": 0
     },
     {
@@ -117,7 +140,7 @@
         "physics-informed-ml"
       ],
       "abstract": "We construct a Fradkin--Kadanoff map for $(2+1)$d clock models with $\\mathbb Z_N$ row and column symmetries. The row-wise map $\\mathrm{FK}_x$ parafermionizes the row symmetries and leaves the column symmetries bosonic. Exchanging the axes gives $\\mathrm{FK}_y$. On a finite spatial torus, $\\mathrm{FK}_x$ preserves the charges and the column twist differences, while neighboring row charges shift the",
-      "score": 0.352708,
+      "score": 0.348945,
       "citations": 0
     },
     {
@@ -128,7 +151,7 @@
         "physics-informed-ml"
       ],
       "abstract": "Motivated by the planar spectral problem of supersymmetric quiver gauge theories obtained as abelian orbifolds of $\\mathcal{N} = 4$ super Yang-Mills theory, we study Hopf algebras graded by the arrow groupoid $\\mathcal{G}^2$ of a groupoid $\\mathcal{G}$, in the sense of Anić and Felder. These are the natural symmetry algebras of the spin chains governing this spectral problem, whose state spaces ar",
-      "score": 0.348278,
+      "score": 0.344573,
       "citations": 0
     },
     {
@@ -139,7 +162,54 @@
         "astrophysics"
       ],
       "abstract": "Satellite galaxies and stellar streams encode an archaeological record of the Milky Way's merger history and enable measurements of dark matter substructure around our Galaxy. We use astrometry and low-resolution spectroscopy from Gaia DR4 to identify luminous red giant stars in the distant halo, and search for comoving substructures around them. In addition to recovering numerous known satellites",
-      "score": 0.347809,
+      "score": 0.34416,
+      "citations": 0
+    },
+    {
+      "id": "2612.41188",
+      "title": "Conformal bootstrap for Conformal Loop Ensembles",
+      "url": "/research-forge-physics-site/papers/2612-41188/",
+      "topics": [
+        "physics-informed-ml"
+      ],
+      "abstract": "Conformal field theory (CFT) and conformal loop ensembles (CLE) are two major approaches to 2D critical statistical models. However, the precise CFT structure underlying CLE has long remained elusive in mathematics. In this paper, we provide a comprehensive understanding of this CFT. In particular, we establish the conformal bootstrap formula for a large class of four-point correlation functions o",
+      "score": 0.341095,
+      "citations": 0
+    },
+    {
+      "id": "2612.41415",
+      "title": "Conformal reconstructions of scalar-tensor gravity",
+      "url": "/research-forge-physics-site/papers/2612-41415/",
+      "topics": [
+        "astrophysics",
+        "statistical-mechanics"
+      ],
+      "abstract": "We investigate the reconstruction of scalar-tensor theories from signed combinations of Einstein-Hilbert actions evaluated on conformally related metrics. In arbitrary spacetime dimension $D>2$, we formulate the two-copy reconstruction as a geometric problem in an auxiliary field space endowed with an indefinite metric. We unveil an underlying $\\mathrm{SO}(1,1)$ structure that allows us to classif",
+      "score": 0.340624,
+      "citations": 0
+    },
+    {
+      "id": "2612.41369",
+      "title": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "url": "/research-forge-physics-site/papers/2612-41369/",
+      "topics": [
+        "fluid-dynamics",
+        "computational-methods",
+        "plasma-fusion"
+      ],
+      "abstract": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of 0.4, pressures of 1--40 bar and reactant temperatures of 300--700 K. To establish the dependence of quenching characteristics on pressure and reactant temperatu",
+      "score": 0.340531,
+      "citations": 0
+    },
+    {
+      "id": "2612.41172",
+      "title": "M2/M5-brane indices on orbifolds",
+      "url": "/research-forge-physics-site/papers/2612-41172/",
+      "topics": [
+        "statistical-mechanics"
+      ],
+      "abstract": "We propose an exact, closed-form expression for the 6d $\\mathcal{N} = (1,0)$ superconformal index of M5-branes probing a $\\mathbb{C}^2 / \\mathbb{Z}_K$ singularity. Our proposal is based on the instanton partition function of a five-dimensional circular quiver gauge theory, with the Coulomb parameters fixed by an orbifold Nahm pole boundary condition. We also compute the index of the three-dimensio",
+      "score": 0.338896,
       "citations": 0
     },
     {
@@ -152,7 +222,18 @@
         "condensed-matter"
       ],
       "abstract": "Resonances of open chaotic systems are the complex eigenvalues of a non-Hermitian effective Hamiltonian. Nevertheless, their spectral statistics are often analyzed using only the resonance positions along the real axis. We demonstrate that such a simplified approach can lead to erroneous conclusions about the time-reversal symmetry of a system. To this end, we experimentally and numerically invest",
-      "score": 0.340712,
+      "score": 0.337006,
+      "citations": 0
+    },
+    {
+      "id": "2612.41182",
+      "title": "B-twisted boundary VOAs for 3d $\\mathcal{N}=4$ non-abelian gauge theories: foundations",
+      "url": "/research-forge-physics-site/papers/2612-41182/",
+      "topics": [
+        "fluid-dynamics"
+      ],
+      "abstract": "We develop a framework for constructing B-twisted boundary vertex superalgebras for 3d $\\mathcal{N}=4$ non-abelian gauge theories with principal Nahm pole boundary conditions. For each magnetic charge, we use spectral flow to construct a magnetically charged module and take its BRST cohomology. We prove that the BRST cohomology vanishes for non-dominant magnetic charges and is nonzero in a single ",
+      "score": 0.336591,
       "citations": 0
     },
     {
@@ -163,7 +244,7 @@
         "astrophysics"
       ],
       "abstract": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schrödinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object. By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binary system. In this paper, we simulate the evolution of an equal-mass SMBH--FDM so",
-      "score": 0.340219,
+      "score": 0.336456,
       "citations": 0
     },
     {
@@ -175,86 +256,7 @@
         "fluid-dynamics"
       ],
       "abstract": "We infer the tangential velocity $v_{\\mathrm{tan}}$ of M31 relative to the Milky Way (MW) from field-level $Λ$CDM reconstructions of the Local Group (LG), constrained by the masses, positions and velocities of the two galaxies and by the velocities of isolated galaxies at 1-4 Mpc. The reconstructions favour a nearly radial orbit, with $|v_{\\mathrm{tan}}| < 51\\,\\mathrm{km\\,s^{-1}}$ (68 per cent), a",
-      "score": 0.339753,
-      "citations": 0
-    },
-    {
-      "id": "2612.37643",
-      "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
-      "url": "/research-forge-physics-site/papers/2612-37643/",
-      "topics": [
-        "astrophysics",
-        "statistical-mechanics"
-      ],
-      "abstract": "We investigate the quantization of causal diamonds in three-dimensional vacuum Einstein gravity with an arbitrary cosmological constant. Following the characteristic formulation of gravity on intersecting null hypersurfaces, we allow the geometry of their common spacelike circle to fluctuate and terminate the null generators on spacelike caps before the formation of caustics. We solve the characte",
-      "score": 0.337808,
-      "citations": 0
-    },
-    {
-      "id": "2612.35464",
-      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
-      "url": "/research-forge-physics-site/papers/2612-35464/",
-      "topics": [
-        "computational-methods",
-        "quantum-computing-simulation"
-      ],
-      "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit expectations and observables for the kernel, while floating-point precision governs rounding error. In practice, how",
-      "score": 0.337363,
-      "citations": 0
-    },
-    {
-      "id": "2612.39700",
-      "title": "Polydispersity sets the yield threshold as activity carries it from glass to jamming",
-      "url": "/research-forge-physics-site/papers/2612-39700/",
-      "topics": [
-        "computational-methods"
-      ],
-      "abstract": "Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide r",
-      "score": 0.336554,
-      "citations": 0
-    },
-    {
-      "id": "2612.37460",
-      "title": "Exact distances of bivariate bicycle codes on large tori",
-      "url": "/research-forge-physics-site/papers/2612-37460/",
-      "topics": [
-        "condensed-matter"
-      ],
-      "abstract": "Bivariate bicycle (BB) codes are a popular family of quantum low-density parity-check (qLDPC) codes. They are translationally invariant CSS codes on a two-dimensional lattice with periodic boundary conditions. The logical dimension of a BB code depends on the shape of the stabilizers and the size of the torus. For many stabilizer shapes, the maximal possible logical dimension (with this stabilizer",
-      "score": 0.336388,
-      "citations": 0
-    },
-    {
-      "id": "2612.39518",
-      "title": "A Tale of Two Periodicities: Schwinger Effect in Rindler Space",
-      "url": "/research-forge-physics-site/papers/2612-39518/",
-      "topics": [
-        "physics-informed-ml"
-      ],
-      "abstract": "We investigate Schwinger pair production in a constant electric field as seen by a uniformly accelerated observer, using worldline instantons together with exact Rindler modes in scalar QED. The instantons form a one-parameter family labeled by the Killing energy $ω$ of the produced charge; a horizon winding number $\\mathcal N=Θ(ω)$ links the proper-time and Unruh periodicities, and separates pair",
-      "score": 0.335969,
-      "citations": 0
-    },
-    {
-      "id": "2612.31066",
-      "title": "Osculatory Depth and Contact Loci of Multiqubit States",
-      "url": "/research-forge-physics-site/papers/2612-31066/",
-      "topics": [
-        "quantum-computing-simulation"
-      ],
-      "abstract": "We introduce a new geometric invariant of pure multiqubit states, called the osculatory depth, using the higher-order dual filtration of the Segre variety of fully separable states. By exploiting the symplectic self-duality of the local two-dimensional representations, we establish an order-reversing correspondence between higher duals and osculating varieties. We show that the osculatory depth is",
-      "score": 0.334736,
-      "citations": 0
-    },
-    {
-      "id": "2612.37708",
-      "title": "Back to the chiral Bootstrap",
-      "url": "/research-forge-physics-site/papers/2612-37708/",
-      "topics": [
-        "physics-informed-ml"
-      ],
-      "abstract": "We revisit the Bootstrap approach to chiral algebras of 2d CFTs. We prove complete classification results for $\\mathcal{W}$-algebras at low number of generators as well as partial classification results for an arbitrary number of generators. Based on these results and on the explicit constructions known in the literature, we conjecture a maximum spin of 8 for the first strong generator of a generi",
-      "score": 0.333495,
+      "score": 0.336105,
       "citations": 0
     },
     {
@@ -269,15 +271,15 @@
       "citations": 0
     },
     {
-      "id": "2612.35492",
-      "title": "Towards $p$-adic Supersymmetric Gauge Theories",
-      "url": "/research-forge-physics-site/papers/2612-35492/",
+      "id": "2612.37643",
+      "title": "Null Cone Quantization and the Counting of States in Three-Dimensional Gravity",
+      "url": "/research-forge-physics-site/papers/2612-37643/",
       "topics": [
-        "statistical-mechanics",
-        "fluid-dynamics"
+        "astrophysics",
+        "statistical-mechanics"
       ],
-      "abstract": "We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\\mathbb{Q}_p^\\times$. Localization of an $\\mathcal N=4$ chiral multiplet on a circle of length $\\ln p$ at refinement $\\mathfrak y=\\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel",
-      "score": 0.333437,
+      "abstract": "We investigate the quantization of causal diamonds in three-dimensional vacuum Einstein gravity with an arbitrary cosmological constant. Following the characteristic formulation of gravity on intersecting null hypersurfaces, we allow the geometry of their common spacelike circle to fluctuate and terminate the null generators on spacelike caps before the formation of caustics. We solve the characte",
+      "score": 0.334102,
       "citations": 0
     },
     {
@@ -294,14 +296,15 @@
       "citations": 0
     },
     {
-      "id": "2612.37712",
-      "title": "Local determination of low-energy states and gap stability in quantum spin chains",
-      "url": "/research-forge-physics-site/papers/2612-37712/",
+      "id": "2612.35464",
+      "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+      "url": "/research-forge-physics-site/papers/2612-35464/",
       "topics": [
-        "condensed-matter"
+        "computational-methods",
+        "quantum-computing-simulation"
       ],
-      "abstract": "Consider a quantum spin chain on $\\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$. Assume that $ω_0$ is its only $m$-periodic ground state and that the GNS Hamiltonian of $ω_0$ has a gap $γ>0$ above a simple eigenvalue at zero. We prove quantitative local determination of low-energy states for any interaction $Ξ$ that agrees with $Φ_0$ in a region $U$. We allow arbitrary terms in $",
-      "score": 0.332475,
+      "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit expectations and observables for the kernel, while floating-point precision governs rounding error. In practice, how",
+      "score": 0.333715,
       "citations": 0
     },
     {
@@ -316,15 +319,15 @@
       "citations": 0
     },
     {
-      "id": "2612.39644",
-      "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
-      "url": "/research-forge-physics-site/papers/2612-39644/",
+      "id": "2612.39700",
+      "title": "Polydispersity sets the yield threshold as activity carries it from glass to jamming",
+      "url": "/research-forge-physics-site/papers/2612-39700/",
       "topics": [
-        "optics-photonics"
+        "computational-methods"
       ],
-      "abstract": "Reliable reference electrodes (REs) are essential for accurate electrochemical measurements in extreme environments, including space missions, polar regions, and cryogenic systems. The electrolyte in conventional aqueous reference electrodes typically freezes under these conditions, rendering them unusable. To address this gap, we report on the development and validation of a custom Ag/AgCl | 5.49",
-      "score": 0.332387,
-      "citations": 2
+      "abstract": "Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide r",
+      "score": 0.332791,
+      "citations": 0
     },
     {
       "id": "2612.31235",
@@ -341,16 +344,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35517",
-      "title": "QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations",
-      "url": "/research-forge-physics-site/papers/2612-35517/",
+      "id": "2612.37460",
+      "title": "Exact distances of bivariate bicycle codes on large tori",
+      "url": "/research-forge-physics-site/papers/2612-37460/",
       "topics": [
-        "condensed-matter",
-        "computational-methods",
-        "statistical-mechanics"
+        "condensed-matter"
       ],
-      "abstract": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of",
-      "score": 0.332353,
+      "abstract": "Bivariate bicycle (BB) codes are a popular family of quantum low-density parity-check (qLDPC) codes. They are translationally invariant CSS codes on a two-dimensional lattice with periodic boundary conditions. The logical dimension of a BB code depends on the shape of the stabilizers and the size of the torus. For many stabilizer shapes, the maximal possible logical dimension (with this stabilizer",
+      "score": 0.332682,
       "citations": 0
     },
     {
@@ -365,15 +366,14 @@
       "citations": 0
     },
     {
-      "id": "2612.37742",
-      "title": "The Asymmetric Nuclear AGN Outflows in the Hyper-Luminous Obscured Quasar WISE J224607.6-052634.9",
-      "url": "/research-forge-physics-site/papers/2612-37742/",
+      "id": "2612.39518",
+      "title": "A Tale of Two Periodicities: Schwinger Effect in Rindler Space",
+      "url": "/research-forge-physics-site/papers/2612-39518/",
       "topics": [
-        "astrophysics",
-        "fluid-dynamics"
+        "physics-informed-ml"
       ],
-      "abstract": "WISE J224607.6-052634.9 (W2246-0526) is one of the most luminous obscured quasars known and therefore an ideal laboratory for probing active galactic nucleus (AGN) feedback. In this work, we aim to characterize the nuclear gas dynamics traced by [C II] 157.7um emission, with emphasis on the spatial extent, energetics, and potential impact of the nuclear outflows. We use recently reported ALMA high",
-      "score": 0.332165,
+      "abstract": "We investigate Schwinger pair production in a constant electric field as seen by a uniformly accelerated observer, using worldline instantons together with exact Rindler modes in scalar QED. The instantons form a one-parameter family labeled by the Killing energy $ω$ of the produced charge; a horizon winding number $\\mathcal N=Θ(ω)$ links the proper-time and Unruh periodicities, and separates pair",
+      "score": 0.332206,
       "citations": 0
     },
     {
@@ -389,16 +389,14 @@
       "citations": 0
     },
     {
-      "id": "2612.37677",
-      "title": "Quantum Fourier Transforms over Unitary Groups",
-      "url": "/research-forge-physics-site/papers/2612-37677/",
+      "id": "2612.31066",
+      "title": "Osculatory Depth and Contact Loci of Multiqubit States",
+      "url": "/research-forge-physics-site/papers/2612-31066/",
       "topics": [
-        "physics-informed-ml",
-        "computational-methods",
-        "condensed-matter"
+        "quantum-computing-simulation"
       ],
-      "abstract": "Efficient implementations of the quantum Fourier transform are known almost exclusively for finite or abelian groups, yet most fundamental symmetry groups of physics, such as $SU(2)$ and $SO(3)$, are neither. In this work, we construct efficient quantum Fourier transforms over all unitary groups $U(d)$ and $SU(d)$. On the irreducible representations whose highest weights have entries bounded by a ",
-      "score": 0.331715,
+      "abstract": "We introduce a new geometric invariant of pure multiqubit states, called the osculatory depth, using the higher-order dual filtration of the Segre variety of fully separable states. By exploiting the symplectic self-duality of the local two-dimensional representations, we establish an order-reversing correspondence between higher duals and osculating varieties. We show that the osculatory depth is",
+      "score": 0.331252,
       "citations": 0
     },
     {
@@ -414,14 +412,14 @@
       "citations": 0
     },
     {
-      "id": "2612.39672",
-      "title": "Coherence thresholding and normalization in the identification of one-dimensional KPZ scaling",
-      "url": "/research-forge-physics-site/papers/2612-39672/",
+      "id": "2612.37708",
+      "title": "Back to the chiral Bootstrap",
+      "url": "/research-forge-physics-site/papers/2612-37708/",
       "topics": [
-        "fluid-dynamics"
+        "physics-informed-ml"
       ],
-      "abstract": "We examine how a combination of coherence thresholding ($|g_{\\min}^{(1)}| \\leq |g^{(1)}| \\leq |g_{\\max}^{(1)}|$) and multiplicative normalization ($|g_{\\mathrm{norm}}^{(1)}| = κ|g^{(1)}|$) affects the identification of Kardar-Parisi-Zhang (KPZ) scaling in the $|g^{(1)}|$ measurements of a one-dimensional polariton condensate by Fontaine et al. [Nature 608, 687 (2022)]. Assuming that this normaliza",
-      "score": 0.331022,
+      "abstract": "We revisit the Bootstrap approach to chiral algebras of 2d CFTs. We prove complete classification results for $\\mathcal{W}$-algebras at low number of generators as well as partial classification results for an arbitrary number of generators. Based on these results and on the explicit constructions known in the literature, we conjecture a maximum spin of 8 for the first strong generator of a generi",
+      "score": 0.32979,
       "citations": 0
     },
     {
@@ -437,15 +435,15 @@
       "citations": 0
     },
     {
-      "id": "2612.35339",
-      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
-      "url": "/research-forge-physics-site/papers/2612-35339/",
+      "id": "2612.35492",
+      "title": "Towards $p$-adic Supersymmetric Gauge Theories",
+      "url": "/research-forge-physics-site/papers/2612-35492/",
       "topics": [
-        "quantum-computing-simulation",
-        "computational-methods"
+        "statistical-mechanics",
+        "fluid-dynamics"
       ],
-      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derive",
-      "score": 0.330495,
+      "abstract": "We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\\mathbb{Q}_p^\\times$. Localization of an $\\mathcal N=4$ chiral multiplet on a circle of length $\\ln p$ at refinement $\\mathfrak y=\\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel",
+      "score": 0.329788,
       "citations": 0
     },
     {
@@ -462,14 +460,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35403",
-      "title": "Exact Sum Rules on the Coulomb Branch of $\\mathcal{N}=4$ Super Yang-Mills",
-      "url": "/research-forge-physics-site/papers/2612-35403/",
+      "id": "2612.37712",
+      "title": "Local determination of low-energy states and gap stability in quantum spin chains",
+      "url": "/research-forge-physics-site/papers/2612-37712/",
       "topics": [
-        "astrophysics"
+        "condensed-matter"
       ],
-      "abstract": "We present exact expressions for integrated two-point functions on the Coulomb branch of $\\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling. Translated to the Källén-Lehmann representation, our results give nonperturbative sum rules for the spectral density. The derivation relies on the relation between large-charge observables and Coulomb branch physics: we compute the integrated ",
-      "score": 0.328619,
+      "abstract": "Consider a quantum spin chain on $\\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$. Assume that $ω_0$ is its only $m$-periodic ground state and that the GNS Hamiltonian of $ω_0$ has a gap $γ>0$ above a simple eigenvalue at zero. We prove quantitative local determination of low-energy states for any interaction $Ξ$ that agrees with $Φ_0$ in a region $U$. We allow arbitrary terms in $",
+      "score": 0.328769,
       "citations": 0
     },
     {
@@ -484,14 +482,16 @@
       "citations": 0
     },
     {
-      "id": "2612.35496",
-      "title": "Gauge-invariant off-shell actions for massive $4D,\\mathcal N=2$ BPS higher-spin supermultiplets",
-      "url": "/research-forge-physics-site/papers/2612-35496/",
+      "id": "2612.35517",
+      "title": "QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations",
+      "url": "/research-forge-physics-site/papers/2612-35517/",
       "topics": [
-        "physics-informed-ml"
+        "condensed-matter",
+        "computational-methods",
+        "statistical-mechanics"
       ],
-      "abstract": "We construct gauge-invariant off-shell harmonic superspace actions for massive \\(4D,\\mathcal N=2\\) BPS higher-spin supermultiplets of arbitrary integer spin \\(s\\geq 2\\) by Kaluza--Klein reduction of massless \\(5D,\\mathcal N=1\\) theories. The reduction is performed at the level of unconstrained analytic prepotentials, preserving manifest supersymmetry and Grassmann analyticity. The Kaluza--Klein ma",
-      "score": 0.326509,
+      "abstract": "We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of",
+      "score": 0.328704,
       "citations": 0
     },
     {
@@ -506,15 +506,15 @@
       "citations": 0
     },
     {
-      "id": "2612.31334",
-      "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
-      "url": "/research-forge-physics-site/papers/2612-31334/",
+      "id": "2612.39644",
+      "title": "A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications",
+      "url": "/research-forge-physics-site/papers/2612-39644/",
       "topics": [
-        "physics-informed-ml"
+        "optics-photonics"
       ],
-      "abstract": "Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combi",
-      "score": 0.326171,
-      "citations": 0
+      "abstract": "Reliable reference electrodes (REs) are essential for accurate electrochemical measurements in extreme environments, including space missions, polar regions, and cryogenic systems. The electrolyte in conventional aqueous reference electrodes typically freezes under these conditions, rendering them unusable. To address this gap, we report on the development and validation of a custom Ag/AgCl | 5.49",
+      "score": 0.328624,
+      "citations": 2
     },
     {
       "id": "2612.31149",
@@ -529,14 +529,15 @@
       "citations": 0
     },
     {
-      "id": "2612.31234",
-      "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
-      "url": "/research-forge-physics-site/papers/2612-31234/",
+      "id": "2612.37742",
+      "title": "The Asymmetric Nuclear AGN Outflows in the Hyper-Luminous Obscured Quasar WISE J224607.6-052634.9",
+      "url": "/research-forge-physics-site/papers/2612-37742/",
       "topics": [
-        "statistical-mechanics"
+        "astrophysics",
+        "fluid-dynamics"
       ],
-      "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $β=1$, the problem is Promise-PostB",
-      "score": 0.325571,
+      "abstract": "WISE J224607.6-052634.9 (W2246-0526) is one of the most luminous obscured quasars known and therefore an ideal laboratory for probing active galactic nucleus (AGN) feedback. In this work, we aim to characterize the nuclear gas dynamics traced by [C II] 157.7um emission, with emphasis on the spatial extent, energetics, and potential impact of the nuclear outflows. We use recently reported ALMA high",
+      "score": 0.32846,
       "citations": 0
     },
     {
@@ -563,14 +564,16 @@
       "citations": 0
     },
     {
-      "id": "2612.35453",
-      "title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
-      "url": "/research-forge-physics-site/papers/2612-35453/",
+      "id": "2612.37677",
+      "title": "Quantum Fourier Transforms over Unitary Groups",
+      "url": "/research-forge-physics-site/papers/2612-37677/",
       "topics": [
+        "physics-informed-ml",
+        "computational-methods",
         "condensed-matter"
       ],
-      "abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with",
-      "score": 0.323641,
+      "abstract": "Efficient implementations of the quantum Fourier transform are known almost exclusively for finite or abelian groups, yet most fundamental symmetry groups of physics, such as $SU(2)$ and $SO(3)$, are neither. In this work, we construct efficient quantum Fourier transforms over all unitary groups $U(d)$ and $SU(d)$. On the irreducible representations whose highest weights have entries bounded by a ",
+      "score": 0.32801,
       "citations": 0
     },
     {
@@ -599,16 +602,14 @@
       "citations": 0
     },
     {
-      "id": "2612.31282",
-      "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
-      "url": "/research-forge-physics-site/papers/2612-31282/",
+      "id": "2612.41279",
+      "title": "Quantum theory from correlations",
+      "url": "/research-forge-physics-site/papers/2612-41279/",
       "topics": [
-        "optics-photonics",
-        "plasma-fusion",
-        "statistical-mechanics"
+        "quantum-computing-simulation"
       ],
-      "abstract": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition ",
-      "score": 0.322558,
+      "abstract": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the correlations of a single experiment can certify that a theory contains quantum mechanics. We work in a finite-dimensional framework in which a theory al",
+      "score": 0.327634,
       "citations": 0
     },
     {
@@ -637,14 +638,14 @@
       "citations": 0
     },
     {
-      "id": "2612.31319",
-      "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
-      "url": "/research-forge-physics-site/papers/2612-31319/",
+      "id": "2612.39672",
+      "title": "Coherence thresholding and normalization in the identification of one-dimensional KPZ scaling",
+      "url": "/research-forge-physics-site/papers/2612-39672/",
       "topics": [
-        "quantum-computing-simulation"
+        "fluid-dynamics"
       ],
-      "abstract": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the",
-      "score": 0.322507,
+      "abstract": "We examine how a combination of coherence thresholding ($|g_{\\min}^{(1)}| \\leq |g^{(1)}| \\leq |g_{\\max}^{(1)}|$) and multiplicative normalization ($|g_{\\mathrm{norm}}^{(1)}| = κ|g^{(1)}|$) affects the identification of Kardar-Parisi-Zhang (KPZ) scaling in the $|g^{(1)}|$ measurements of a one-dimensional polariton condensate by Fontaine et al. [Nature 608, 687 (2022)]. Assuming that this normaliza",
+      "score": 0.327259,
       "citations": 0
     },
     {
@@ -685,15 +686,15 @@
       "citations": 0
     },
     {
-      "id": "2612.31353",
-      "title": "The generalized Landau paradigm for quasi-local algebras",
-      "url": "/research-forge-physics-site/papers/2612-31353/",
+      "id": "2612.35339",
+      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+      "url": "/research-forge-physics-site/papers/2612-35339/",
       "topics": [
-        "plasma-fusion",
-        "physics-informed-ml"
+        "quantum-computing-simulation",
+        "computational-methods"
       ],
-      "abstract": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rationa",
-      "score": 0.321968,
+      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derive",
+      "score": 0.326846,
       "citations": 0
     },
     {
@@ -731,14 +732,16 @@
       "citations": 0
     },
     {
-      "id": "2612.37743",
-      "title": "Tracking String Theory across Dimensions",
-      "url": "/research-forge-physics-site/papers/2612-37743/",
+      "id": "2612.41210",
+      "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+      "url": "/research-forge-physics-site/papers/2612-41210/",
       "topics": [
-        "computational-methods"
+        "optics-photonics",
+        "fluid-dynamics",
+        "statistical-mechanics"
       ],
-      "abstract": "In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loop",
-      "score": 0.321857,
+      "abstract": "PG 0812+482 is a pulsating hot subdwarf B (sdB) star in a wide, near-circular Gaia DR4 astrometric orbit ($P = 1003.89 \\pm 5.27\\,\\mathrm{d}$, $e < 0.107$). Combining the DR4 orbit and bias-corrected parallax with broadband optical-mid-infrared photometry yields a high astrometric mass function ($f_{\\mathrm{ast}} = 0.826^{+0.107}_{-0.091}\\,M_{\\odot}$) and a spectral energy distribution (SED) radius",
+      "score": 0.326545,
       "citations": 0
     },
     {
@@ -776,6 +779,17 @@
       ],
       "abstract": "We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PAH emission from the much-scrutinized multipolar planetary nebula (PN) NGC 2440. The images reveal, in vivid detail, the main structural components of NGC 2440. These components consist of a molecule- and dust-rich core region, featuring a fragmented equatorial torus and orthogonal lobes traced by H$_2$ and PAH emission;",
       "score": 0.283431,
+      "citations": 0
+    },
+    {
+      "id": "2612.35403",
+      "title": "Exact Sum Rules on the Coulomb Branch of $\\mathcal{N}=4$ Super Yang-Mills",
+      "url": "/research-forge-physics-site/papers/2612-35403/",
+      "topics": [
+        "astrophysics"
+      ],
+      "abstract": "We present exact expressions for integrated two-point functions on the Coulomb branch of $\\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling. Translated to the Källén-Lehmann representation, our results give nonperturbative sum rules for the spectral density. The derivation relies on the relation between large-charge observables and Coulomb branch physics: we compute the integrated ",
+      "score": 0.32497,
       "citations": 0
     },
     {
@@ -825,16 +839,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35490",
-      "title": "Noncommutative curvature and phase structure: an exactly solvable quartic matrix model",
-      "url": "/research-forge-physics-site/papers/2612-35490/",
+      "id": "2612.41340",
+      "title": "Supersymmetric Observables in All $\\mathcal{N}=2$ Superconformal Quivers at All Couplings",
+      "url": "/research-forge-physics-site/papers/2612-41340/",
       "topics": [
-        "computational-methods",
-        "plasma-fusion",
-        "statistical-mechanics"
+        "fluid-dynamics"
       ],
-      "abstract": "We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model. Omitting the kinetic term gives a quartic Kontsevich model with the equidistant curvature spectrum of the truncated Heisenberg algebra. The angular integral then factorises at finite matrix size, and in the planar limit the squared eigenvalues form a Chern--Simons-type gas with a hard wall. Fo",
-      "score": 0.321523,
+      "abstract": "We present simple and universal representations for supersymmetric observables in planar $\\mathcal{N}=2$ superconformal quiver theories at finite coupling. Our result applies to arbitrary quivers and encompasses a broad class of observables, including the free energy, Wilson loops, extremal and integrated correlators. The central ingredient is a block Bessel kernel that depends on the quiver throu",
+      "score": 0.323179,
       "citations": 0
     },
     {
@@ -869,6 +881,17 @@
       ],
       "abstract": "hBN is a promising surface for hosting single emitters, particularly for quantum sensing applications. Here, we show that it is possible to isolate single graphene quantum dots, quantum emitters with high fluorescence quantum yield and dipole moment, at the surface of hexagonal Boron Nitride. Their optical properties are investigated both at room and cryogenic temperatures. Linewidths close to the",
       "score": 0.280219,
+      "citations": 0
+    },
+    {
+      "id": "2612.35496",
+      "title": "Gauge-invariant off-shell actions for massive $4D,\\mathcal N=2$ BPS higher-spin supermultiplets",
+      "url": "/research-forge-physics-site/papers/2612-35496/",
+      "topics": [
+        "physics-informed-ml"
+      ],
+      "abstract": "We construct gauge-invariant off-shell harmonic superspace actions for massive \\(4D,\\mathcal N=2\\) BPS higher-spin supermultiplets of arbitrary integer spin \\(s\\geq 2\\) by Kaluza--Klein reduction of massless \\(5D,\\mathcal N=1\\) theories. The reduction is performed at the level of unconstrained analytic prepotentials, preserving manifest supersymmetry and Grassmann analyticity. The Kaluza--Klein ma",
+      "score": 0.322861,
       "citations": 0
     },
     {
@@ -913,6 +936,17 @@
       ],
       "abstract": "Given a positive integer r and a bipartite pure quantum state $|v\\rangle$, we study the problem of approximating $|v\\rangle$ as closely as possible by a pure state with Schmidt rank at most r. An optimal approximant is obtained by truncating and then renormalizing the Schmidt decomposition when r = 1 or when the norm used to measure distance is the Euclidean norm. We determine an optimal approxima",
       "score": 0.280128,
+      "citations": 0
+    },
+    {
+      "id": "2612.31334",
+      "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
+      "url": "/research-forge-physics-site/papers/2612-31334/",
+      "topics": [
+        "physics-informed-ml"
+      ],
+      "abstract": "Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combi",
+      "score": 0.322687,
       "citations": 0
     },
     {
@@ -963,6 +997,17 @@
       "citations": 0
     },
     {
+      "id": "2612.31234",
+      "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
+      "url": "/research-forge-physics-site/papers/2612-31234/",
+      "topics": [
+        "statistical-mechanics"
+      ],
+      "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $β=1$, the problem is Promise-PostB",
+      "score": 0.322087,
+      "citations": 0
+    },
+    {
       "id": "2612.35441",
       "title": "SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy",
       "url": "/research-forge-physics-site/papers/2612-35441/",
@@ -1005,6 +1050,17 @@
       ],
       "abstract": "The gravitational crossed product is a hyperfinite type II factor, which represents a step between the properly infinite local QFT algebras and hypothesised finite dimensional non-perturbative gravitational algebras. We present an argument based on the limitations of time keeping in the presence of gravity, and derive a toy model of a sequence $N$ energy level clocks, playing the role of reference",
       "score": 0.279122,
+      "citations": 0
+    },
+    {
+      "id": "2612.35453",
+      "title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
+      "url": "/research-forge-physics-site/papers/2612-35453/",
+      "topics": [
+        "condensed-matter"
+      ],
+      "abstract": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with",
+      "score": 0.319993,
       "citations": 0
     },
     {
@@ -1055,6 +1111,19 @@
       "citations": 0
     },
     {
+      "id": "2612.31282",
+      "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
+      "url": "/research-forge-physics-site/papers/2612-31282/",
+      "topics": [
+        "optics-photonics",
+        "plasma-fusion",
+        "statistical-mechanics"
+      ],
+      "abstract": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition ",
+      "score": 0.319074,
+      "citations": 0
+    },
+    {
       "id": "2612.39621",
       "title": "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
       "url": "/research-forge-physics-site/papers/2612-39621/",
@@ -1098,6 +1167,17 @@
       ],
       "abstract": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has",
       "score": 0.277495,
+      "citations": 0
+    },
+    {
+      "id": "2612.31319",
+      "title": "Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States",
+      "url": "/research-forge-physics-site/papers/2612-31319/",
+      "topics": [
+        "quantum-computing-simulation"
+      ],
+      "abstract": "This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the",
+      "score": 0.319023,
       "citations": 0
     },
     {
@@ -1145,6 +1225,18 @@
       ],
       "abstract": "MeerKAT surveys of the atomic hydrogen (HI) content of galaxies, such as the MeerKAT International GigaHertz Tiered Extragalactic Exploration-HI (MIGHTEE-HI), are producing samples of hundreds of HI detections, enabling new tests of galaxy evolution models employed in hydrodynamical simulations. Using published MIGHTEE-HI catalogues, we create mock samples of HI galaxies from the Simba and Simba-C",
       "score": 0.276759,
+      "citations": 0
+    },
+    {
+      "id": "2612.31353",
+      "title": "The generalized Landau paradigm for quasi-local algebras",
+      "url": "/research-forge-physics-site/papers/2612-31353/",
+      "topics": [
+        "plasma-fusion",
+        "physics-informed-ml"
+      ],
+      "abstract": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rationa",
+      "score": 0.318484,
       "citations": 0
     },
     {
@@ -1198,6 +1290,17 @@
       "citations": 0
     },
     {
+      "id": "2612.37743",
+      "title": "Tracking String Theory across Dimensions",
+      "url": "/research-forge-physics-site/papers/2612-37743/",
+      "topics": [
+        "computational-methods"
+      ],
+      "abstract": "In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loop",
+      "score": 0.318152,
+      "citations": 0
+    },
+    {
       "id": "2612.35474",
       "title": "Quantum capacity of qubit channels in Gaussian-land",
       "url": "/research-forge-physics-site/papers/2612-35474/",
@@ -1240,6 +1343,19 @@
       ],
       "abstract": "The photon-number fluctuations of bright squeezed vacuum (BSV) can strongly influence the yield and photon statistics of nonlinear optical processes. Here, we investigate how these fluctuations manifest themselves in both the photon statistics and the electric-field waveforms of terahertz (THz) pulses generated by optical rectification of BSV. Using single-shot electro-optic sampling, we reconstru",
       "score": 0.275687,
+      "citations": 0
+    },
+    {
+      "id": "2612.35490",
+      "title": "Noncommutative curvature and phase structure: an exactly solvable quartic matrix model",
+      "url": "/research-forge-physics-site/papers/2612-35490/",
+      "topics": [
+        "computational-methods",
+        "plasma-fusion",
+        "statistical-mechanics"
+      ],
+      "abstract": "We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model. Omitting the kinetic term gives a quartic Kontsevich model with the equidistant curvature spectrum of the truncated Heisenberg algebra. The angular integral then factorises at finite matrix size, and in the planar limit the squared eigenvalues form a Chern--Simons-type gas with a hard wall. Fo",
+      "score": 0.317874,
       "citations": 0
     },
     {
@@ -2459,6 +2575,456 @@
       "abstract": "A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials.",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "2612.41164",
+      "title": "Local Conservative Dynamics of Binary Systems at Sixth Post-Newtonian Order",
+      "url": "/research-forge-physics-site/papers/2612-41164/",
+      "topics": [],
+      "abstract": "We derive the local conservative Hamiltonian at sixth post-Newtonian order for two nonspinning point masses on general orbits and at arbitrary mass ratio. At this order the binding energy and periastron advance depend on interactions at sixth and seventh order in Newton's constant $G$, beyond the reach of a fifth-order scattering calculation. With a common prescription for subtracting the gravitat",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41167",
+      "title": "Nanoscale imaging of the domain wall strain tensor in a uniaxial ferroelectric",
+      "url": "/research-forge-physics-site/papers/2612-41167/",
+      "topics": [],
+      "abstract": "LiNbO3 is a uniaxial ferroelectric of technological importance, particularly in photonics. Domains and domain walls play a key role in its functionality. The strain field in ferroelectric domains and in the vicinity of ferroelectric domain walls in a periodically poled congruent LiNbO3 crystal was imaged by high-resolution scanning X-ray diffraction microscopy measuring three non-collinear Bragg r",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41173",
+      "title": "Elliptic dynamical $r$-matrices and Maillet brackets from four-dimensional Chern--Simons theory",
+      "url": "/research-forge-physics-site/papers/2612-41173/",
+      "topics": [],
+      "abstract": "Inspired by the work of Costello, Witten and Yamazaki and of Benini, Schenkel and Vicedo, we study the origin of Felder's classical elliptic dynamical $r$-matrix in four-dimensional Chern--Simons theory. We recover this $r$-matrix from a contraction of the Dolbeault complex of an adjoint bundle over an elliptic curve onto its cohomology. The projection onto cohomology accounts for the three deriva",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41179",
+      "title": "Secondary electron imaging of materials reactions at elevated pressure by transmission electron microscopy using a semi-open gas cell",
+      "url": "/research-forge-physics-site/papers/2612-41179/",
+      "topics": [],
+      "abstract": "High resolution imaging of materials reactions in a gas environment is a powerful tool for understanding the atomic level details of processes ranging from catalysis and corrosion to semiconductor processing. Environmental scanning transmission electron microscopy (ESTEM) with secondary electron (SE) imaging tracks the evolution of surface features with precision, but operates only at low gas pres",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41180",
+      "title": "Advective balance in axisymmetric vortex rings: globally matched equilibria and the onset of viscous evolution",
+      "url": "/research-forge-physics-site/papers/2612-41180/",
+      "topics": [],
+      "abstract": "The reduced vorticity of a steadily translating, swirl-free axisymmetric Euler vortex can be prescribed as a function of the Stokes streamfunction through exact cancellation of nonlinear transport. We develop a global representation of this equilibrium problem using the five-dimensional Newtonian potential and a Gegenbauer spectral expansion, allowing the rotational core, exterior potential flow a",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41184",
+      "title": "Axicon ray transfer matrices",
+      "url": "/research-forge-physics-site/papers/2612-41184/",
+      "topics": [],
+      "abstract": "More accurate ray transfer matrices for axicon lenses are derived, and the improvement is demonstrated by direct comparison to ray tracing results of the previous matrices as well as exact analytical calculations.",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41187",
+      "title": "TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation",
+      "url": "/research-forge-physics-site/papers/2612-41187/",
+      "topics": [],
+      "abstract": "Atom loss in neutral-atom quantum computers introduces correlated errors. Loss is detected only at readout, potentially after a significant delay and without revealing when it occurred, complicating real-time quantum error correction. We present TimeLeap, a streaming belief-propagation (BP) decoder that handles atom loss on a fixed decoding graph. TimeLeap reuses messages across windows, stops whe",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41190",
+      "title": "A Gauge Theory Correspondence for the Perturbed Universe",
+      "url": "/research-forge-physics-site/papers/2612-41190/",
+      "topics": [],
+      "abstract": "We propose a gauge theory description of a spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) universe at any finite order in cosmological perturbation theory. In the homogeneous limit, two Abelian gauge fields in Minkowski spacetime determine the scale factor through an electromagnetic invariant. Two conserved charges fix the abundances of pressureless matter and radiation, respectively. T",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41201",
+      "title": "Critical Points and Asymptotic Expansions of Feynman Integrals",
+      "url": "/research-forge-physics-site/papers/2612-41201/",
+      "topics": [],
+      "abstract": "Asymptotic expansions of Feynman integrals are commonly computed with the method of regions, but finding all regions remains an open problem in general. We propose that regions correspond to groups of critical points of the Lee-Pomeransky integrand with the same scaling in the expansion parameter. Since critical points are solutions of a polynomial system, all regions can be found systematically. ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41202",
+      "title": "An ancilla-assisted framework for frequency-encoded quantum information processing",
+      "url": "/research-forge-physics-site/papers/2612-41202/",
+      "topics": [],
+      "abstract": "Frequency-encoded photonic systems offer a natural route to high-dimensional quantum information processing, but measurements of coherence between frequency bins often require fast modulation or time-resolved detection, together with a stable timing reference to avoid effective dephasing in the frequency-bin basis. In this work, we develop an ancilla-assisted framework for dephasing-free frequency",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41205",
+      "title": "Hiding and Revealing Spatial Bath Correlations in Local Spectra via Quantum Interference",
+      "url": "/research-forge-physics-site/papers/2612-41205/",
+      "topics": [],
+      "abstract": "Spatial bath correlations govern path coherence and are often probed at two sites. In networks with real hopping, a local electron-addition spectrum is blind to all vibrational correlations between accessible arms if and only if interference cancels bare interarm transfer at all times. In an Aharonov-Bohm cage a static gate restores transfer at fixed flux. For real linear coupling to thermal harmo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41214",
+      "title": "Every Irreducible Polarized IKKT Vacuum is a Fuzzy Sphere",
+      "url": "/research-forge-physics-site/papers/2612-41214/",
+      "topics": [],
+      "abstract": "In this brief note, we show that the fuzzy sphere solutions exhaust all nontrivial local minima of the classical bosonic action of the polarized IKKT matrix model. Consequently, all classical vacua preserve sixteen supersymmetries and are classified, up to unitary equivalence, by integer partitions of the matrix dimension. Our result establishes the completeness of the matrix-side vacuum classific",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41224",
+      "title": "Classical and quantum feature maps as implicit integrators for non-global logarithms",
+      "url": "/research-forge-physics-site/papers/2612-41224/",
+      "topics": [],
+      "abstract": "Energy vetoes in a restricted angular region generate non-global logarithms, whose resummation requires the nonlinear evolution of correlated soft emissions. Physics-informed networks and variational quantum circuits have been proposed as solvers for equations of this kind. We show that, when the features are held ?xed and the readout is ?tted by least squares, both are implicit Runge? Kutta metho",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41232",
+      "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "url": "/research-forge-physics-site/papers/2612-41232/",
+      "topics": [],
+      "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combin",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41250",
+      "title": "Deterministic nonlinear optics in the two-mode Rabi model using fast automated effective Hamiltonian generation",
+      "url": "/research-forge-physics-site/papers/2612-41250/",
+      "topics": [],
+      "abstract": "Avoided crossings are central to understanding the Quantum Rabi Model and its generalizations in the ultrastrong coupling regime, where a wide variety of nonlinear optical phenomena emerge in the single- and few-photon limit. Such avoided crossings intrinsically involve treating nearly degenerate energy levels. Degenerate perturbation theory is ideally suited to constructing effective Hamiltonians",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41253",
+      "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+      "url": "/research-forge-physics-site/papers/2612-41253/",
+      "topics": [],
+      "abstract": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41258",
+      "title": "Two-body gravity from self-consistent matching of nonlinear fields",
+      "url": "/research-forge-physics-site/papers/2612-41258/",
+      "topics": [],
+      "abstract": "In Einstein gravity, the gravitational field itself gravitates. We construct the static interaction of two non-spinning point masses with total mass $M=m_1+m_2$ by matching their nonlinear responses in a common exterior. The multipoles generated at either mass form the incident field at the other. This static analogue of multiple scattering determines the force from a single regular field gradient",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41265",
+      "title": "The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer",
+      "url": "/research-forge-physics-site/papers/2612-41265/",
+      "topics": [],
+      "abstract": "Moiré superlattices in transition metal dichalcogenide (TMD) heterostructures provide a versatile platform for engineering correlated quantum phases and hybridized excitons. While twist-angle engineering and electrostatic gating enable static control of exciton hybridization, its manipulation on ultrafast timescales remains largely unexplored. Here, we employ broadband transient reflectivity spect",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41267",
+      "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+      "url": "/research-forge-physics-site/papers/2612-41267/",
+      "topics": [],
+      "abstract": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41271",
+      "title": "And spacetime emerges as already being",
+      "url": "/research-forge-physics-site/papers/2612-41271/",
+      "topics": [],
+      "abstract": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date. But when one tries to combine it with quantum theory, internal tensions of quantum theory seem to be amplified in the context of a block universe, eg. superpositions involving different spacetime geometries, the wavefunction collapse, and the value-indefiniteness due to quantum contextuality. At the Fi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41281",
+      "title": "A hidden stage of magnetic recovery revealed by the transition profile",
+      "url": "/research-forge-physics-site/papers/2612-41281/",
+      "topics": [],
+      "abstract": "Recovery of an ordered phase from photoexcitation requires restoring both the amplitude of the order and its spatial organization, yet optical experiments usually follow only the amplitude at a single temperature. Here we time-resolve the Néel transition of the van der Waals antiferromagnet FePSe$_3$ by sweeping the temperature at fixed pump-probe delays. The pump shifts the high-temperature edge ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41286",
+      "title": "Exact Locality Bound for Two-Qubit Werner States",
+      "url": "/research-forge-physics-site/papers/2612-41286/",
+      "topics": [],
+      "abstract": "Whether general quantum measurements can reveal Bell nonlocality in states that are local under projective measurements is a long-standing open question. We prove that they cannot for two-qubit Werner states: a local hidden-variable (LHV) model for arbitrary positive operator-valued measures (POVMs) on both parties exists if and only if the visibility satisfies $v \\leq 1/K_G(3)$, the exact project",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41288",
+      "title": "Higher-derivative N = 4 supergravity from conformal supergravity",
+      "url": "/research-forge-physics-site/papers/2612-41288/",
+      "topics": [],
+      "abstract": "We derive the family of higher-derivative invariants of four-dimensional N = 4 Poincare supergravity, parametrized by a holomorphic function of the SU(1, 1)/U(1) scalars, together with their couplings to vector multiplets. They are obtained from N = 4 conformal supergravity through an iterative elimination of the auxiliary fields, so that supersymmetry is guaranteed by construction. We give the bo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41290",
+      "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+      "url": "/research-forge-physics-site/papers/2612-41290/",
+      "topics": [],
+      "abstract": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowle",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41296",
+      "title": "There is silence in the primes",
+      "url": "/research-forge-physics-site/papers/2612-41296/",
+      "topics": [],
+      "abstract": "We propose a quantum-measurement approach to the zeros of the Riemann zeta function and Dirichlet $L$ functions, in which arithmetic information is encoded in the detector rather than in the Hamiltonian. The universal reference dynamics is generated by the Berry--Keating dilation Hamiltonian, while normalizable arithmetic detectors exhibit dark spectral points that coincide exactly with the zeros ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41299",
+      "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+      "url": "/research-forge-physics-site/papers/2612-41299/",
+      "topics": [],
+      "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a qu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41308",
+      "title": "Conditional Entanglement of Mutual Information is Dimension-Independent Faithful",
+      "url": "/research-forge-physics-site/papers/2612-41308/",
+      "topics": [],
+      "abstract": "Let $T$ denote half the trace-norm distance from a bipartite state $ρ$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(ρ)\\ge T^2/\\ln 2$. The constant is optimal uniformly in dimension. In fact, $2E_I$ dominates the measured relative entropy of entanglement with unrestricted measurements. The main step is a weighted Hilbert--Schmidt ineq",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41312",
+      "title": "Accelerating, Rotating Eight-Charge Dyonic AdS Black Holes in Gauged STU Supergravity",
+      "url": "/research-forge-physics-site/papers/2612-41312/",
+      "topics": [],
+      "abstract": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity. The acceleration and NUT parameters can be chosen such that there are neither conical singularities nor Misner strings, leaving black holes with eight independent charges that are regular on and outside the horizon, as opposed to at most seven without acceleration. For pa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41314",
+      "title": "No Liouvillian Formula for the Relative Entropy of Entanglement of Two Qubits",
+      "url": "/research-forge-physics-site/papers/2612-41314/",
+      "topics": [],
+      "abstract": "For almost all full-rank two-qubit entangled states, within any nonempty open interval in which the state remains entangled, the relative entropy of entanglement as a function of the white-noise fraction admits no Liouvillian expression. We rotate a Bell-diagonal state while keeping its spectrum fixed. On a fixed entangled interval, the relative entropy of entanglement is an elementary function of",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41324",
+      "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+      "url": "/research-forge-physics-site/papers/2612-41324/",
+      "topics": [],
+      "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41325",
+      "title": "Large deviations in product-kernel aggregation: instantons, ensemble inequivalence and gel nucleation",
+      "url": "/research-forge-physics-site/papers/2612-41325/",
+      "topics": [],
+      "abstract": "Using a path integral, we derive the exact large deviation function (LDF) of the particle number in product-kernel aggregation and the instantons that realize rare fluctuations. Along the instanton, the gel nucleates dynamically, and the cluster-mass distribution and gel fraction are obtained in closed form. The LDF is non-convex, and its singularities give the complete phase diagram, which differ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41341",
+      "title": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "url": "/research-forge-physics-site/papers/2612-41341/",
+      "topics": [],
+      "abstract": "The neutral hydrogen (H I) 21-cm line is a powerful tracer of the physical properties of the neutral interstellar medium (ISM) in both the Milky Way and external galaxies. Joint H I emission-absorption studies, combining absorption measurements toward background quasars with corresponding emission spectra, provide valuable constraints on the physical conditions of the neutral ISM. However, differe",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41350",
+      "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
+      "url": "/research-forge-physics-site/papers/2612-41350/",
+      "topics": [],
+      "abstract": "Gaia astrometry has revealed dormant black holes in binaries with a luminous star. A distant tertiary can constrain the mass loss and natal kick associated with black-hole formation. We test whether a faint star 358 mas from a dormant black-hole binary found in Gaia DR4 is bound to it, and measure its properties. The star is about 3.6 mag fainter than the luminous primary in the Gaia catalog. Gaia",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41357",
+      "title": "The self-consistent rho: vector meson scattering at large $N$",
+      "url": "/research-forge-physics-site/papers/2612-41357/",
+      "topics": [],
+      "abstract": "We extend the bootstrap program for large $N$ QCD to the scattering of rho mesons, particles of spin one and the lightest mesons above the Goldstone-boson pions. In contrast with pion scattering, mesons of all quantum numbers appear as intermediate states. Moreover, the exchanges of the rho and of the pion violate, by themselves, the Regge behavior required of the full amplitude, which forces heav",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41359",
+      "title": "Matrix Product Operator Intertwiners for Stochastic Circuits",
+      "url": "/research-forge-physics-site/papers/2612-41359/",
+      "topics": [],
+      "abstract": "Duality transformations are widely found in equilibrium and out-of-equilibrium statistical mechanical systems, and the latter typically show richer complexity. In this work, we consider dualities in driven stochastic circuits and their implementation by matrix product operators (MPOs). Specifically, we generalise the zipper condition of matrix product states to operators and apply it to discrete-t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41363",
+      "title": "Naturalness and the hierarchy problems",
+      "url": "/research-forge-physics-site/papers/2612-41363/",
+      "topics": [],
+      "abstract": "Nature contains several seemingly independent mass scales that are fixed via different types of experiments and interactions. The smallest of them is associated with the accelerated expansion of the Universe, which can be explained by the vacuum energy $(ε_V)^{1/4}\\sim 2.26\\times 10^{-3}$ eV. The next one is the QCD confinement scale, which establishes the typical size of hadrons, $Λ_{QCD} \\sim 10",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41365",
+      "title": "New irrational 2d CFTs from boundary bootstrap",
+      "url": "/research-forge-physics-site/papers/2612-41365/",
+      "topics": [],
+      "abstract": "We identify five new candidate compact unitary two-dimensional conformal field theories with only Virasoro chiral symmetry at four central charges between 1 and 1.18. The smallest central charge we find is $c\\approx 1.1175253$, lower than any previously known example with $c>1$. Aided heavily by AI models, we start from the truncated Virasoro four-point bootstrap on a line to identify candidate bo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41370",
+      "title": "Complete photonic band gap in silica glass",
+      "url": "/research-forge-physics-site/papers/2612-41370/",
+      "topics": [],
+      "abstract": "A complete photonic band gap forbids light propagation in all directions and for both polarizations. So far the lowest refractive index for which such a gap has been calculated is 1.55. For a photonic crystal of silica glass (index 1.444) and air we calculate a complete gap of 0.31% in frequency. Even at index 1.40 a gap remains. Many weak Bragg gratings in the large unit cell together block all d",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41374",
+      "title": "Particle-based partial transpose and negativity for indistinguishable particles",
+      "url": "/research-forge-physics-site/papers/2612-41374/",
+      "topics": [],
+      "abstract": "We introduce a particle-based negativity for indistinguishable bosons and fermions that certifies correlations beyond convex mixtures of condensates or Slater determinants directly from few-body reduced density matrices (RDMs). We establish bounds on the negativity that account for particle statistics and the particle number of the parent many-body state. For pure states, we relate the full partic",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41385",
+      "title": "A third flare from AT 2021aeuk: brighter, longer, final?",
+      "url": "/research-forge-physics-site/papers/2612-41385/",
+      "topics": [],
+      "abstract": "Context. AT 2021aeuk was identified as a repeating nuclear transient, its third flare is currently ongoing. Aims. We aim at comparing the ongoing flare with the previous ones in the context of repeating nuclear flares. Methods. We present an analysis of multiband data of the new flare as well as Gaia DR4 data covering the first flare and its precursor. We study the colour evolution, timescales and",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41389",
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+      "url": "/research-forge-physics-site/papers/2612-41389/",
+      "topics": [],
+      "abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41411",
+      "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+      "url": "/research-forge-physics-site/papers/2612-41411/",
+      "topics": [],
+      "abstract": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology e",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41417",
+      "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+      "url": "/research-forge-physics-site/papers/2612-41417/",
+      "topics": [],
+      "abstract": "Quantum Fisher information (QFI) has emerged as a key quantum information tool to characterize multi-partite entanglement in condensed matter systems. In this work, we investigate the properties of QFI in ground states with spontaneously broken continuous symmetries. We derive a rigorous lower bound of the QFI, relating it directly to the dispersion of Goldstone modes. We show how this nonperturba",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41419",
+      "title": "Classical Obfuscation of Quantum Channels",
+      "url": "/research-forge-physics-site/papers/2612-41419/",
+      "topics": [],
+      "abstract": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41425",
+      "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+      "url": "/research-forge-physics-site/papers/2612-41425/",
+      "topics": [],
+      "abstract": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that join",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41427",
+      "title": "Eikonals, Saddles and Observables",
+      "url": "/research-forge-physics-site/papers/2612-41427/",
+      "topics": [],
+      "abstract": "We revisit the subject of eikonal exponentiation. We show that the exponentiation achieved using worldline quantum field theory (WQFT) rules has a subtle point. The Fourier transform of the scattering amplitude cannot simply be written as the exponentiation of the eikonal phase computed according to WQFT rules which naturally introduce a dependence on the averaged momentum of a given scattering pa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41438",
+      "title": "Quantum optics with native excitations of a quantum magnet",
+      "url": "/research-forge-physics-site/papers/2612-41438/",
+      "topics": [],
+      "abstract": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we show that a linear Zeeman-ramp protocol produces linear superpositions of outgoing Majorana modes propagating to the right and left. These mode",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41444",
+      "title": "Nonlinearity-induced active cooling",
+      "url": "/research-forge-physics-site/papers/2612-41444/",
+      "topics": [],
+      "abstract": "Self-propelled particles stir their surroundings, so one expects a probe in an active bath of such particles to heat up. We prove that this intuition holds for linear dynamics but that nonlinear forces can overturn it. When a fixed structure breaks translation symmetry, the probe's fluctuations shift the bath between configurations that push it differently, and activity makes the resulting drag ou",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41451",
+      "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
+      "url": "/research-forge-physics-site/papers/2612-41451/",
+      "topics": [],
+      "abstract": "We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. On the decantic threefold, a compact $(0,4)$ trace gives the primitive elliptic genus. For several branes the relative currents predict the energy at which a linear open-string matrix can contribute. At three branes a matrix that passes the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.41452",
+      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+      "url": "/research-forge-physics-site/papers/2612-41452/",
+      "topics": [],
+      "abstract": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic so",
+      "score": 0.0,
+      "citations": 0
     }
   ],
   "topics": [
@@ -2528,6 +3094,12 @@
       "status": "not_attempted"
     },
     {
+      "slug": "2612-41418",
+      "title": "Worldsheet constructions and multiplet splitting in MSW theory",
+      "url": "/research-forge-physics-site/prototypes/2612-41418/",
+      "status": "not_attempted"
+    },
+    {
       "slug": "2612-35380",
       "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
       "url": "/research-forge-physics-site/prototypes/2612-35380/",
@@ -2543,6 +3115,12 @@
       "slug": "2612-31066",
       "title": "Osculatory Depth and Contact Loci of Multiqubit States",
       "url": "/research-forge-physics-site/prototypes/2612-31066/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2612-41210",
+      "title": "The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin",
+      "url": "/research-forge-physics-site/prototypes/2612-41210/",
       "status": "not_attempted"
     },
     {

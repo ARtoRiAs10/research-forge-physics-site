@@ -4,7 +4,7 @@
 - Authors: Suprit Singh
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3360
+- Rank: #27 · Score: 0.3322
 - Topics: Physics-Informed ML
 
 ## Abstract

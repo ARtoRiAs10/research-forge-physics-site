@@ -4,7 +4,7 @@
 - Authors: Dmitry S. Ageev
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3378
+- Rank: #23 · Score: 0.3341
 - Topics: Astrophysics, Statistical Mechanics
 
 ## Abstract

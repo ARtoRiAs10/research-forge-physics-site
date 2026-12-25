@@ -4,7 +4,7 @@
 - Authors: Ke Wang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.3402
+- Rank: #21 · Score: 0.3365
 - Topics: Astrophysics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Dragan Prekrat, Juraj Tekel
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.3215
+- Rank: #50 · Score: 0.3179
 - Topics: Computational Methods, Plasma & Fusion, Statistical Mechanics
 
 ## Abstract

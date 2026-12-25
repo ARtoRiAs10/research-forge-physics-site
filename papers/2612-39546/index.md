@@ -4,7 +4,7 @@
 - Authors: Jing-Hao Jin, Jin Chen, Qiang Jia
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3527
+- Rank: #12 · Score: 0.3489
 - Topics: Condensed Matter, Statistical Mechanics, Plasma & Fusion, Physics-Informed ML
 
 ## Abstract

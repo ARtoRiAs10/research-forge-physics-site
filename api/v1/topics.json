@@ -5,7 +5,7 @@
       "id": "quantum-computing-simulation",
       "name": "Quantum Computing & Simulation",
       "description": "Quantum circuits, algorithms, open quantum systems, quantum simulation.",
-      "count": 22,
+      "count": 23,
       "paper_ids": [
         "2612.31066",
         "2612.31076",
@@ -28,14 +28,15 @@
         "2612.35474",
         "2612.37663",
         "2612.39471",
-        "2612.39505"
+        "2612.39505",
+        "2612.41279"
       ]
     },
     {
       "id": "condensed-matter",
       "name": "Condensed Matter",
       "description": "Solid-state, strongly correlated systems, magnetism, superconductivity.",
-      "count": 27,
+      "count": 28,
       "paper_ids": [
         "2612.31086",
         "2612.31101",
@@ -63,14 +64,15 @@
         "2612.39505",
         "2612.39546",
         "2612.39561",
-        "2612.39674"
+        "2612.39674",
+        "2612.41418"
       ]
     },
     {
       "id": "fluid-dynamics",
       "name": "Fluid Dynamics",
       "description": "Navier-Stokes, turbulence, multiphase flow, plasma fluid models.",
-      "count": 13,
+      "count": 17,
       "paper_ids": [
         "2612.31189",
         "2612.31214",
@@ -84,14 +86,18 @@
         "2612.37495",
         "2612.37728",
         "2612.37742",
-        "2612.39672"
+        "2612.39672",
+        "2612.41182",
+        "2612.41210",
+        "2612.41340",
+        "2612.41369"
       ]
     },
     {
       "id": "plasma-fusion",
       "name": "Plasma & Fusion",
       "description": "Plasma physics, fusion confinement, kinetic and MHD models.",
-      "count": 14,
+      "count": 15,
       "paper_ids": [
         "2612.31044",
         "2612.31217",
@@ -106,14 +112,15 @@
         "2612.35502",
         "2612.37495",
         "2612.39546",
-        "2612.39621"
+        "2612.39621",
+        "2612.41369"
       ]
     },
     {
       "id": "computational-methods",
       "name": "Computational Methods",
       "description": "Numerical algorithms, PDE solvers, monte carlo, ML for simulation.",
-      "count": 33,
+      "count": 35,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -147,14 +154,16 @@
         "2612.37743",
         "2612.39471",
         "2612.39526",
-        "2612.39700"
+        "2612.39700",
+        "2612.41239",
+        "2612.41369"
       ]
     },
     {
       "id": "astrophysics",
       "name": "Astrophysics",
       "description": "Cosmology, galaxies, gravitational dynamics, compact objects.",
-      "count": 20,
+      "count": 22,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -175,14 +184,16 @@
         "2612.37454",
         "2612.37643",
         "2612.37742",
-        "2612.39677"
+        "2612.39677",
+        "2612.41239",
+        "2612.41415"
       ]
     },
     {
       "id": "statistical-mechanics",
       "name": "Statistical Mechanics",
       "description": "Ising models, phase transitions, entropy, non-equilibrium.",
-      "count": 25,
+      "count": 28,
       "paper_ids": [
         "2612.31043",
         "2612.31064",
@@ -208,14 +219,17 @@
         "2612.37680",
         "2612.39546",
         "2612.39628",
-        "2612.39674"
+        "2612.39674",
+        "2612.41172",
+        "2612.41210",
+        "2612.41415"
       ]
     },
     {
       "id": "physics-informed-ml",
       "name": "Physics-Informed ML",
       "description": "PINNs, neural operators, symmetry-preserving and conservation-aware ML.",
-      "count": 23,
+      "count": 24,
       "paper_ids": [
         "2612.31091",
         "2612.31208",
@@ -239,14 +253,15 @@
         "2612.37728",
         "2612.39518",
         "2612.39546",
-        "2612.39767"
+        "2612.39767",
+        "2612.41188"
       ]
     },
     {
       "id": "optics-photonics",
       "name": "Optics & Photonics",
       "description": "Electromagnetics, photonics, optical cavities, imaging.",
-      "count": 12,
+      "count": 13,
       "paper_ids": [
         "2612.31044",
         "2612.31104",
@@ -259,7 +274,8 @@
         "2612.35322",
         "2612.35435",
         "2612.37663",
-        "2612.39644"
+        "2612.39644",
+        "2612.41210"
       ]
     }
   ]

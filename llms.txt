@@ -4,40 +4,42 @@
 
 Weekly screened research for the Physics domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-physics-site/api/v1/index.json`.
 
-Counts: 240 papers, 9 topics, 8 prototypes, 5 repositories, 1 issue(s).
+Counts: 300 papers, 9 topics, 10 prototypes, 5 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-physics-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Complexity of Real-Time Quantum Impurity Dynamics; #2 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #3 Machine learning holomorphic modular forms via eta products. Active topics: condensed-matter (13), computational-methods (13), physics-informed-ml (13), statistical-mechanics (11), quantum-computing-simulation (9).
+- [Weekly Letter — 2026-W52](/research-forge-physics-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Complexity of Real-Time Quantum Impurity Dynamics; #2 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #3 Machine learning holomorphic modular forms via eta products. Active topics: statistical-mechanics (13), computational-methods (13), physics-informed-ml (12), condensed-matter (11), fluid-dynamics (10).
 
 ## Topics
 
-- [Quantum Computing & Simulation](/research-forge-physics-site/topics/quantum-computing-simulation/index.md): 22 papers. Quantum circuits, algorithms, open quantum systems, quantum simulation.
-- [Condensed Matter](/research-forge-physics-site/topics/condensed-matter/index.md): 27 papers. Solid-state, strongly correlated systems, magnetism, superconductivity.
-- [Fluid Dynamics](/research-forge-physics-site/topics/fluid-dynamics/index.md): 13 papers. Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
-- [Plasma & Fusion](/research-forge-physics-site/topics/plasma-fusion/index.md): 14 papers. Plasma physics, fusion confinement, kinetic and MHD models.
-- [Computational Methods](/research-forge-physics-site/topics/computational-methods/index.md): 33 papers. Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
-- [Astrophysics](/research-forge-physics-site/topics/astrophysics/index.md): 20 papers. Cosmology, galaxies, gravitational dynamics, compact objects.
-- [Statistical Mechanics](/research-forge-physics-site/topics/statistical-mechanics/index.md): 25 papers. Ising models, phase transitions, entropy, non-equilibrium.
-- [Physics-Informed ML](/research-forge-physics-site/topics/physics-informed-ml/index.md): 23 papers. PINNs, neural operators, symmetry-preserving and conservation-aware ML.
-- [Optics & Photonics](/research-forge-physics-site/topics/optics-photonics/index.md): 12 papers. Electromagnetics, photonics, optical cavities, imaging.
+- [Quantum Computing & Simulation](/research-forge-physics-site/topics/quantum-computing-simulation/index.md): 23 papers. Quantum circuits, algorithms, open quantum systems, quantum simulation.
+- [Condensed Matter](/research-forge-physics-site/topics/condensed-matter/index.md): 28 papers. Solid-state, strongly correlated systems, magnetism, superconductivity.
+- [Fluid Dynamics](/research-forge-physics-site/topics/fluid-dynamics/index.md): 17 papers. Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
+- [Plasma & Fusion](/research-forge-physics-site/topics/plasma-fusion/index.md): 15 papers. Plasma physics, fusion confinement, kinetic and MHD models.
+- [Computational Methods](/research-forge-physics-site/topics/computational-methods/index.md): 35 papers. Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
+- [Astrophysics](/research-forge-physics-site/topics/astrophysics/index.md): 22 papers. Cosmology, galaxies, gravitational dynamics, compact objects.
+- [Statistical Mechanics](/research-forge-physics-site/topics/statistical-mechanics/index.md): 28 papers. Ising models, phase transitions, entropy, non-equilibrium.
+- [Physics-Informed ML](/research-forge-physics-site/topics/physics-informed-ml/index.md): 24 papers. PINNs, neural operators, symmetry-preserving and conservation-aware ML.
+- [Optics & Photonics](/research-forge-physics-site/topics/optics-photonics/index.md): 13 papers. Electromagnetics, photonics, optical cavities, imaging.
 
 ## Top papers
 
-- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.433, 0 citations
-- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.396, 0 citations
-- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.385, 0 citations
-- [Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.380, 0 citations
-- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.374, 0 citations
+- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.430, 0 citations
+- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.393, 0 citations
+- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.382, 0 citations
+- [Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.377, 0 citations
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.370, 0 citations
 
 ## Prototypes
 
 - [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/prototypes/2612-37649/index.md): template `schrodinger_solver`, status not_attempted
 - [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/prototypes/2612-31208/index.md): template `ising_mc`, status not_attempted
 - [Nonlocal integrable equations from four-dimensional Chern-Simons theory](/research-forge-physics-site/prototypes/2612-37728/index.md): template `ising_mc`, status not_attempted
+- [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/prototypes/2612-41418/index.md): template `schrodinger_solver`, status not_attempted
 - [The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](/research-forge-physics-site/prototypes/2612-35380/index.md): template `pinn_pde`, status not_attempted
 - [Statistical and numerical precision for scaling classical IQP training on GPUs](/research-forge-physics-site/prototypes/2612-35464/index.md): template `ising_mc`, status not_attempted
 - [Osculatory Depth and Contact Loci of Multiqubit States](/research-forge-physics-site/prototypes/2612-31066/index.md): template `quantum_circuit`, status not_attempted
+- [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](/research-forge-physics-site/prototypes/2612-41210/index.md): template `ising_mc`, status not_attempted
 - [Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields](/research-forge-physics-site/prototypes/2612-39628/index.md): template `ising_mc`, status not_attempted
 - [Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth](/research-forge-physics-site/prototypes/2612-39505/index.md): template `quantum_circuit`, status not_attempted
 

@@ -4,7 +4,7 @@
 - Authors: Simon Widmann, Simon Betzold, Christian G. Mayer, Johannes Düreth, Siddhartha Dam, Sebastian Klembt, Sven Höfling
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3310
+- Rank: #37 · Score: 0.3273
 - Topics: Fluid Dynamics
 
 ## Abstract

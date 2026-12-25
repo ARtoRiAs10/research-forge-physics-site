@@ -4,7 +4,7 @@
 - Authors: Sara Maggio, Julio Parra-Martinez, Davide Usseglio
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3802
+- Rank: #4 · Score: 0.3766
 - Topics: Astrophysics
 
 ## Abstract
