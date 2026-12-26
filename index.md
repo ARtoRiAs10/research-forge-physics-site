@@ -6,11 +6,11 @@ Week: 2026-W52 · Papers: 300 · Prototypes: 10 · Topics: 9
 
 ## Top picks
 
-- [1. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.430
-- [2. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.393
-- [3. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.382
-- [4. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.377
-- [5. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.370
+- [1. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.426
+- [2. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.389
+- [3. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.378
+- [4. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.373
+- [5. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.367
 
 ## Pages
 

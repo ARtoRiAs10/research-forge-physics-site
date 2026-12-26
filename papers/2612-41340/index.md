@@ -4,7 +4,7 @@
 - Authors: Carlos Bercini, Deniz Bozkurt, Shota Komatsu, Gabriel Lefundes, Elli Pomoni
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.3232
+- Rank: #41 · Score: 0.3194
 - Topics: Fluid Dynamics
 
 ## Abstract

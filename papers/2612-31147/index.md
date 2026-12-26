@@ -4,7 +4,7 @@
 - Authors: Yuichi Harikane, Ikki Mitsuhashi, Akio K. Inoue, Franz E. Bauer, Andrea Ferrara, Andrea Pallottini, Takuya Hashimoto, Kotaro Kohno, Tom J. L. C. Bakx, Seiji Fujimoto, Masatoshi Imanishi, Kazushi Iwasawa, Chien-Hsiu Lee, Yuichi Matsuda, Hiroshi Matsuo, Yoshiki Matsuoka, Tohru Nagao, Yoshiaki Ono, Masami Ouchi, Tomoki Saito, Kazuhiro Shimasaku, Yuma Sugahara, Dongsheng Sun, Hideki Umehata, Livia Vallini, Tao Wang
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3509
+- Rank: #9 · Score: 0.3474
 - Topics: Astrophysics
 
 ## Abstract

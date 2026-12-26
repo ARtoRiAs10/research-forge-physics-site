@@ -284,13 +284,13 @@ We develop scalable methods for constructing flux compactifications of Type IIB 
 
 Summary: Using JAXVacua, we find $251{,}678$ $F$-flat solutions with non-zero three-form flux through the vanishing cycle across $1{,}536$ coni-LCS limits with $h^{1,2}=2,3,4,5$.
 
-## Back to the chiral Bootstrap
-URL: https://arxiv.org/abs/2612.37708v1
-Page: /papers/2612-37708/index.md
+## Towards $p$-adic Supersymmetric Gauge Theories
+URL: https://arxiv.org/abs/2612.35492v1
+Page: /papers/2612-35492/index.md
 
-We revisit the Bootstrap approach to chiral algebras of 2d CFTs. We prove complete classification results for $\mathcal{W}$-algebras at low number of generators as well as partial classification results for an arbitrary number of generators. Based on these results and on the explicit constructions known in the literature, we conjecture a maximum spin of 8 for the first strong generator of a generic/deformable bosonic chiral algebra. The classification results can be applied to exclude certain enhanced chiral symmetries of putative $c>1$ Virasoro CFTs obtained in conformal perturbation theory as IR fixed points of coupled rational CFTs. Proving the spin-8 conjecture and using some mild physical assumptions would guarantee that the candidate CFTs have only Virasoro symmetry.
+We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\mathbb{Q}_p^\times$. Localization of an $\mathcal N=4$ chiral multiplet on a circle of length $\ln p$ at refinement $\mathfrak y=\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel. The ramified characters of $\mathbb{Q}_p^\times$ play the role of flux sectors, and the unit part of the Fayet-Iliopoulos parameter plays the role of the theta angle. For abelian theories we compute the partition function exactly. It has two Higgs phases without vortex corrections, separated by a wall on whose generic part it equals the reduced Jeffrey-Kirwan residue. Near the singular point it has an exact two-term expansion, with a logarithm at the balanced value of the masses but without monodromy. For two flavors its value at the singular point equals a Wess-Zumino partition function, which gives a supersymmetric interpretation of a non-Archimedean Barnes identity.
 
-Summary: We revisit the Bootstrap approach to chiral algebras of 2d CFTs.
+Summary: Localization of an $\mathcal N=4$ chiral multiplet on a circle of length $\ln p$ at refinement $\mathfrak y=\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel.
 
 ## An Applicability Criterion for Relativistic Fluids: From Multipole Dynamics to Neutrino Decoupling
 URL: https://arxiv.org/abs/2612.31233v1
@@ -300,13 +300,13 @@ The conventional Knudsen number neither distinguishes between relativistic fluid
 
 Summary: Truncating this sequence after successive entries separates angular truncation from shear relaxation lag and recovers, in alternation, hyperbolic closures (perfect fluid, Israel-Stewart) and diffusion-corrected closures (Navier-Stokes, a regularized 13-moment analogue).
 
-## Towards $p$-adic Supersymmetric Gauge Theories
-URL: https://arxiv.org/abs/2612.35492v1
-Page: /papers/2612-35492/index.md
+## Back to the chiral Bootstrap
+URL: https://arxiv.org/abs/2612.37708v1
+Page: /papers/2612-37708/index.md
 
-We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\mathbb{Q}_p^\times$. Localization of an $\mathcal N=4$ chiral multiplet on a circle of length $\ln p$ at refinement $\mathfrak y=\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel. The ramified characters of $\mathbb{Q}_p^\times$ play the role of flux sectors, and the unit part of the Fayet-Iliopoulos parameter plays the role of the theta angle. For abelian theories we compute the partition function exactly. It has two Higgs phases without vortex corrections, separated by a wall on whose generic part it equals the reduced Jeffrey-Kirwan residue. Near the singular point it has an exact two-term expansion, with a logarithm at the balanced value of the masses but without monodromy. For two flavors its value at the singular point equals a Wess-Zumino partition function, which gives a supersymmetric interpretation of a non-Archimedean Barnes identity.
+We revisit the Bootstrap approach to chiral algebras of 2d CFTs. We prove complete classification results for $\mathcal{W}$-algebras at low number of generators as well as partial classification results for an arbitrary number of generators. Based on these results and on the explicit constructions known in the literature, we conjecture a maximum spin of 8 for the first strong generator of a generic/deformable bosonic chiral algebra. The classification results can be applied to exclude certain enhanced chiral symmetries of putative $c>1$ Virasoro CFTs obtained in conformal perturbation theory as IR fixed points of coupled rational CFTs. Proving the spin-8 conjecture and using some mild physical assumptions would guarantee that the candidate CFTs have only Virasoro symmetry.
 
-Summary: Localization of an $\mathcal N=4$ chiral multiplet on a circle of length $\ln p$ at refinement $\mathfrak y=\sqrt p$ gives the Tate gamma function as its one-loop determinant, and the ramified sectors follow from Mellin inversion of a Landau-Ginzburg kernel.
+Summary: We revisit the Bootstrap approach to chiral algebras of 2d CFTs.
 
 ## One-loop effective potential for the non-local scalar electrodynamics
 URL: https://arxiv.org/abs/2612.31269v1
@@ -532,14 +532,6 @@ We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PA
 
 Summary: We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PAH emission from the much-scrutinized multipolar planetary nebula (PN) NGC 2440.
 
-## Exact Sum Rules on the Coulomb Branch of $\mathcal{N}=4$ Super Yang-Mills
-URL: https://arxiv.org/abs/2612.35403v1
-Page: /papers/2612-35403/index.md
-
-We present exact expressions for integrated two-point functions on the Coulomb branch of $\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling. Translated to the Källén-Lehmann representation, our results give nonperturbative sum rules for the spectral density. The derivation relies on the relation between large-charge observables and Coulomb branch physics: we compute the integrated two-point functions by taking a careful limit of the integrated four-point functions of two light and two heavy half-BPS operators, known exactly from supersymmetric localization. We analyze in detail the case of SU(2) gauge group as well as the large-$N$ limit, and verify agreement with direct perturbative calculations at weak coupling. The results provide a rare example of an exact, nonperturbative probe of massive gauge dynamics at finite coupling.
-
-Summary: We present exact expressions for integrated two-point functions on the Coulomb branch of $\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling.
-
 ## Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect
 URL: https://arxiv.org/abs/2612.39561v1
 Page: /papers/2612-39561/index.md
@@ -547,6 +539,14 @@ Page: /papers/2612-39561/index.md
 We study stress relaxation in an elastoplastic model of an amorphous solid under mechanical deformations by shear strain. We find that under a change of the strain loading, the stress response can exhibit non-monotonic behavior, familiar from the Kovacs effect for the volume relaxation of polymer melts under variation of temperature. We formulate a mean-field version of our elastoplastic plastic model that reproduces key features of the stress relaxation and carry out a detailed theoretical analysis. The change of the control variable of the Kovacs protocol from temperature to mechanical deformation introduces a subtle dynamics between the triggering of plastic events by thermal avalanches and the alteration of local loading conditions that accompany them. These findings implicate the tensorial aspect of the loading as a key ingredient of the relaxation process. Our analysis of the mean-field model demonstrates how the stress relaxation and alteration of loading conditions change the microstructure of the material, thereby encoding a memory of the deformation history. We show how the microstructure in turn shapes the stress response, thereby making it possible to infer some structural properties from the bulk response. The co-evolution of local loading conditions and plastic activity bears features that are characteristic of the notion of directed aging, introduced recently.
 
 Summary: The co-evolution of local loading conditions and plastic activity bears features that are characteristic of the notion of directed aging, introduced recently.
+
+## Exact Sum Rules on the Coulomb Branch of $\mathcal{N}=4$ Super Yang-Mills
+URL: https://arxiv.org/abs/2612.35403v1
+Page: /papers/2612-35403/index.md
+
+We present exact expressions for integrated two-point functions on the Coulomb branch of $\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling. Translated to the Källén-Lehmann representation, our results give nonperturbative sum rules for the spectral density. The derivation relies on the relation between large-charge observables and Coulomb branch physics: we compute the integrated two-point functions by taking a careful limit of the integrated four-point functions of two light and two heavy half-BPS operators, known exactly from supersymmetric localization. We analyze in detail the case of SU(2) gauge group as well as the large-$N$ limit, and verify agreement with direct perturbative calculations at weak coupling. The results provide a rare example of an exact, nonperturbative probe of massive gauge dynamics at finite coupling.
+
+Summary: We present exact expressions for integrated two-point functions on the Coulomb branch of $\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling.
 
 ## Birth radius trends of giant planets reflect the Galactic metallicity gradient
 URL: https://arxiv.org/abs/2612.35518v1
@@ -724,14 +724,6 @@ The gravitational crossed product is a hyperfinite type II factor, which represe
 
 Summary: We present an argument based on the limitations of time keeping in the presence of gravity, and derive a toy model of a sequence $N$ energy level clocks, playing the role of reference frames, where we argue for the heuristic bound $N\lesssim \frac1{\sqrt G}$.
 
-## Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity
-URL: https://arxiv.org/abs/2612.35453v1
-Page: /papers/2612-35453/index.md
-
-We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes. The fact that the general Dirichlet series yields an analytic function inside the region where it converges, naturally suggests analytic particle trajectories. Assuming further that these trajectories are not multi-sheeted, we derive a family of shifted Nevanlinna--Pick inequalities that jointly constrain the leading and daughter trajectories. We apply these bounds to the light-meson spectrum in QCD, and show that observed meson masses can be inferred to within a few percent of their true values. All the postdictions are consistent with the quoted experimental uncertainties. We further predict narrow mass ranges for higher-spin mesons that are yet to be observed.
-
-Summary: Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes.
-
 ## Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth
 URL: https://arxiv.org/abs/2612.39505v1
 Page: /papers/2612-39505/index.md
@@ -739,6 +731,14 @@ Page: /papers/2612-39505/index.md
 We investigate how rapidly two-dimensional brickwork circuits composed of independent Haar-random two-qubit gates reproduce the second moments of the Haar measure. We prove that the optimal depth required to form a relative-error $ε_{\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\log(n/ε_{\mathrm{des}}))$. This also establishes the optimal anticoncentration depth of $Θ(\log n)$, resolving an open problem for two-dimensional brickwork circuits. Our upper bound extends to a broad class of interaction graphs with polynomial growth, including lattices in any fixed spatial dimension. Our matching lower bound holds even for the expected circuit depth under arbitrary connectivity and arbitrary distributions over pairing schedules. Finally, we show that even circuit ensembles with identical single-layer distributions can exhibit substantially different design depths. At fixed accuracy, applying the four brickwork layers in a uniformly random order within each block suffices for logarithmic depth, whereas sampling them independently requires at least linear depth.
 
 Summary: We prove that the optimal depth required to form a relative-error $ε_{\mathrm{des}}$-approximate unitary $2$-design on an $n$-qubit square lattice is $Θ(\log(n/ε_{\mathrm{des}}))$.
+
+## Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity
+URL: https://arxiv.org/abs/2612.35453v1
+Page: /papers/2612-35453/index.md
+
+We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes. The fact that the general Dirichlet series yields an analytic function inside the region where it converges, naturally suggests analytic particle trajectories. Assuming further that these trajectories are not multi-sheeted, we derive a family of shifted Nevanlinna--Pick inequalities that jointly constrain the leading and daughter trajectories. We apply these bounds to the light-meson spectrum in QCD, and show that observed meson masses can be inferred to within a few percent of their true values. All the postdictions are consistent with the quoted experimental uncertainties. We further predict narrow mass ranges for higher-spin mesons that are yet to be observed.
+
+Summary: Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes.
 
 ## Tracing fragmentation and precursors of chemical complexity in two molecular cores
 URL: https://arxiv.org/abs/2612.37474v1

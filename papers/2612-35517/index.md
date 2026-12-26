@@ -4,7 +4,7 @@
 - Authors: Luochen Kuang, Jiyu Chen
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3287
+- Rank: #32 · Score: 0.3251
 - Topics: Condensed Matter, Computational Methods, Statistical Mechanics
 
 ## Abstract

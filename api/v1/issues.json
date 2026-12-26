@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "paper_ids": [
         "2612.39674",
         "2612.37649",
@@ -34,8 +34,8 @@
         "2612.37460",
         "2612.39518",
         "2612.31066",
-        "2612.37708",
         "2612.35492",
+        "2612.37708",
         "2612.37712",
         "2612.35517",
         "2612.39644",
@@ -62,7 +62,7 @@
           "paper_id": "2612.39674",
           "rank": 1,
           "title": "Complexity of Real-Time Quantum Impurity Dynamics",
-          "score": 0.429657,
+          "score": 0.425952,
           "topics": [
             "condensed-matter",
             "statistical-mechanics"
@@ -73,7 +73,7 @@
           "paper_id": "2612.37649",
           "rank": 2,
           "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
-          "score": 0.392784,
+          "score": 0.389135,
           "topics": [
             "condensed-matter"
           ],
@@ -83,7 +83,7 @@
           "paper_id": "2612.39526",
           "rank": 3,
           "title": "Machine learning holomorphic modular forms via eta products",
-          "score": 0.381597,
+          "score": 0.377891,
           "topics": [
             "computational-methods"
           ],

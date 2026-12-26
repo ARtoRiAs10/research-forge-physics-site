@@ -4,7 +4,7 @@
 - Authors: Simon Douaud, Amir-Kian Kashani-Poor
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3491
+- Rank: #11 · Score: 0.3455
 - Topics: Statistical Mechanics, Condensed Matter
 
 ## Abstract

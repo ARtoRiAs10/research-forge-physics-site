@@ -4,7 +4,7 @@
 - Authors: Kareem El-Badry, Hans-Walter Rix, Samuel Whitebook, Cheyanne Shariat, Casey Y. Lam, Joshua D. Simon, Leonardo Betancourt, Kevin B. Burdge, Maude Gull, Jessica R. Lu, Laurent Mahy, Tsevi Mazeh, Geoffrey Mo, Johanna Müller-Horn, Pranav Nagarajan, Ben Pennell, Dominick Rowan, Sahar Shahaf, Mitchel Stoop, Natsuko Yamaguchi
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3687
+- Rank: #6 · Score: 0.3649
 - Topics: Astrophysics, Computational Methods
 
 ## Abstract

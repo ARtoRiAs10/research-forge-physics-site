@@ -4,7 +4,7 @@
 - Authors: António Antunes, Vasco Gonçalves, Gonçalo Lage
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3298
+- Rank: #30 · Score: 0.3261
 - Topics: Physics-Informed ML
 
 ## Abstract

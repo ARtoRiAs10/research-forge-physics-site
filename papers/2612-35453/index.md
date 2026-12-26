@@ -4,7 +4,7 @@
 - Authors: Avik Banerjee, Debsubhra Chakraborty, Rick S. Gupta, Tejaswini Majumdar
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #45 · Score: 0.3200
+- Rank: #45 · Score: 0.3164
 - Topics: Condensed Matter
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Luis Guajardo, Kristiansen Lara, Francisco Reyes
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3406
+- Rank: #16 · Score: 0.3369
 - Topics: Astrophysics, Statistical Mechanics
 
 ## Abstract
