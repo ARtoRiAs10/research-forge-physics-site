@@ -4,7 +4,7 @@
 - Authors: Stefan Teufel
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3251
+- Rank: #32 · Score: 0.3215
 - Topics: Condensed Matter
 
 ## Abstract

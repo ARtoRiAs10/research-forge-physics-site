@@ -220,13 +220,13 @@ The memory effect is a permanent change of the radiative field of a massless the
 
 Summary: We conclude that the memory originates from the constraint structure on null surfaces and does not rely on the presence of an asymptotic symmetry.
 
-## Polydispersity sets the yield threshold as activity carries it from glass to jamming
-URL: https://arxiv.org/abs/2612.39700v1
-Page: /papers/2612-39700/index.md
+## Exact distances of bivariate bicycle codes on large tori
+URL: https://arxiv.org/abs/2612.37460v1
+Page: /papers/2612-37460/index.md
 
-Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide range of self-propulsion strength, we show that the size distribution enters predominantly through the athermal jamming density, which is set by a single variable combining width and skewness. Measured from this density, the yield stresses and onsets of all mixtures nearly collapse at each activity. Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\mathrm{Pe}_c \approx 4$. We explain the universal yield stresses and onsets, as well as the crossover $\mathrm{Pe}_c$, with a microscopic cage-energy theory balancing free-volume caging and compressed-contact elasticity against thermal and active fluctuations.
+Bivariate bicycle (BB) codes are a popular family of quantum low-density parity-check (qLDPC) codes. They are translationally invariant CSS codes on a two-dimensional lattice with periodic boundary conditions. The logical dimension of a BB code depends on the shape of the stabilizers and the size of the torus. For many stabilizer shapes, the maximal possible logical dimension (with this stabilizer shape) is already reached on relatively small lattices of size $\ell_* \times m_*$. For such codes, we present a method to formally calculate the distance of the codes on lattices of size $r\ell_* \times rm_*$ for any $r \in \mathbb{Z}_{>0}$ by understanding logical operators on large lattices from anyon theory on small lattices. In particular, we prove that the well-known gross code stabilizers on a $12r \times 12r$ torus give rise to a code with parameters $[[288r^2, 16, 12r]]$.
 
-Summary: Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\mathrm{Pe}_c \approx 4$.
+Summary: For such codes, we present a method to formally calculate the distance of the codes on lattices of size $r\ell_* \times rm_*$ for any $r \in \mathbb{Z}_{>0}$ by understanding logical operators on large lattices from anyon theory on small lattices.
 
 ## An analytic model of the vortex coronagraph
 URL: https://arxiv.org/abs/2612.31235v1
@@ -236,13 +236,13 @@ Context: The vortex coronagraph is a candidate for future exoplanet imaging miss
 
 Summary: It also gives closed-form segment-level sensitivities for cophasing, and it could be used for the analytic optimisation of pupils and apodisers for future missions.
 
-## Exact distances of bivariate bicycle codes on large tori
-URL: https://arxiv.org/abs/2612.37460v1
-Page: /papers/2612-37460/index.md
+## Polydispersity sets the yield threshold as activity carries it from glass to jamming
+URL: https://arxiv.org/abs/2612.39700v1
+Page: /papers/2612-39700/index.md
 
-Bivariate bicycle (BB) codes are a popular family of quantum low-density parity-check (qLDPC) codes. They are translationally invariant CSS codes on a two-dimensional lattice with periodic boundary conditions. The logical dimension of a BB code depends on the shape of the stabilizers and the size of the torus. For many stabilizer shapes, the maximal possible logical dimension (with this stabilizer shape) is already reached on relatively small lattices of size $\ell_* \times m_*$. For such codes, we present a method to formally calculate the distance of the codes on lattices of size $r\ell_* \times rm_*$ for any $r \in \mathbb{Z}_{>0}$ by understanding logical operators on large lattices from anyon theory on small lattices. In particular, we prove that the well-known gross code stabilizers on a $12r \times 12r$ torus give rise to a code with parameters $[[288r^2, 16, 12r]]$.
+Dense active materials, from cell tissues to self-propelled colloids, switch between solid and fluid states, and their constituents are rarely equal in size. How the size distribution and activity together set the rheology of such a material has remained unclear. Using three-dimensional simulations of sheared active Brownian mixtures across the full plane of composition and size ratio and a wide range of self-propulsion strength, we show that the size distribution enters predominantly through the athermal jamming density, which is set by a single variable combining width and skewness. Measured from this density, the yield stresses and onsets of all mixtures nearly collapse at each activity. Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\mathrm{Pe}_c \approx 4$. We explain the universal yield stresses and onsets, as well as the crossover $\mathrm{Pe}_c$, with a microscopic cage-energy theory balancing free-volume caging and compressed-contact elasticity against thermal and active fluctuations.
 
-Summary: For such codes, we present a method to formally calculate the distance of the codes on lattices of size $r\ell_* \times rm_*$ for any $r \in \mathbb{Z}_{>0}$ by understanding logical operators on large lattices from anyon theory on small lattices.
+Summary: Activity carries the yield threshold from the thermal glass transition to beyond athermal jamming, crossing it at a Péclet number $\mathrm{Pe}_c \approx 4$.
 
 ## Massive amplitude relations in type IIB superstring theory
 URL: https://arxiv.org/abs/2612.31340v1
@@ -316,13 +316,13 @@ We study the one-loop effective potential for the non-local scalar electrodynami
 
 Summary: We study the one-loop effective potential for the non-local scalar electrodynamics in which both the gauge and scalar kinetic sectors are modified by exponential operators that introduce two energy scales $Λ_{1}$ and $Λ_{2}$, respectively.
 
-## Local determination of low-energy states and gap stability in quantum spin chains
-URL: https://arxiv.org/abs/2612.37712v1
-Page: /papers/2612-37712/index.md
+## QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations
+URL: https://arxiv.org/abs/2612.35517v1
+Page: /papers/2612-35517/index.md
 
-Consider a quantum spin chain on $\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$. Assume that $ω_0$ is its only $m$-periodic ground state and that the GNS Hamiltonian of $ω_0$ has a gap $γ>0$ above a simple eigenvalue at zero. We prove quantitative local determination of low-energy states for any interaction $Ξ$ that agrees with $Φ_0$ in a region $U$. We allow arbitrary terms in $U^c$ and controlled changes across the boundary. Let $L\ge0$ be any Hamiltonian implementing the dynamics of $Ξ$, for example the GNS Hamiltonian of a ground state of $Ξ$. For any fixed $0\le E_*<γ$, every state in the spectral window $[0,E_*]$ of $L$ agrees locally with $ω_0$ up to errors that decay exponentially with distance from $U^c$. On finite chains the bound is uniform over boundary terms, even those coupling the ends. Local determination implies that $ω_0$ is the unique ground state. The gaps on rings of length divisible by $m$ converge to $γ$. On chains with free ends, every state in the window satisfies an area law and the low-energy subspace has uniformly bounded dimension. With endpoints fixed modulo $m$, the ordered excitation energies, capped at $E_*$, converge exponentially fast. A uniform gap eventually separates the levels approaching the ground energy from the rest. For $Φ_λ=Φ_0+λ\mathcal{V}$ with $\mathcal{V}$ exponentially decaying and possibly nonperiodic, the bulk gap is $γ+O(|λ|)$. For fixed $E_*$ and small $|λ|$, we prove local determination with stretched-exponential decay relative to the unique ground state $ω_λ$. The area law, dimension bound and gap above the lowest open-chain levels persist. All results apply to the spin-one Heisenberg antiferromagnet. With free ends, the splitting between the lowest singlet and triplet decays exponentially with chain length.
+We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of Kohn--Sham orbitals and Hamiltonians. Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen chain with 100 atoms on a grid of over four million points and by a factor of $\sim$15 in monolayer graphene. The total-energy difference of monolayer graphene is below $10^{-5}$~eV per unit cell, and the estimated orbital infidelities relative to Octopus are of order $10^{-9}$. For the hydrogen chain on the finest grid, QuanticsKS reaches self-consistency in about one-third of the time required by the dense-grid solver and uses over 90\% less peak memory. We also simulate an $\mathrm{H}_2$ molecule under weak perturbations, obtaining a linear absorption spectrum with an error of order $10^{-6}$ compared to Octopus and reproducing its high-harmonic generation spectrum under strong driving. These results motivate extending QuanticsKS to larger supercells and combining the compressed Kohn--Sham orbitals with correlation functions to treat electron correlation beyond standard DFT in equilibrium and real time.
 
-Summary: Consider a quantum spin chain on $\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$.
+Summary: Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen chain with 100 atoms on a grid of over four million points and by a factor of $\sim$15 in monolayer graphene.
 
 ## An exponential gap in fixed-block estimates of quantum capacity
 URL: https://arxiv.org/abs/2612.31349v1
@@ -332,13 +332,13 @@ The quantum capacity of a noisy channel is the largest rate at which it can reli
 
 Summary: For one member of this family, even the optimal two-use input gives less than $10^{-14}$ of capacity.
 
-## QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations
-URL: https://arxiv.org/abs/2612.35517v1
-Page: /papers/2612-35517/index.md
+## Local determination of low-energy states and gap stability in quantum spin chains
+URL: https://arxiv.org/abs/2612.37712v1
+Page: /papers/2612-37712/index.md
 
-We develop QuanticsKS, an efficient algorithm solving the equilibrium and time-dependent Kohn--Sham equations for self-consistent density functional theory (DFT) calculations. QuanticsKS extends the application of quantics tensor trains and quantics tensor cross interpolation from the compression of correlation functions in lattice models to the adaptive learning of the efficient representation of Kohn--Sham orbitals and Hamiltonians. Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen chain with 100 atoms on a grid of over four million points and by a factor of $\sim$15 in monolayer graphene. The total-energy difference of monolayer graphene is below $10^{-5}$~eV per unit cell, and the estimated orbital infidelities relative to Octopus are of order $10^{-9}$. For the hydrogen chain on the finest grid, QuanticsKS reaches self-consistency in about one-third of the time required by the dense-grid solver and uses over 90\% less peak memory. We also simulate an $\mathrm{H}_2$ molecule under weak perturbations, obtaining a linear absorption spectrum with an error of order $10^{-6}$ compared to Octopus and reproducing its high-harmonic generation spectrum under strong driving. These results motivate extending QuanticsKS to larger supercells and combining the compressed Kohn--Sham orbitals with correlation functions to treat electron correlation beyond standard DFT in equilibrium and real time.
+Consider a quantum spin chain on $\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$. Assume that $ω_0$ is its only $m$-periodic ground state and that the GNS Hamiltonian of $ω_0$ has a gap $γ>0$ above a simple eigenvalue at zero. We prove quantitative local determination of low-energy states for any interaction $Ξ$ that agrees with $Φ_0$ in a region $U$. We allow arbitrary terms in $U^c$ and controlled changes across the boundary. Let $L\ge0$ be any Hamiltonian implementing the dynamics of $Ξ$, for example the GNS Hamiltonian of a ground state of $Ξ$. For any fixed $0\le E_*<γ$, every state in the spectral window $[0,E_*]$ of $L$ agrees locally with $ω_0$ up to errors that decay exponentially with distance from $U^c$. On finite chains the bound is uniform over boundary terms, even those coupling the ends. Local determination implies that $ω_0$ is the unique ground state. The gaps on rings of length divisible by $m$ converge to $γ$. On chains with free ends, every state in the window satisfies an area law and the low-energy subspace has uniformly bounded dimension. With endpoints fixed modulo $m$, the ordered excitation energies, capped at $E_*$, converge exponentially fast. A uniform gap eventually separates the levels approaching the ground energy from the rest. For $Φ_λ=Φ_0+λ\mathcal{V}$ with $\mathcal{V}$ exponentially decaying and possibly nonperiodic, the bulk gap is $γ+O(|λ|)$. For fixed $E_*$ and small $|λ|$, we prove local determination with stretched-exponential decay relative to the unique ground state $ω_λ$. The area law, dimension bound and gap above the lowest open-chain levels persist. All results apply to the spin-one Heisenberg antiferromagnet. With free ends, the splitting between the lowest singlet and triplet decays exponentially with chain length.
 
-Summary: Our algorithm reduces orbital storage by more than a factor of 500 in a hydrogen chain with 100 atoms on a grid of over four million points and by a factor of $\sim$15 in monolayer graphene.
+Summary: Consider a quantum spin chain on $\mathbb{Z}$ with a finite-range interaction $Φ_0$ of period $m$.
 
 ## A random matrix theory of cellular memory
 URL: https://arxiv.org/abs/2612.31184v1
@@ -572,13 +572,13 @@ A population of non-relativistic particles in the early universe may be expected
 
 Summary: Once a tower is populated, the challenge may thus be to end stasis.
 
-## Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings
-URL: https://arxiv.org/abs/2612.41340v1
-Page: /papers/2612-41340/index.md
+## The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4
+URL: https://arxiv.org/abs/2612.31334v1
+Page: /papers/2612-31334/index.md
 
-We present simple and universal representations for supersymmetric observables in planar $\mathcal{N}=2$ superconformal quiver theories at finite coupling. Our result applies to arbitrary quivers and encompasses a broad class of observables, including the free energy, Wilson loops, extremal and integrated correlators. The central ingredient is a block Bessel kernel that depends on the quiver through its Cartan matrix and on the gauge couplings through effective couplings. This extends the structure known from $\mathcal{N}=4$ SYM and its orbifolds beyond the orbifold point and provides analytic handles for strong coupling. As an application, we derive new strong-coupling predictions for the $\mathbb{Z}_2$ quiver and superconformal QCD.
+Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combine mid-infrared distances with Gaia DR4 astrometry and line-of-sight velocities for 1893 classical Cepheids. I fit their in-plane velocities with a Shu distribution function, allowing for local variations in the circular speed while fitting the Solar position and motion. I use backward orbit integrations to model the response to a rotating bar and spiral arms. With the GRAVITY and Sgr A* priors, I obtain a local circular speed of $230.8^{+1.2}_{-1.0}\,\mathrm{km\,s^{-1}}$. The circular speed rises by $8.0\pm1.1\,\mathrm{km\,s^{-1}}$ between 10.5 and 13 kpc and falls by $14.6^{+2.8}_{-2.9}\,\mathrm{km\,s^{-1}}$ between 13 and 19 kpc. Both features persist when I relax the Solar priors or include the bar and spiral arms. At 22 kpc the reference axisymmetric model yields $v_{\mathrm{c}}=222.5^{+4.8}_{-5.1}\,\mathrm{km\,s^{-1}}$. The Cepheids favour a relatively high circular speed in the outer disc and show little evidence for the onset of a Keplerian decline near 19 kpc. The small number of stars beyond 20 kpc limits the precision with which I can measure the slope there.
 
-Summary: We present simple and universal representations for supersymmetric observables in planar $\mathcal{N}=2$ superconformal quiver theories at finite coupling.
+Summary: Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo.
 
 ## Four-point functions with quarter-BPS operators in $\mathcal{N}=4$ SYM
 URL: https://arxiv.org/abs/2612.31317v1
@@ -604,14 +604,6 @@ hBN is a promising surface for hosting single emitters, particularly for quantum
 
 Summary: Finally, the observation of a modification in the vibronic coupling of graphene quantum dots at specific surface sites paves the way to engineering their optical properties by controlling hBN defects.
 
-## Gauge-invariant off-shell actions for massive $4D,\mathcal N=2$ BPS higher-spin supermultiplets
-URL: https://arxiv.org/abs/2612.35496v1
-Page: /papers/2612-35496/index.md
-
-We construct gauge-invariant off-shell harmonic superspace actions for massive \(4D,\mathcal N=2\) BPS higher-spin supermultiplets of arbitrary integer spin \(s\geq 2\) by Kaluza--Klein reduction of massless \(5D,\mathcal N=1\) theories. The reduction is performed at the level of unconstrained analytic prepotentials, preserving manifest supersymmetry and Grassmann analyticity. The Kaluza--Klein mass enters only through a central-charge deformation of the harmonic derivatives, with no explicit mass terms in the action. The corresponding deformations of the gauge transformations and harmonic zero-curvature equations preserve the off-shell gauge structure and generate Stückelberg couplings that assemble the massless spin-\(1,\ldots,s\) sectors into a single massive BPS supermultiplet. For arbitrary spin, we derive the reduced quadratic action in closed form. We also show how, in the massless limit, a gauge-invariant action for an isolated massless \(4D,\mathcal N=2\) spin-\(s\) multiplet can be extracted from the full reduced system. At non-zero Kaluza--Klein levels, the five-dimensional reality condition relates modes with opposite momenta and hence opposite central charges. A fixed non-zero mode is described by complex four-dimensional prepotentials, while the pair of opposite modes forms a CPT-invariant massive BPS supermultiplet.
-
-Summary: We construct gauge-invariant off-shell harmonic superspace actions for massive \(4D,\mathcal N=2\) BPS higher-spin supermultiplets of arbitrary integer spin \(s\geq 2\) by Kaluza--Klein reduction of massless \(5D,\mathcal N=1\) theories.
-
 ## Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields
 URL: https://arxiv.org/abs/2612.39628v1
 Page: /papers/2612-39628/index.md
@@ -619,6 +611,14 @@ Page: /papers/2612-39628/index.md
 We investigate how the properties of self-gravitating spinor fields change when the fields obey second-order equations with a scalar self-interaction. The requirement that the fields satisfy the spinorial Klein--Gordon equation in curved spacetime fixes the nonminimal curvature coupling at $ξ=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($Λ=0$) recovers the corresponding $κ$-Dirac stars. In the presence of self-interactions, the first-order radial relations are recovered in the weak-field limit, with the relative norm of their residuals decreasing as $(1-ν)^{3/2}$, where $ν$ is the frequency normalized by the mass scale of the spinor fields. By studying nodeless equilibrium families with different total angular momenta $j$, we find that the influence of the self-interaction on the matter distribution and geometry becomes less pronounced at larger $j$. The variational mass--charge relation shows the importance of the time component of the spin connection in the calculation of the Noether charge, and the stationary matter energy remains positive even in the presence of local violations of the energy conditions. For the shell solutions with $j=3/2$ and $5/2$, positive radial pressure allows pairs of light rings to appear at maximum compactness below $2/3$. For $j=1/2$, light rings are also found at $Λ=0$ when the solutions are continued beyond the point at which the coefficient of the Ricci scalar in the action vanishes at the center, with their formation suppressed along the extended families as $Λ$ increases beyond $Λ_c\simeq 2.28$.
 
 Summary: The requirement that the fields satisfy the spinorial Klein--Gordon equation in curved spacetime fixes the nonminimal curvature coupling at $ξ=1/2$, for which the first-order factorized sector at vanishing self-interaction coupling ($Λ=0$) recovers the corresponding $κ$-Dirac stars.
+
+## Gauge-invariant off-shell actions for massive $4D,\mathcal N=2$ BPS higher-spin supermultiplets
+URL: https://arxiv.org/abs/2612.35496v1
+Page: /papers/2612-35496/index.md
+
+We construct gauge-invariant off-shell harmonic superspace actions for massive \(4D,\mathcal N=2\) BPS higher-spin supermultiplets of arbitrary integer spin \(s\geq 2\) by Kaluza--Klein reduction of massless \(5D,\mathcal N=1\) theories. The reduction is performed at the level of unconstrained analytic prepotentials, preserving manifest supersymmetry and Grassmann analyticity. The Kaluza--Klein mass enters only through a central-charge deformation of the harmonic derivatives, with no explicit mass terms in the action. The corresponding deformations of the gauge transformations and harmonic zero-curvature equations preserve the off-shell gauge structure and generate Stückelberg couplings that assemble the massless spin-\(1,\ldots,s\) sectors into a single massive BPS supermultiplet. For arbitrary spin, we derive the reduced quadratic action in closed form. We also show how, in the massless limit, a gauge-invariant action for an isolated massless \(4D,\mathcal N=2\) spin-\(s\) multiplet can be extracted from the full reduced system. At non-zero Kaluza--Klein levels, the five-dimensional reality condition relates modes with opposite momenta and hence opposite central charges. A fixed non-zero mode is described by complex four-dimensional prepotentials, while the pair of opposite modes forms a CPT-invariant massive BPS supermultiplet.
+
+Summary: We construct gauge-invariant off-shell harmonic superspace actions for massive \(4D,\mathcal N=2\) BPS higher-spin supermultiplets of arbitrary integer spin \(s\geq 2\) by Kaluza--Klein reduction of massless \(5D,\mathcal N=1\) theories.
 
 ## Total action integral, Landen isogeny and the Widom corner for a family of elliptic Painlevé VI solutions
 URL: https://arxiv.org/abs/2612.35359v1
@@ -644,14 +644,6 @@ Given a positive integer r and a bipartite pure quantum state $|v\rangle$, we st
 
 Summary: An optimal approximant is obtained by truncating and then renormalizing the Schmidt decomposition when r = 1 or when the norm used to measure distance is the Euclidean norm.
 
-## The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4
-URL: https://arxiv.org/abs/2612.31334v1
-Page: /papers/2612-31334/index.md
-
-Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo. I aim to measure the circular velocity curve of the Milky Way out to the largest Galactocentric radii accessible with classical Cepheids in Gaia DR4 and to determine how rapidly the circular speed falls in the outer disc. I combine mid-infrared distances with Gaia DR4 astrometry and line-of-sight velocities for 1893 classical Cepheids. I fit their in-plane velocities with a Shu distribution function, allowing for local variations in the circular speed while fitting the Solar position and motion. I use backward orbit integrations to model the response to a rotating bar and spiral arms. With the GRAVITY and Sgr A* priors, I obtain a local circular speed of $230.8^{+1.2}_{-1.0}\,\mathrm{km\,s^{-1}}$. The circular speed rises by $8.0\pm1.1\,\mathrm{km\,s^{-1}}$ between 10.5 and 13 kpc and falls by $14.6^{+2.8}_{-2.9}\,\mathrm{km\,s^{-1}}$ between 13 and 19 kpc. Both features persist when I relax the Solar priors or include the bar and spiral arms. At 22 kpc the reference axisymmetric model yields $v_{\mathrm{c}}=222.5^{+4.8}_{-5.1}\,\mathrm{km\,s^{-1}}$. The Cepheids favour a relatively high circular speed in the outer disc and show little evidence for the onset of a Keplerian decline near 19 kpc. The small number of stars beyond 20 kpc limits the precision with which I can measure the slope there.
-
-Summary: Recent measurements of the Milky Way rotation curve from giant stars suggest a steep decline beyond 19 kpc, with important implications for the mass of the Galactic halo.
-
 ## An Exponential Lower Bound for Parity in $\mathsf{QAC}^0$
 URL: https://arxiv.org/abs/2612.35356v1
 Page: /papers/2612-35356/index.md
@@ -659,6 +651,14 @@ Page: /papers/2612-35356/index.md
 We prove an exponential lower bound for parity against constant-depth quantum circuits. For every fixed depth $d$, computing the parity of $n$ bits with constant advantage on uniformly random inputs requires $\exp(Ω(n^{α_d}))$ unbounded-arity Toffoli gates, for some $α_d > 0$. The circuit may use an arbitrarily large (input-independent) quantum advice state, possibly mixed and entangled. More generally, we establish a quantum analogue of the Linial--Mansour--Nisan theorem, showing that the Fourier and Pauli spectra of single-output circuits concentrate at degree polylogarithmic in the number of gates.
 
 Summary: For every fixed depth $d$, computing the parity of $n$ bits with constant advantage on uniformly random inputs requires $\exp(Ω(n^{α_d}))$ unbounded-arity Toffoli gates, for some $α_d > 0$.
+
+## Supersymmetric Observables in All $\mathcal{N}=2$ Superconformal Quivers at All Couplings
+URL: https://arxiv.org/abs/2612.41340v1
+Page: /papers/2612-41340/index.md
+
+We present simple and universal representations for supersymmetric observables in planar $\mathcal{N}=2$ superconformal quiver theories at finite coupling. Our result applies to arbitrary quivers and encompasses a broad class of observables, including the free energy, Wilson loops, extremal and integrated correlators. The central ingredient is a block Bessel kernel that depends on the quiver through its Cartan matrix and on the gauge couplings through effective couplings. This extends the structure known from $\mathcal{N}=4$ SYM and its orbifolds beyond the orbifold point and provides analytic handles for strong coupling. As an application, we derive new strong-coupling predictions for the $\mathbb{Z}_2$ quiver and superconformal QCD.
+
+Summary: We present simple and universal representations for supersymmetric observables in planar $\mathcal{N}=2$ superconformal quiver theories at finite coupling.
 
 ## An implementation of the Semi-RMHD equations in the PLUTO code
 URL: https://arxiv.org/abs/2612.35422v1
@@ -684,14 +684,6 @@ The agreement between the spectral correlations of a dynamical system and those 
 
 Summary: Our results demonstrate that random-ensemble spectral universality can emerge entirely within local, reversible classical many-body dynamics and establish spectral chaos as a universal chaos quantifier in systems with discrete phase space.
 
-## Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature
-URL: https://arxiv.org/abs/2612.31234v1
-Page: /papers/2612-31234/index.md
-
-We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $β=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\in\{-1,+1\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $β\leβ_c=\frac{1}{2}\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $β>β_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\mathsf{PostBPP}=\mathsf{BPP}$, and efficient quantum sampling would imply $\mathsf{PostBPP}\subseteq\mathsf{BQP}$.
-
-Summary: (i) At inverse temperature $β=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\in\{-1,+1\}$.
-
 ## SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy
 URL: https://arxiv.org/abs/2612.35441v1
 Page: /papers/2612-35441/index.md
@@ -699,6 +691,14 @@ Page: /papers/2612-35441/index.md
 Self-driving laboratories (SDLs) produce materials in large batches and require fast, automated characterization to match their high throughput. Scanning electron microscopy (SEM) is a popular and fundamental technique for surface morphology analysis, making autonomous SEM an attractive solution for high-throughput characterization. However, because focus and astigmatism must be tuned before every micrograph capture, autonomous SEM depends on reliable autofocus and automated stigmator correction (autostig). Existing autofocus and autostig methods are largely calibrated on reference standard specimens or developed in simulation, and the only public SEM aberration dataset consists of isolated image pairs that cannot support the training or benchmarking of sequential, closed-loop controllers. This work introduces SEM-FASTGym (Focus and ASTigmation Gym), the first publicly available SEM dataset that exhaustively samples the focus and stigmation parameter space around expert-tuned optimal settings across diverse real specimens. Eleven autofocus and autostig methods across classical, spectral, model-based, Bayesian, and supervised families are benchmarked using SEM-FASTGym. A proposed lightweight reinforcement learning (RL) agent outperforms all benchmarked methods across diverse morphologies and magnifications, especially under tight step budgets, while remaining close to the optimum when it fails. The dataset, environment, and benchmark are publicly released to support open development of autonomous microscope control.
 
 Summary: A proposed lightweight reinforcement learning (RL) agent outperforms all benchmarked methods across diverse morphologies and magnifications, especially under tight step budgets, while remaining close to the optimum when it fails.
+
+## Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature
+URL: https://arxiv.org/abs/2612.31234v1
+Page: /papers/2612-31234/index.md
+
+We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $β=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\in\{-1,+1\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $β\leβ_c=\frac{1}{2}\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $β>β_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\mathsf{PostBPP}=\mathsf{BPP}$, and efficient quantum sampling would imply $\mathsf{PostBPP}\subseteq\mathsf{BQP}$.
+
+Summary: (i) At inverse temperature $β=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\in\{-1,+1\}$.
 
 ## Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers
 URL: https://arxiv.org/abs/2612.37498v1
@@ -764,14 +764,6 @@ Heralding the arrival of photonic qubits at remote quantum memories is a crucial
 
 Summary: For a four-link repeater with 32 dB loss per arm and a pair generation probability of 0.02 per trial, we find that a false herald probability of $10^{-3}$ reduces the detected rate by nearly five orders of magnitude, even with unlimited memory capacity and no retrieval decay.
 
-## Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices
-URL: https://arxiv.org/abs/2612.31282v1
-Page: /papers/2612-31282/index.md
-
-As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.
-
-Summary: Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites.
-
 ## Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration
 URL: https://arxiv.org/abs/2612.39621v1
 Page: /papers/2612-39621/index.md
@@ -779,6 +771,14 @@ Page: /papers/2612-39621/index.md
 Heterogeneous integration of polycrystalline diamond (PCD) is limited by the fine-grained, defect-rich nucleation layer at the film-substrate interface. This study examines how progressive etching of the nucleation side of freestanding PCD membranes (PCDms) affects the grain structure exposed for bonding and the electrical properties of the resulting heterointerfaces. Boron-doped PCDms are released from their growth substrates and inverted to provide direct access to the nucleation side. Plasma etching progressively exposes larger cross sections of the diamond grains and reduces the relative contribution of sp^2-bonded carbon. After 5 min of etching, the mean lateral grain size reaches approximately 1.16 um, comparable to that at the growth surface. Despite the reduction in membrane thickness, the sheet resistance remains comparable to that of the unetched control, while the Ti/Au contact resistance decreases by nearly half. As a proof of concept, Si/PCDm heterojunctions fabricated on PCDms etched for 5 min exhibit higher current magnitudes at negative bias and weaker frequency dispersion in capacitance than those formed on unetched membranes. This PCDm-based approach decouples diamond nucleation from heterointerface formation, providing a practical route toward high-quality heterointegration of polycrystalline diamond for advanced electronic applications.
 
 Summary: Plasma etching progressively exposes larger cross sections of the diamond grains and reduces the relative contribution of sp^2-bonded carbon.
+
+## Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices
+URL: https://arxiv.org/abs/2612.31282v1
+Page: /papers/2612-31282/index.md
+
+As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.
+
+Summary: Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites.
 
 ## Loop-linear graft blend improves the mechanical properties of polymer nanocomposites
 URL: https://arxiv.org/abs/2612.35321v1
@@ -804,14 +804,6 @@ We construct the primitive gates for simulations of pure SU(3) gauge theory with
 
 Summary: We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$).
 
-## Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States
-URL: https://arxiv.org/abs/2612.31319v1
-Page: /papers/2612-31319/index.md
-
-This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\(\tfrac12\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and Kähler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.
-
-Summary: These ideas are illustrated by a spin-\(\tfrac12\) particle in a magnetic field.
-
 ## The non-Abelian D-brane effective action from the Drinfeld associator
 URL: https://arxiv.org/abs/2612.39767v1
 Page: /papers/2612-39767/index.md
@@ -819,6 +811,14 @@ Page: /papers/2612-39767/index.md
 We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. We determine both by matching spacetime tree amplitudes to the parity-even, single trace sector of the open superstring disk at arbitrary multiplicity and to all orders in $α'$. At each multiplicity, we subtract the complete tree amplitude of the lower interactions and express the remaining local contact in field strengths and covariant derivatives. A single Drinfeld associator generates both the disk integrals and the products of lower interactions in this subtraction. For a fixed number of field strengths and a suitable ordering of the derivatives, finite matrices sum the momentum expansion near the origin. With the Abelian disk normalization, the action reduces to a sum of Born--Infeld determinants on covariantly constant Cartan backgrounds. Dimensional reduction gives the flat space Myers determinant and its first correction from the four- and five-gluon amplitudes. We give the interactions through fifth order in the inverse string tension, including the terms with six and seven field strengths. At this order, we verify that fluctuations about constant Cartan magnetic fields in common planes receive no mass shift.
 
 Summary: With the Abelian disk normalization, the action reduces to a sum of Born--Infeld determinants on covariantly constant Cartan backgrounds.
+
+## Fisher Information, the Quantum Geometric Tensor, and the Geometry of Pure States
+URL: https://arxiv.org/abs/2612.31319v1
+Page: /papers/2612-31319/index.md
+
+This paper offers a quick introduction to the geometry underlying quantum information. We begin with the classical Fisher information matrix and its role in parameter estimation, then explain how quantum measurements lead to the quantum Fisher information and the quantum Cramér--Rao bound. We next study the quantum geometric tensor for families of pure states, showing how its real part defines the quantum metric while its imaginary part is related to the Berry curvature. These ideas are illustrated by a spin-\(\tfrac12\) particle in a magnetic field. Finally, we discuss the relation between the quantum geometric tensor, the Fubini--Study metric, and Kähler geometry. Our aim is to provide a self-contained account that connects the mathematical structures of quantum information geometry with their physical meaning in measurement and state distinguishability.
+
+Summary: These ideas are illustrated by a spin-\(\tfrac12\) particle in a magnetic field.
 
 ## Computational complexity of sample-based quantum diagonalization
 URL: https://arxiv.org/abs/2612.31330v1
@@ -844,14 +844,6 @@ MeerKAT surveys of the atomic hydrogen (HI) content of galaxies, such as the Mee
 
 Summary: Using published MIGHTEE-HI catalogues, we create mock samples of HI galaxies from the Simba and Simba-C high-resolution and 100 $h^{-1}$Mpc boxes, and the COLIBRE L200m6 simulation box, and construct mock spectral-line 21-cm data cubes with the Mock Observation Cubes of HI (MOCHI) tool.
 
-## The generalized Landau paradigm for quasi-local algebras
-URL: https://arxiv.org/abs/2612.31353v1
-Page: /papers/2612-31353/index.md
-
-We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensation algebra gives a bijection between the universality classes of condensation representations and Lagrangian algebras in the DHR category. Furthermore, every class contains the GNS representation of a unique gapped ground state of a uniformly bounded finite-range interaction, which we construct explicitly using commuting projections with positive weights. The main step in our proof shows that a simple rational quasi-local algebra admits a condensation representation if and only if it is bounded-spread isomorphic to a stabilized fusion spin chain. This allows us to realize every fusion category symmetry of a quantum field theory which admits a condensation representation as a stabilized anyon chain symmetry, up to bounded spread isomorphism. For the real-space algebra $\mathfrak N$ of a nontrivial completely rational chiral conformal net, we show that the folded vacuum is a condensation representation of $\mathfrak{N}\otimes\mathfrak{N}^{op}$, hence the latter net of algebras is bounded spread isomorphic to a stabilized fusion spin chain. Thus its universality class contains a gapped representative, although for the square-root fold the vacuum itself cannot be a gapped ground state for any nontrivial dynamics satisfying an exponential Lieb-Robinson bound.
-
-Summary: We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables.
-
 ## Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins
 URL: https://arxiv.org/abs/2612.39471v1
 Page: /papers/2612-39471/index.md
@@ -859,6 +851,14 @@ Page: /papers/2612-39471/index.md
 Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations. Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions. This approach reduces traditionally intractable multi-dimensional integrals to efficient tensor contractions, enabling the first ab initio TCL4 simulation of a realistic multi-level molecular spin coupled to thousands of vibrational modes. Our model recovers the competition between one- and two-phonon spin dynamics without ad hoc regularisations, and predicts ground-state dephasing rates that are substantially slower and exhibit a different temperature dependence than previous estimates based on extensions of Fermi's golden rule. Furthermore, we demonstrate that population-coherence mixing occurs exclusively on ultrafast timescales, rigorously justifying the use of population-only models for the metastable dynamics of single-molecule magnets.
 
 Summary: Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions.
+
+## The generalized Landau paradigm for quasi-local algebras
+URL: https://arxiv.org/abs/2612.31353v1
+Page: /papers/2612-31353/index.md
+
+We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensation algebra gives a bijection between the universality classes of condensation representations and Lagrangian algebras in the DHR category. Furthermore, every class contains the GNS representation of a unique gapped ground state of a uniformly bounded finite-range interaction, which we construct explicitly using commuting projections with positive weights. The main step in our proof shows that a simple rational quasi-local algebra admits a condensation representation if and only if it is bounded-spread isomorphic to a stabilized fusion spin chain. This allows us to realize every fusion category symmetry of a quantum field theory which admits a condensation representation as a stabilized anyon chain symmetry, up to bounded spread isomorphism. For the real-space algebra $\mathfrak N$ of a nontrivial completely rational chiral conformal net, we show that the folded vacuum is a condensation representation of $\mathfrak{N}\otimes\mathfrak{N}^{op}$, hence the latter net of algebras is bounded spread isomorphic to a stabilized fusion spin chain. Thus its universality class contains a gapped representative, although for the square-root fold the vacuum itself cannot be a gapped ground state for any nontrivial dynamics satisfying an exponential Lieb-Robinson bound.
+
+Summary: We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables.
 
 ## Emerging new metrics to link Optical Quality and Computer Vision Performance
 URL: https://arxiv.org/abs/2612.31153v1
@@ -884,14 +884,6 @@ Weak dephasing can either enhance or suppress the staggered magnetization remain
 
 Summary: After three kicks, the local response at any spin depends on at most 13 sites, so counting boundary and interior neighborhoods yields the exact lattice-size dependence of the spatial mean.
 
-## Tracking String Theory across Dimensions
-URL: https://arxiv.org/abs/2612.37743v1
-Page: /papers/2612-37743/index.md
-
-In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loops enter at the same order as $α_d$ or before it, and in six and five dimensions the total cross section is infinite, as in Rutherford scattering. We overcome these obstacles by including the exact loops in the primal ansatz and by imposing positivity on wave packets. From eleven to seven dimensions the bound lies just below String Theory, and both change sign between eight and seven dimensions. We explore several observables for the amplitude at the minimum of $α_d$, including the spectrum and cross section.
-
-Summary: In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\mathcal{R}^4$ term in the effective action.
-
 ## Quantum capacity of qubit channels in Gaussian-land
 URL: https://arxiv.org/abs/2612.35474v1
 Page: /papers/2612-35474/index.md
@@ -899,6 +891,14 @@ Page: /papers/2612-35474/index.md
 This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero. We provide a simple criterion for positive quantum capacity for many qubit channels which vastly extends the previously known region, narrows down the gap to the antidegradable region, and entirely eliminates it for two important channel families. More specifically, we derive analytic lower bounds for the quantum capacity in two steps, each of independent interest. First, we go from qubit-land to Gaussian-land. We show that a (single mode) Gaussian channel always emerges in the limit of asymptotically many uses of a qubit channel if the joint input is restricted to the symmetric subspace of the qubit channel inputs. We further characterize all possible Gaussian channels that can emerge from an arbitrary qubit channel. Second, we show that the coherent information is positive for any Gaussian channel that is not antidegradable, using a new code construction based on state discrimination. These two steps can be composed seamlessly, by controlling the convergence and optimizing the emerging Gaussian channel, to certify positive quantum capacity. We highlight our expanded positive capacity region by the improvement of the best known approximate lower bounds for noise thresholds: from 0.2029161 to 0.2196699 for the depolarizing channel, from 0.1180673 to 0.1464466 for the two-Pauli channel, from 0.1183711 to 0.1464466 for the independent XZ channel, and from the range 0.4040-0.4534 to 0.5 for the generalized amplitude-damping channel. For the last two channel families, the positive capacity region ends at the antidegradable point, closing the gap. Finally, we extend the Gaussian emergence phenomenon to qubit channels followed by an erasure channel. Our correspondence provides new rates for the dephrasure channel even though its positive capacity zone is known.
 
 Summary: We highlight our expanded positive capacity region by the improvement of the best known approximate lower bounds for noise thresholds: from 0.2029161 to 0.2196699 for the depolarizing channel, from 0.1180673 to 0.1464466 for the two-Pauli channel, from 0.1183711 to 0.1464466 for the independent XZ channel, and from the range 0.4040-0.4534 to 0.5 for the generalized amplitude-damping channel.
+
+## Tracking String Theory across Dimensions
+URL: https://arxiv.org/abs/2612.37743v1
+Page: /papers/2612-37743/index.md
+
+In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loops enter at the same order as $α_d$ or before it, and in six and five dimensions the total cross section is infinite, as in Rutherford scattering. We overcome these obstacles by including the exact loops in the primal ansatz and by imposing positivity on wave packets. From eleven to seven dimensions the bound lies just below String Theory, and both change sign between eight and seven dimensions. We explore several observables for the amplitude at the minimum of $α_d$, including the spectrum and cross section.
+
+Summary: In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\mathcal{R}^4$ term in the effective action.
 
 ## The internal rotation of the Milky Way dwarf satellites revealed by Gaia Data Release 4
 URL: https://arxiv.org/abs/2612.37454v1
@@ -924,14 +924,6 @@ The photon-number fluctuations of bright squeezed vacuum (BSV) can strongly infl
 
 Summary: As the pump bunching increases, the THz second-order intensity correlation function $g_T^{(2)}$ rises from 1.5 to 11.3 and is broadly consistent with predictions from the second- and fourth-order photon-number moments of the pump.
 
-## Noncommutative curvature and phase structure: an exactly solvable quartic matrix model
-URL: https://arxiv.org/abs/2612.35490v1
-Page: /papers/2612-35490/index.md
-
-We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model. Omitting the kinetic term gives a quartic Kontsevich model with the equidistant curvature spectrum of the truncated Heisenberg algebra. The angular integral then factorises at finite matrix size, and in the planar limit the squared eigenvalues form a Chern--Simons-type gas with a hard wall. For positive quartic coupling, including indefinite and negative-definite external matrices, the equilibrium is unique and symmetric; both phases and the planar free energy are given in closed form up to one elementary endpoint equation. The one-cut/two-cut boundary is an elementary function of the couplings, with a third-order transition all along its length. As the quartic coupling vanishes, the boundary ends at the upper edge of the curvature spectrum, at the mass scale suggested for the triple point of the full model. The continued negative-quartic saddle instead ends on a line with the planar exponents of pure two-dimensional gravity, which approaches the lower edge. The separation of the endpoints thus measures the width, rather than the mean, of the curvature spectrum. In between, a central core and a peripheral condensate produce at most four density maxima, without additional cuts. We also obtain the general solution of the constrained Stieltjes--Wigert saddle at arbitrary positive finite 't~Hooft coupling, together with its minimum-eigenvalue large-deviation rate. The exact line explains why the weak-curvature expansion fails at small quartic coupling, while a conformal resummation of the same series recovers the endpoint within $0.4\%$ at the eighth and higher orders tested, and independent full-matrix Monte Carlo simulations support the planar solution. The results provide a curvature-only benchmark for the relation between phase structure and renormalisation.
-
-Summary: The exact line explains why the weak-curvature expansion fails at small quartic coupling, while a conformal resummation of the same series recovers the endpoint within $0.4\%$ at the eighth and higher orders tested, and independent full-matrix Monte Carlo simulations support the planar solution.
-
 ## Torsional Carroll Supergravity
 URL: https://arxiv.org/abs/2612.35434v1
 Page: /papers/2612-35434/index.md
@@ -939,6 +931,14 @@ Page: /papers/2612-35434/index.md
 We construct the minimal $\mathcal{N}=1$ and the extended $\mathcal{N}=2$ supersymmetric extensions of three-dimensional Carrollian Mielke-Baekler gravity in the Chern-Simons formulation. Starting from the corresponding relativistic Mielke-Baekler superalgebras, we perform direct ultra-relativistic contractions and derive Carrollian superalgebras admitting non-degenerate invariant bilinear forms. These allow us to construct well-defined ultra-relativistic Chern-Simons supergravity actions without enlarging the starting relativistic superalgebras or resorting to algebra expansions. The resulting theories are characterized by two parameters $p$ and $q$, which control spatial rotation and Carroll boost curvatures and the on-shell temporal supertorsion, respectively. When $q=0$, the temporal supertorsion vanishes on-shell, although gravitino bilinears can still source the bosonic temporal torsion. Particular choices of these parameters reproduce AdS-Carroll supergravity and its flat limit, together with a torsional branch with vanishing spatial rotation and Carroll boost curvatures. Our results provide a unified framework for studying the interplay between torsion and supersymmetry in Carrollian geometries.
 
 Summary: We construct the minimal $\mathcal{N}=1$ and the extended $\mathcal{N}=2$ supersymmetric extensions of three-dimensional Carrollian Mielke-Baekler gravity in the Chern-Simons formulation.
+
+## Noncommutative curvature and phase structure: an exactly solvable quartic matrix model
+URL: https://arxiv.org/abs/2612.35490v1
+Page: /papers/2612-35490/index.md
+
+We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model. Omitting the kinetic term gives a quartic Kontsevich model with the equidistant curvature spectrum of the truncated Heisenberg algebra. The angular integral then factorises at finite matrix size, and in the planar limit the squared eigenvalues form a Chern--Simons-type gas with a hard wall. For positive quartic coupling, including indefinite and negative-definite external matrices, the equilibrium is unique and symmetric; both phases and the planar free energy are given in closed form up to one elementary endpoint equation. The one-cut/two-cut boundary is an elementary function of the couplings, with a third-order transition all along its length. As the quartic coupling vanishes, the boundary ends at the upper edge of the curvature spectrum, at the mass scale suggested for the triple point of the full model. The continued negative-quartic saddle instead ends on a line with the planar exponents of pure two-dimensional gravity, which approaches the lower edge. The separation of the endpoints thus measures the width, rather than the mean, of the curvature spectrum. In between, a central core and a peripheral condensate produce at most four density maxima, without additional cuts. We also obtain the general solution of the constrained Stieltjes--Wigert saddle at arbitrary positive finite 't~Hooft coupling, together with its minimum-eigenvalue large-deviation rate. The exact line explains why the weak-curvature expansion fails at small quartic coupling, while a conformal resummation of the same series recovers the endpoint within $0.4\%$ at the eighth and higher orders tested, and independent full-matrix Monte Carlo simulations support the planar solution. The results provide a curvature-only benchmark for the relation between phase structure and renormalisation.
+
+Summary: The exact line explains why the weak-curvature expansion fails at small quartic coupling, while a conformal resummation of the same series recovers the endpoint within $0.4\%$ at the eighth and higher orders tested, and independent full-matrix Monte Carlo simulations support the planar solution.
 
 ## Experimentally informed modeling of the ytterbium ${}^3\text{P}_1$ and ${}^1\text{P}_1$ states polarizability
 URL: https://arxiv.org/abs/2612.37663v1
