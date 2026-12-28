@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W52 · Papers: 300 · Prototypes: 10 · Topics: 9
+Week: 2026-W53 · Papers: 300 · Prototypes: 10 · Topics: 9
 
 ## Top picks
 
-- [1. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.422
-- [2. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.386
-- [3. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.374
-- [4. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.369
-- [5. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.364
+- [1. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.419
+- [2. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.382
+- [3. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.371
+- [4. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.366
+- [5. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.360
 
 ## Pages
 

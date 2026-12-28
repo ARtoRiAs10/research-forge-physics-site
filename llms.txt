@@ -4,11 +4,11 @@
 
 Weekly screened research for the Physics domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-physics-site/api/v1/index.json`.
 
-Counts: 300 papers, 9 topics, 10 prototypes, 5 repositories, 1 issue(s).
+Counts: 300 papers, 9 topics, 10 prototypes, 5 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-physics-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Complexity of Real-Time Quantum Impurity Dynamics; #2 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #3 Machine learning holomorphic modular forms via eta products. Active topics: statistical-mechanics (13), computational-methods (13), physics-informed-ml (12), condensed-matter (11), fluid-dynamics (10).
+- [Weekly Letter — 2026-W53](/research-forge-physics-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Complexity of Real-Time Quantum Impurity Dynamics; #2 Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation; #3 Machine learning holomorphic modular forms via eta products. Active topics: statistical-mechanics (13), computational-methods (13), physics-informed-ml (12), condensed-matter (11), fluid-dynamics (10).
 
 ## Topics
 
@@ -24,11 +24,11 @@ Counts: 300 papers, 9 topics, 10 prototypes, 5 repositories, 1 issue(s).
 
 ## Top papers
 
-- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.422, 0 citations
-- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.386, 0 citations
-- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.374, 0 citations
-- [Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.369, 0 citations
-- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.364, 0 citations
+- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.419, 0 citations
+- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.382, 0 citations
+- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.371, 0 citations
+- [Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.366, 0 citations
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.360, 0 citations
 
 ## Prototypes
 

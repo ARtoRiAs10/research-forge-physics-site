@@ -4,7 +4,7 @@
 - Authors: You Wu, Jiao Li, Hai-Liang Chen, Changqing Luo, Chao Liu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3191
+- Rank: #39 · Score: 0.3154
 - Topics: Optics & Photonics, Fluid Dynamics, Statistical Mechanics
 
 ## Abstract

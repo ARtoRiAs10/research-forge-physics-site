@@ -4,7 +4,7 @@
 - Authors: Vijay Vaiyadurai, Shrihari Sankarasubramanian
 - Published: 2026-12-23 · Venue: Anal. Chem. 98, no. 4 (2026) 2692-2700
 - Citations: 2 (0 influential)
-- Rank: #33 · Score: 0.3213
+- Rank: #34 · Score: 0.3177
 - Topics: Optics & Photonics
 
 ## Abstract
