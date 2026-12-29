@@ -4,7 +4,7 @@
 - Authors: Alexandre Perrin, Jérémie Messud, Sébastien Burdin, Matthieu Saubanère
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3820
+- Rank: #4 · Score: 0.3785
 - Topics: Condensed Matter
 
 ## Abstract

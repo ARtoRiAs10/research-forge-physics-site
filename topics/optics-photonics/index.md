@@ -13,5 +13,6 @@ Electromagnetics, photonics, optical cavities, imaging.
 - [Quantum teleportation between atomic and telecommunication wavelengths using whispering gallery mode resonators](/research-forge-physics-site/papers/2612-35322/index.md) — score 0.310
 - [From image shape to photon counts: efficient adaptive optics across fluorescence microscopy](/research-forge-physics-site/papers/2612-35435/index.md) — score 0.304
 - [Experimentally informed modeling of the ytterbium ${}^3\text{P}_1$ and ${}^1\text{P}_1$ states polarizability](/research-forge-physics-site/papers/2612-37663/index.md) — score 0.308
-- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-physics-site/papers/2612-39644/index.md) — score 0.318
+- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-physics-site/papers/2612-39644/index.md) — score 0.314
 - [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](/research-forge-physics-site/papers/2612-41210/index.md) — score 0.315
+- [Photon-scattering suppression in fast multi-atom tweezer imaging](/research-forge-physics-site/papers/2612-45120/index.md) — score 0.331

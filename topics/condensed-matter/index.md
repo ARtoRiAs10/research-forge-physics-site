@@ -14,19 +14,20 @@ Solid-state, strongly correlated systems, magnetism, superconductivity.
 - [Atomistic Origins of Band-Gap Evolution in GeSn Alloys from Many-Body Calculations](/research-forge-physics-site/papers/2612-35400/index.md) — score 0.299
 - [Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity](/research-forge-physics-site/papers/2612-35453/index.md) — score 0.309
 - [Persistent spin dynamics in the disordered kagome lattice antiferromagnet K2Co2Mg3Si12O30](/research-forge-physics-site/papers/2612-35467/index.md) — score 0.299
-- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-physics-site/papers/2612-35517/index.md) — score 0.318
+- [QuanticsKS: A quantics tensor train algorithm for equilibrium and time-dependent density functional theory calculations](/research-forge-physics-site/papers/2612-35517/index.md) — score 0.315
 - [Birth radius trends of giant planets reflect the Galactic metallicity gradient](/research-forge-physics-site/papers/2612-35518/index.md) — score 0.314
-- [Exact distances of bivariate bicycle codes on large tori](/research-forge-physics-site/papers/2612-37460/index.md) — score 0.322
+- [Exact distances of bivariate bicycle codes on large tori](/research-forge-physics-site/papers/2612-37460/index.md) — score 0.318
 - [Tracing fragmentation and precursors of chemical complexity in two molecular cores](/research-forge-physics-site/papers/2612-37474/index.md) — score 0.310
 - [Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers](/research-forge-physics-site/papers/2612-37498/index.md) — score 0.311
-- [Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems](/research-forge-physics-site/papers/2612-37557/index.md) — score 0.326
-- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.382
-- [Quantum Fourier Transforms over Unitary Groups](/research-forge-physics-site/papers/2612-37677/index.md) — score 0.317
-- [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](/research-forge-physics-site/papers/2612-37680/index.md) — score 0.338
-- [Local determination of low-energy states and gap stability in quantum spin chains](/research-forge-physics-site/papers/2612-37712/index.md) — score 0.318
+- [Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems](/research-forge-physics-site/papers/2612-37557/index.md) — score 0.323
+- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.379
+- [Quantum Fourier Transforms over Unitary Groups](/research-forge-physics-site/papers/2612-37677/index.md) — score 0.314
+- [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](/research-forge-physics-site/papers/2612-37680/index.md) — score 0.335
+- [Local determination of low-energy states and gap stability in quantum spin chains](/research-forge-physics-site/papers/2612-37712/index.md) — score 0.315
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-physics-site/papers/2612-39471/index.md) — score 0.314
 - [Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth](/research-forge-physics-site/papers/2612-39505/index.md) — score 0.316
-- [Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](/research-forge-physics-site/papers/2612-39546/index.md) — score 0.338
+- [Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](/research-forge-physics-site/papers/2612-39546/index.md) — score 0.334
 - [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](/research-forge-physics-site/papers/2612-39561/index.md) — score 0.322
-- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.419
-- [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/papers/2612-41418/index.md) — score 0.343
+- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.415
+- [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/papers/2612-41418/index.md) — score 0.340
+- [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-physics-site/papers/2612-45240/index.md) — score 0.334

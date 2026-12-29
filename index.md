@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W53 · Papers: 300 · Prototypes: 10 · Topics: 9
+Week: 2026-W53 · Papers: 360 · Prototypes: 12 · Topics: 9
 
 ## Top picks
 
-- [1. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.419
-- [2. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.382
-- [3. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.371
-- [4. Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity](/research-forge-physics-site/papers/2612-35386/index.md) — score 0.366
-- [5. Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.360
+- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.438
+- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.415
+- [3. Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.399
+- [4. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.379
+- [5. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.367
 
 ## Pages
 

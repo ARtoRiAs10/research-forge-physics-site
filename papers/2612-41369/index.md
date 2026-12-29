@@ -4,7 +4,7 @@
 - Authors: Umair Ahmed, Robert Stewart Cant
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3294
+- Rank: #27 · Score: 0.3258
 - Topics: Fluid Dynamics, Computational Methods, Plasma & Fusion
 
 ## Abstract

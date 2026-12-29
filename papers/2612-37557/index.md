@@ -4,7 +4,7 @@
 - Authors: Afshin Akhshani, Małgorzata Białous, Leszek Sirko
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3262
+- Rank: #31 · Score: 0.3227
 - Topics: Computational Methods, Physics-Informed ML, Condensed Matter
 
 ## Abstract

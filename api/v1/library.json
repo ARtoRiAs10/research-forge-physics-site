@@ -4,7 +4,15 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 52
+        "count": 62
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 1
+      },
+      {
+        "name": "MNIST",
+        "count": 1
       },
       {
         "name": "SEM",
