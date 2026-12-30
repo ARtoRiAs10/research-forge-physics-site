@@ -1160,6 +1160,326 @@
       ]
     },
     {
+      "slug": "2612-47183",
+      "paper_id": "2612.47183",
+      "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+      "template": "quantum_circuit",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 5,
+      "readme": "# Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian\n\n- **Paper:** [2612.47183](https://arxiv.org/abs/2612.47183v1)\n- **Prototype template:** `quantum_circuit` — Quantum Circuit Demo\n- **Generated:** 2026-12-30T15:10:09.771583+00:00\n\n## What\n\nPure-Python statevector simulator demonstrating Bell-state creation, interference and measurement probabilities with conservation/normalization checks.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Ideal noiseless statevector simulation of a few qubits.\n- Single-qubit gates plus CNOT.\n- Normalization preserved by every gate.\n\n\n## Tool stack (domain)\n\nNumPy/SciPy, JAX, QuTiP, Qiskit/PennyLane, FEniCSx, DeepXDE\n\n## Notices\n\n- Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n- Educational numerical prototype — verify assumptions before any engineering use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.47183\n- URL: https://arxiv.org/abs/2612.47183v1\n- Version/date: 2026-12-29\n- Report date: 2026-12-30T15:10:11.578974+00:00\n- Prototype commit: f3f3dcc\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C6 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 12 (https://arxiv.org/abs/2612.47183v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 52 (https://arxiv.org/abs/2612.47183v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 3.3 (https://arxiv.org/abs/2612.47183v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value | [PAPER] 10 (https://arxiv.org/abs/2612.47183v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C6 | reported value | [PAPER] 355 (https://arxiv.org/abs/2612.47183v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_bell_state_probabilities | H then CNOT produces only |00> and |11> outcomes with 50% each | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_norm_conserved_by_gates | Every gate preserves the statevector norm | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_x_squared_is_identity_limiting_case | Applying X twice returns the original state | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_z_leaves_zero_state_and_flips_one_phase | Z|0> = |0> and Z|1> = -|1> | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1021-aws\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.373 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183\n- code_commit=f3f3dcc\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n",
+      "report_json": {
+        "paper_id": "2612.47183",
+        "report_version": "1.0",
+        "paper_title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+        "paper_url": "https://arxiv.org/abs/2612.47183v1",
+        "paper_version": "2026-12-29",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Using PennyLane's resource-estimation tools, we benchmark these methods for estimating the ground-state energy of the uranium dimer (U$_2$) to chemical accuracy in a classically demanding CAS(12, 52) ",
+            "metric": "reported value",
+            "paper_value": "12",
+            "paper_source": "https://arxiv.org/abs/2612.47183v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "Using PennyLane's resource-estimation tools, we benchmark these methods for estimating the ground-state energy of the uranium dimer (U$_2$) to chemical accuracy in a classically demanding CAS(12, 52) ",
+            "metric": "reported value",
+            "paper_value": "52",
+            "paper_source": "https://arxiv.org/abs/2612.47183v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\t",
+            "metric": "reported value",
+            "paper_value": "3.3",
+            "paper_source": "https://arxiv.org/abs/2612.47183v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\t",
+            "metric": "reported value",
+            "paper_value": "10",
+            "paper_source": "https://arxiv.org/abs/2612.47183v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C6",
+            "text": "We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\t",
+            "metric": "reported value",
+            "paper_value": "355",
+            "paper_source": "https://arxiv.org/abs/2612.47183v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1021-aws",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.373,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_bell_state_probabilities",
+            "what_it_checks": "H then CNOT produces only |00> and |11> outcomes with 50% each",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_norm_conserved_by_gates",
+            "what_it_checks": "Every gate preserves the statevector norm",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_x_squared_is_identity_limiting_case",
+            "what_it_checks": "Applying X twice returns the original state",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_z_leaves_zero_state_and_flips_one_phase",
+            "what_it_checks": "Z|0> = |0> and Z|1> = -|1>",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183",
+          "code_commit=f3f3dcc",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-30T15:10:11.578974Z",
+        "code_commit": "f3f3dcc",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.47183",
+        "prototype_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_bell_state_probabilities",
+            "passed": true,
+            "detail": "H then CNOT produces only |00> and |11> outcomes with 50% each"
+          },
+          {
+            "name": "test_norm_conserved_by_gates",
+            "passed": true,
+            "detail": "Every gate preserves the statevector norm"
+          },
+          {
+            "name": "test_x_squared_is_identity_limiting_case",
+            "passed": true,
+            "detail": "Applying X twice returns the original state"
+          },
+          {
+            "name": "test_z_leaves_zero_state_and_flips_one_phase",
+            "passed": true,
+            "detail": "Z|0> = |0> and Z|1> = -|1>"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED",
+          "C6: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.373,
+        "log_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183/logs/validation.log",
+        "ran_at": "2026-12-30T15:10:11.581637Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Pure-Python/NumPy statevector simulator for a few qubits (ideal, noiseless).\nEducational numerical prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nI2 = np.eye(2, dtype=complex)\nX = np.array([[0, 1], [1, 0]], dtype=complex)\nZ = np.array([[1, 0], [0, -1]], dtype=complex)\nH = np.array([[1, 1], [1, -1]], dtype=complex) / np.sqrt(2.0)\n\nSINGLE = {\"I\": I2, \"X\": X, \"Z\": Z, \"H\": H}\n\n\ndef zero_state(n_qubits):\n    psi = np.zeros(2 ** n_qubits, dtype=complex)\n    psi[0] = 1.0\n    return psi\n\n\ndef apply_gate(state, gate, target, n_qubits):\n    \"\"\"Apply a single-qubit gate to `target` (little-endian bit ordering).\"\"\"\n    psi = np.asarray(state, dtype=complex).copy()\n    n = 2 ** n_qubits\n    for idx in range(n):\n        if ((idx >> target) & 1) == 0:\n            j = idx | (1 << target)\n            a, b = state[idx], state[j]\n            psi[idx] = gate[0, 0] * a + gate[0, 1] * b\n            psi[j] = gate[1, 0] * a + gate[1, 1] * b\n    return psi\n\n\ndef apply_cnot(state, control, target, n_qubits):\n    psi = np.asarray(state, dtype=complex).copy()\n    for idx in range(2 ** n_qubits):\n        if (idx >> control) & 1:\n            if ((idx >> target) & 1) == 0:\n                j = idx | (1 << target)\n                psi[idx], psi[j] = state[j], state[idx]\n    return psi\n\n\ndef bell_state():\n    \"\"\"Prepare (|00> + |11>)/sqrt(2) via H on qubit 0 then CNOT(0,1).\"\"\"\n    psi = zero_state(2)\n    psi = apply_gate(psi, H, 0, 2)\n    psi = apply_cnot(psi, 0, 1, 2)\n    return psi\n\n\ndef probabilities(state):\n    return np.abs(np.asarray(state)) ** 2\n\n\ndef normalize(state):\n    n = np.linalg.norm(state)\n    return state / n if n > 0 else state\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_bell_state_probabilities():\n    \"\"\"H then CNOT produces only |00> and |11> outcomes with 50% each\"\"\"\n    probs = method.probabilities(method.bell_state())\n    assert np.allclose(probs, [0.5, 0.0, 0.0, 0.5], atol=1e-12)\n\n\ndef test_norm_conserved_by_gates():\n    \"\"\"Every gate preserves the statevector norm\"\"\"\n    psi = method.zero_state(2)\n    for name in (\"H\", \"X\", \"Z\", \"I\"):\n        psi = method.apply_gate(psi, method.SINGLE[name], 0, 2)\n        assert abs(np.linalg.norm(psi) - 1.0) < 1e-12\n    psi = method.apply_cnot(psi, 0, 1, 2)\n    assert abs(np.linalg.norm(psi) - 1.0) < 1e-12\n\n\ndef test_x_squared_is_identity_limiting_case():\n    \"\"\"Applying X twice returns the original state\"\"\"\n    psi = method.zero_state(1)\n    psi2 = method.apply_gate(method.apply_gate(psi, method.X, 0, 1), method.X, 0, 1)\n    assert np.allclose(psi, psi2, atol=1e-12)\n\n\ndef test_z_leaves_zero_state_and_flips_one_phase():\n    \"\"\"Z|0> = |0> and Z|1> = -|1>\"\"\"\n    zero = method.zero_state(1)\n    assert np.allclose(method.apply_gate(zero, method.Z, 0, 1), zero)\n    one = method.apply_gate(zero, method.X, 0, 1)\n    assert np.allclose(method.apply_gate(one, method.Z, 0, 1), -one)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    probs = method.probabilities(method.bell_state())\n    norm = float(np.linalg.norm(method.bell_state()))\n    corr = float(probs[0] + probs[3] - probs[1] - probs[2])\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"bell_state_correlation\": {\"mean\": corr, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"correlation\", \"bell correlation\"], \"evidence\": \"results/measurements.json\"},\n               \"state_norm\": {\"mean\": norm, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"norm\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"norm_conservation\", \"passed\": abs(norm - 1.0) < 1e-12}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47183",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-37728",
       "paper_id": "2612.37728",
       "title": "Nonlocal integrable equations from four-dimensional Chern-Simons theory",
@@ -1647,6 +1967,250 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-41418",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-47107",
+      "paper_id": "2612.47107",
+      "title": "Anisotropic planetary fluids",
+      "template": "nbody_integrator",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 4,
+      "readme": "# Anisotropic planetary fluids\n\n- **Paper:** [2612.47107](https://arxiv.org/abs/2612.47107v1)\n- **Prototype template:** `nbody_integrator` — N-Body Integrator\n- **Generated:** 2026-12-30T15:10:11.591117+00:00\n\n## What\n\nSymplectic (velocity-Verlet) gravitational N-body integrator; checks energy and momentum conservation and circular-orbit limiting case.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \\{R \\in O(3) \\mid Rn = n \\}$, the stabilizer of the planetary surface normal $n$.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Newtonian point masses with softened gravity.\n- Dimensionless units G=1.\n- Velocity-Verlet symplectic integrator with fixed timestep.\n\n\n## Tool stack (domain)\n\nNumPy/SciPy, JAX, QuTiP, Qiskit/PennyLane, FEniCSx, DeepXDE\n\n## Notices\n\n- Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n- Educational numerical prototype — verify assumptions before any engineering use.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Anisotropic planetary fluids\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.47107\n- URL: https://arxiv.org/abs/2612.47107v1\n- Version/date: 2026-12-29\n- Report date: 2026-12-30T15:10:12.348261+00:00\n- Prototype commit: f3f3dcc\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material con (https://arxiv.org/abs/2612.47107v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_energy_conservation_two_body | Total energy is conserved to better than 1e-4 relative over 1000 steps | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_momentum_conservation | Total linear momentum is conserved (Newton's third law built into pair forces) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_circular_orbit_limiting_case_returns_after_one_period | In the circular two-body limit the separation returns after one period | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_newton_third_law_in_accelerations | Accelerations satisfy m1*a1 + m2*a2 = 0 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1021-aws\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.75 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107\n- code_commit=f3f3dcc\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases.\n",
+      "report_json": {
+        "paper_id": "2612.47107",
+        "report_version": "1.0",
+        "paper_title": "Anisotropic planetary fluids",
+        "paper_url": "https://arxiv.org/abs/2612.47107v1",
+        "paper_version": "2026-12-29",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \\{R \\in O(3) \\mid Rn = n \\}$, the s",
+            "metric": "qualitative result",
+            "paper_value": "To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material con",
+            "paper_source": "https://arxiv.org/abs/2612.47107v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1021-aws",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.75,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_energy_conservation_two_body",
+            "what_it_checks": "Total energy is conserved to better than 1e-4 relative over 1000 steps",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_momentum_conservation",
+            "what_it_checks": "Total linear momentum is conserved (Newton's third law built into pair forces)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_circular_orbit_limiting_case_returns_after_one_period",
+            "what_it_checks": "In the circular two-body limit the separation returns after one period",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_newton_third_law_in_accelerations",
+            "what_it_checks": "Accelerations satisfy m1*a1 + m2*a2 = 0",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: Educational numerical prototype — every prototype must test conservation laws and analytic limiting cases."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107",
+          "code_commit=f3f3dcc",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-30T15:10:12.348261Z",
+        "code_commit": "f3f3dcc",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.47107",
+        "prototype_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_energy_conservation_two_body",
+            "passed": true,
+            "detail": "Total energy is conserved to better than 1e-4 relative over 1000 steps"
+          },
+          {
+            "name": "test_momentum_conservation",
+            "passed": true,
+            "detail": "Total linear momentum is conserved (Newton's third law built into pair forces)"
+          },
+          {
+            "name": "test_circular_orbit_limiting_case_returns_after_one_period",
+            "passed": true,
+            "detail": "In the circular two-body limit the separation returns after one period"
+          },
+          {
+            "name": "test_newton_third_law_in_accelerations",
+            "passed": true,
+            "detail": "Accelerations satisfy m1*a1 + m2*a2 = 0"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.75,
+        "log_path": "/home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107/logs/validation.log",
+        "ran_at": "2026-12-30T15:10:12.350498Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Symplectic velocity-Verlet gravitational N-body integrator (dimensionless G=1).\nEducational numerical prototype.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\nG = 1.0\nSOFTENING = 1e-4\n\n\ndef accelerations(pos, mass):\n    n = len(pos)\n    acc = np.zeros_like(pos)\n    for i in range(n):\n        for j in range(i + 1, n):\n            d = pos[j] - pos[i]\n            r2 = float(np.dot(d, d)) + SOFTENING\n            r3 = r2 ** 1.5\n            f = G * d / r3\n            acc[i] += mass[j] * f\n            acc[j] -= mass[i] * f\n    return acc\n\n\ndef total_energy(pos, vel, mass):\n    ke = 0.5 * float(np.sum(mass * np.sum(vel * vel, axis=1)))\n    pe = 0.0\n    n = len(pos)\n    for i in range(n):\n        for j in range(i + 1, n):\n            r = float(np.linalg.norm(pos[j] - pos[i]))\n            pe -= G * mass[i] * mass[j] / r\n    return ke + pe\n\n\ndef total_momentum(vel, mass):\n    return np.sum(mass[:, None] * vel, axis=0)\n\n\ndef velocity_verlet(pos, vel, mass, dt=0.001, steps=1000):\n    pos = np.asarray(pos, dtype=float).copy()\n    vel = np.asarray(vel, dtype=float).copy()\n    mass = np.asarray(mass, dtype=float)\n    acc = accelerations(pos, mass)\n    energies = [total_energy(pos, vel, mass)]\n    for _ in range(steps):\n        vel = vel + 0.5 * dt * acc\n        pos = pos + dt * vel\n        acc = accelerations(pos, mass)\n        vel = vel + 0.5 * dt * acc\n        energies.append(total_energy(pos, vel, mass))\n    return pos, vel, np.array(energies)\n\n\ndef circular_orbit(separation=1.0, m1=1.0, m2=1.0):\n    \"\"\"Two-body circular orbit initial conditions in the barycentric frame.\"\"\"\n    total = m1 + m2\n    r1 = separation * m2 / total\n    r2 = separation * m1 / total\n    omega = np.sqrt(G * total / separation**3)\n    pos = np.array([[-r1, 0.0], [r2, 0.0]])\n    vel = np.array([[0.0, -omega * r1], [0.0, omega * r2]])\n    return pos, vel, np.array([m1, m2]), 2 * np.pi / omega\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_energy_conservation_two_body():\n    \"\"\"Total energy is conserved to better than 1e-4 relative over 1000 steps\"\"\"\n    pos, vel, mass, _period = method.circular_orbit(1.0, 1.0, 1.0)\n    _p, _v, energies = method.velocity_verlet(pos, vel, mass, dt=0.001, steps=1500)\n    drift = abs(energies[-1] - energies[0]) / abs(energies[0])\n    assert drift < 1e-4\n\n\ndef test_momentum_conservation():\n    \"\"\"Total linear momentum is conserved (Newton's third law built into pair forces)\"\"\"\n    pos, vel, mass, _period = method.circular_orbit(1.0, 2.0, 1.0)\n    p0 = method.total_momentum(vel, mass)\n    _p, v1, _e = method.velocity_verlet(pos, vel, mass, dt=0.002, steps=500)\n    p1 = method.total_momentum(v1, mass)\n    assert np.allclose(p0, p1, atol=1e-9)\n    assert np.allclose(p0, 0.0, atol=1e-12)\n\n\ndef test_circular_orbit_limiting_case_returns_after_one_period():\n    \"\"\"In the circular two-body limit the separation returns after one period\"\"\"\n    pos, vel, mass, period = method.circular_orbit(1.0, 1.0, 1.0)\n    steps = int(round(period / 0.001))\n    p1, _v1, _e = method.velocity_verlet(pos, vel, mass, dt=0.001, steps=steps)\n    assert np.allclose(p1, pos, atol=0.02)\n\n\ndef test_newton_third_law_in_accelerations():\n    \"\"\"Accelerations satisfy m1*a1 + m2*a2 = 0\"\"\"\n    pos, _vel, mass, _period = method.circular_orbit(1.0, 3.0, 1.0)\n    acc = method.accelerations(pos, mass)\n    assert np.allclose(mass[0] * acc[0] + mass[1] * acc[1], 0.0, atol=1e-12)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    pos, vel, mass, period = method.circular_orbit(1.0, 1.0, 1.0)\n    p, v, energies = method.velocity_verlet(pos, vel, mass, dt=0.001, steps=1500)\n    drift = abs(energies[-1] - energies[0]) / abs(energies[0])\n    mom = float(np.linalg.norm(method.total_momentum(v, mass)))\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"relative_energy_drift\": {\"mean\": float(drift), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"energy drift\", \"energy error\"], \"evidence\": \"results/measurements.json\"},\n               \"total_momentum_norm\": {\"mean\": mom, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"momentum\"], \"evidence\": \"results/measurements.json\"},\n               \"orbital_period\": {\"mean\": float(period), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"period\", \"orbital period\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"energy_conservation\", \"passed\": bool(drift < 1e-4)}, {\"name\": \"momentum_conservation\", \"passed\": bool(mom < 1e-9)}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-physics-site/research-forge-physics-site/source/prototypes/2612-47107",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

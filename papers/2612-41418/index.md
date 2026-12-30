@@ -4,7 +4,7 @@
 - Authors: Zhi-Zhen Wang
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3396
+- Rank: #20 · Score: 0.3361
 - Topics: Condensed Matter
 
 ## Abstract

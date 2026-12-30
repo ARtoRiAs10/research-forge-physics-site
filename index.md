@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W53 · Papers: 360 · Prototypes: 12 · Topics: 9
+Week: 2026-W53 · Papers: 420 · Prototypes: 14 · Topics: 9
 
 ## Top picks
 
-- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.438
-- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.415
-- [3. Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.399
-- [4. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.379
-- [5. Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.367
+- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.434
+- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.412
+- [3. Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.395
+- [4. Landau singularities of celestial amplitudes](/research-forge-physics-site/papers/2612-47129/index.md) — score 0.377
+- [5. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.375
 
 ## Pages
 

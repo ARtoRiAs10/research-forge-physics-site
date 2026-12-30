@@ -5,7 +5,7 @@
       "id": "quantum-computing-simulation",
       "name": "Quantum Computing & Simulation",
       "description": "Quantum circuits, algorithms, open quantum systems, quantum simulation.",
-      "count": 25,
+      "count": 30,
       "paper_ids": [
         "2612.31066",
         "2612.31076",
@@ -31,14 +31,19 @@
         "2612.39505",
         "2612.41279",
         "2612.45218",
-        "2612.45339"
+        "2612.45339",
+        "2612.46996",
+        "2612.47042",
+        "2612.47141",
+        "2612.47155",
+        "2612.47183"
       ]
     },
     {
       "id": "condensed-matter",
       "name": "Condensed Matter",
       "description": "Solid-state, strongly correlated systems, magnetism, superconductivity.",
-      "count": 29,
+      "count": 32,
       "paper_ids": [
         "2612.31086",
         "2612.31101",
@@ -68,14 +73,17 @@
         "2612.39561",
         "2612.39674",
         "2612.41418",
-        "2612.45240"
+        "2612.45240",
+        "2612.46891",
+        "2612.47012",
+        "2612.47067"
       ]
     },
     {
       "id": "fluid-dynamics",
       "name": "Fluid Dynamics",
       "description": "Navier-Stokes, turbulence, multiphase flow, plasma fluid models.",
-      "count": 22,
+      "count": 23,
       "paper_ids": [
         "2612.31189",
         "2612.31214",
@@ -98,7 +106,8 @@
         "2612.45032",
         "2612.45253",
         "2612.45287",
-        "2612.45311"
+        "2612.45311",
+        "2612.47107"
       ]
     },
     {
@@ -129,7 +138,7 @@
       "id": "computational-methods",
       "name": "Computational Methods",
       "description": "Numerical algorithms, PDE solvers, monte carlo, ML for simulation.",
-      "count": 38,
+      "count": 41,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -168,14 +177,17 @@
         "2612.41369",
         "2612.45008",
         "2612.45032",
-        "2612.45240"
+        "2612.45240",
+        "2612.47042",
+        "2612.47067",
+        "2612.47183"
       ]
     },
     {
       "id": "astrophysics",
       "name": "Astrophysics",
       "description": "Cosmology, galaxies, gravitational dynamics, compact objects.",
-      "count": 25,
+      "count": 31,
       "paper_ids": [
         "2612.31043",
         "2612.31044",
@@ -201,14 +213,20 @@
         "2612.41415",
         "2612.45008",
         "2612.45278",
-        "2612.45321"
+        "2612.45321",
+        "2612.46976",
+        "2612.47014",
+        "2612.47107",
+        "2612.47134",
+        "2612.47151",
+        "2612.47168"
       ]
     },
     {
       "id": "statistical-mechanics",
       "name": "Statistical Mechanics",
       "description": "Ising models, phase transitions, entropy, non-equilibrium.",
-      "count": 28,
+      "count": 31,
       "paper_ids": [
         "2612.31043",
         "2612.31064",
@@ -237,14 +255,17 @@
         "2612.39674",
         "2612.41172",
         "2612.41210",
-        "2612.41415"
+        "2612.41415",
+        "2612.47141",
+        "2612.47155",
+        "2612.47182"
       ]
     },
     {
       "id": "physics-informed-ml",
       "name": "Physics-Informed ML",
       "description": "PINNs, neural operators, symmetry-preserving and conservation-aware ML.",
-      "count": 28,
+      "count": 33,
       "paper_ids": [
         "2612.31091",
         "2612.31208",
@@ -273,14 +294,19 @@
         "2612.45004",
         "2612.45204",
         "2612.45228",
-        "2612.45301"
+        "2612.45301",
+        "2612.46908",
+        "2612.47067",
+        "2612.47107",
+        "2612.47129",
+        "2612.47183"
       ]
     },
     {
       "id": "optics-photonics",
       "name": "Optics & Photonics",
       "description": "Electromagnetics, photonics, optical cavities, imaging.",
-      "count": 14,
+      "count": 17,
       "paper_ids": [
         "2612.31044",
         "2612.31104",
@@ -295,7 +321,10 @@
         "2612.37663",
         "2612.39644",
         "2612.41210",
-        "2612.45120"
+        "2612.45120",
+        "2612.46976",
+        "2612.47134",
+        "2612.47189"
       ]
     }
   ]

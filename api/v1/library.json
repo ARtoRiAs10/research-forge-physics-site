@@ -4,7 +4,7 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 62
+        "count": 76
       },
       {
         "name": "CIFAR-10",
@@ -16,6 +16,10 @@
       },
       {
         "name": "SEM",
+        "count": 1
+      },
+      {
+        "name": "SuperCon-derived",
         "count": 1
       },
       {

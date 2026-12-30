@@ -4,8 +4,10 @@
 - [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/prototypes/2612-45008/index.md) — template `pinn_pde` · status **not_attempted**
 - [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/prototypes/2612-37649/index.md) — template `schrodinger_solver` · status **not_attempted**
 - [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/prototypes/2612-31208/index.md) — template `ising_mc` · status **not_attempted**
+- [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](/research-forge-physics-site/prototypes/2612-47183/index.md) — template `quantum_circuit` · status **not_attempted**
 - [Nonlocal integrable equations from four-dimensional Chern-Simons theory](/research-forge-physics-site/prototypes/2612-37728/index.md) — template `ising_mc` · status **not_attempted**
 - [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/prototypes/2612-41418/index.md) — template `schrodinger_solver` · status **not_attempted**
+- [Anisotropic planetary fluids](/research-forge-physics-site/prototypes/2612-47107/index.md) — template `nbody_integrator` · status **not_attempted**
 - [The Cost of Local Readout in Amplitude-Encoded Quantum Simulations](/research-forge-physics-site/prototypes/2612-35380/index.md) — template `pinn_pde` · status **not_attempted**
 - [Statistical and numerical precision for scaling classical IQP training on GPUs](/research-forge-physics-site/prototypes/2612-35464/index.md) — template `ising_mc` · status **not_attempted**
 - [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](/research-forge-physics-site/prototypes/2612-41210/index.md) — template `ising_mc` · status **not_attempted**

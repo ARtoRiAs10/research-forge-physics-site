@@ -4,7 +4,7 @@
 - Authors: Duo Xu, Yilun Guan, Peter G. Martin, Joshua S. Speagle, Ye Zhu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3988
+- Rank: #3 · Score: 0.3950
 - Topics: Plasma & Fusion, Computational Methods, Astrophysics, Fluid Dynamics
 
 ## Abstract

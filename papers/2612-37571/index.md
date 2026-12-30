@@ -4,7 +4,7 @@
 - Authors: Raschid Abedin, Elli Pomoni, Ana L. Retore, Paul Ryan
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3303
+- Rank: #39 · Score: 0.3269
 - Topics: Physics-Informed ML
 
 ## Abstract

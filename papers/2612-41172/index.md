@@ -4,7 +4,7 @@
 - Authors: Jaehyeok Choi, Minsung Kim, Jehyun Lee, Paul Luis Roehl
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3242
+- Rank: #47 · Score: 0.3206
 - Topics: Statistical Mechanics
 
 ## Abstract

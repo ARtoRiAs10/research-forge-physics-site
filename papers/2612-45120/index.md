@@ -4,7 +4,7 @@
 - Authors: Ligeng Yu, Chen Xu, Yufei Wang, Jingjie Zhou, Peng Zhang, Bo Song
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3309
+- Rank: #38 · Score: 0.3272
 - Topics: Optics & Photonics
 
 ## Abstract

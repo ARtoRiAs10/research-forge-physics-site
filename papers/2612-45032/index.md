@@ -4,7 +4,7 @@
 - Authors: Jean Rabault, Kristian Holme, Bernat Font, Mikael Mortensen
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3456
+- Rank: #14 · Score: 0.3418
 - Topics: Computational Methods, Fluid Dynamics
 
 ## Abstract

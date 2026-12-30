@@ -4,7 +4,7 @@
 - Authors: Federico Compagnin, Andreas Schachner
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3571
+- Rank: #8 · Score: 0.3538
 - Topics: Physics-Informed ML, Statistical Mechanics
 
 ## Abstract

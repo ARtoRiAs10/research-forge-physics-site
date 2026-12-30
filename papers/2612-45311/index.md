@@ -4,7 +4,7 @@
 - Authors: Chen-Huan Wu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3440
+- Rank: #15 · Score: 0.3402
 - Topics: Fluid Dynamics
 
 ## Abstract

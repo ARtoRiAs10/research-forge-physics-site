@@ -2,10 +2,11 @@
 
 ## Datasets mentioned
 
-- MATH (62 papers)
+- MATH (76 papers)
 - CIFAR-10 (1 papers)
 - MNIST (1 papers)
 - SEM (1 papers)
+- SuperCon-derived (1 papers)
 - The (1 papers)
 
 ## Tool stack

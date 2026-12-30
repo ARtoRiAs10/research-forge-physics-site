@@ -4,7 +4,7 @@
 - Authors: Gefei Cai, Shengzhi Jin, Xin Sun, Baojun Wu, Zijie Zhuang
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3264
+- Rank: #42 · Score: 0.3228
 - Topics: Physics-Informed ML
 
 ## Abstract

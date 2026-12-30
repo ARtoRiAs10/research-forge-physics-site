@@ -4,7 +4,7 @@
 - Authors: Andrew J. S. Hamilton, Tyler McMaken
 - Published: 2026-12-28 · Venue: Adv. Appl. Clifford Algebras 36, 42 (2026)
 - Citations: 3 (0 influential)
-- Rank: #22 · Score: 0.3306
+- Rank: #40 · Score: 0.3268
 - Topics: Physics-Informed ML
 
 ## Abstract
