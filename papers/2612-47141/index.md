@@ -4,7 +4,7 @@
 - Authors: Naixu Guo, Penghui Yao, Haigang Zhou
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3322
+- Rank: #44 · Score: 0.3284
 - Topics: Statistical Mechanics, Quantum Computing & Simulation
 
 ## Abstract

@@ -16,6 +16,7 @@ Electromagnetics, photonics, optical cavities, imaging.
 - [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-physics-site/papers/2612-39644/index.md) — score 0.314
 - [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](/research-forge-physics-site/papers/2612-41210/index.md) — score 0.315
 - [Photon-scattering suppression in fast multi-atom tweezer imaging](/research-forge-physics-site/papers/2612-45120/index.md) — score 0.327
-- [Radio and Far-Infrared Properties of Two Green Pea Galaxies: qIR in Local Analogues of High-z Star-Forming Galaxies](/research-forge-physics-site/papers/2612-46976/index.md) — score 0.330
-- [Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\mathrm{spec} \sim 7.5-14.5$ from full-depth JWST/MIRI imaging](/research-forge-physics-site/papers/2612-47134/index.md) — score 0.336
-- [Wall Crossing and Refined Kontsevich-Soibelman Operator](/research-forge-physics-site/papers/2612-47189/index.md) — score 0.335
+- [Radio and Far-Infrared Properties of Two Green Pea Galaxies: qIR in Local Analogues of High-z Star-Forming Galaxies](/research-forge-physics-site/papers/2612-46976/index.md) — score 0.326
+- [Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\mathrm{spec} \sim 7.5-14.5$ from full-depth JWST/MIRI imaging](/research-forge-physics-site/papers/2612-47134/index.md) — score 0.333
+- [Wall Crossing and Refined Kontsevich-Soibelman Operator](/research-forge-physics-site/papers/2612-47189/index.md) — score 0.332
+- [A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference](/research-forge-physics-site/papers/2612-49034/index.md) — score 0.393

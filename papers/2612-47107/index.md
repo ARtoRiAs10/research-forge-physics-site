@@ -4,7 +4,7 @@
 - Authors: Ian Tice
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3325
+- Rank: #42 · Score: 0.3287
 - Topics: Fluid Dynamics, Physics-Informed ML, Astrophysics
 
 ## Abstract

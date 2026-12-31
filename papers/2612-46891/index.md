@@ -4,7 +4,7 @@
 - Authors: Mitsuki Nagaura, Takamasa Sakai, Naoyuki Sakumichi
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3341
+- Rank: #39 · Score: 0.3303
 - Topics: Condensed Matter
 
 ## Abstract

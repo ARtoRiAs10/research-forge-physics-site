@@ -4,65 +4,65 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "paper_ids": [
         "2612.45339",
         "2612.39674",
+        "2612.49072",
+        "2612.49135",
+        "2612.48926",
+        "2612.49034",
         "2612.45008",
+        "2612.48995",
+        "2612.49138",
         "2612.47129",
         "2612.37649",
         "2612.39526",
+        "2612.49049",
         "2612.35386",
         "2612.31208",
         "2612.41239",
+        "2612.48953",
+        "2612.49071",
+        "2612.49092",
         "2612.47183",
+        "2612.49146",
         "2612.47012",
         "2612.37728",
         "2612.47151",
         "2612.45032",
+        "2612.48984",
+        "2612.49063",
         "2612.45311",
         "2612.46996",
         "2612.47014",
+        "2612.49020",
         "2612.45218",
-        "2612.47134",
         "2612.41418",
-        "2612.47189",
+        "2612.47134",
         "2612.45253",
+        "2612.47189",
         "2612.47155",
         "2612.31147",
         "2612.46891",
         "2612.46908",
+        "2612.35380",
         "2612.47107",
         "2612.47168",
         "2612.47141",
-        "2612.35380",
         "2612.37680",
-        "2612.47042",
         "2612.39546",
+        "2612.47042",
         "2612.45004",
-        "2612.46976",
         "2612.45240",
-        "2612.47067",
-        "2612.45120",
-        "2612.37571",
-        "2612.45301",
-        "2612.35461",
-        "2612.41188",
-        "2612.41415",
-        "2612.41369",
-        "2612.47182",
-        "2612.45287",
-        "2612.41172",
-        "2612.45228",
-        "2612.37557",
-        "2612.35499"
+        "2612.46976"
       ],
       "top_picks": [
         {
           "paper_id": "2612.45339",
           "rank": 1,
           "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
-          "score": 0.433914,
+          "score": 0.430209,
           "topics": [
             "quantum-computing-simulation"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.39674",
           "rank": 2,
           "title": "Complexity of Real-Time Quantum Impurity Dynamics",
-          "score": 0.411688,
+          "score": 0.408258,
           "topics": [
             "condensed-matter",
             "statistical-mechanics"
@@ -80,42 +80,39 @@
           "one_line": "For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bo"
         },
         {
-          "paper_id": "2612.45008",
+          "paper_id": "2612.49072",
           "rank": 3,
-          "title": "Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys",
-          "score": 0.395046,
+          "title": "Existential Modular Bootstrap",
+          "score": 0.402219,
           "topics": [
-            "plasma-fusion",
-            "computational-methods",
-            "astrophysics",
-            "fluid-dynamics"
+            "statistical-mechanics"
           ],
-          "one_line": "Mapping cold Galactic dust across wide sky areas is central to star-formation and cosmic microwave background studies, yet all-sky Planck observations resolve only ~5' while sharper ground-based surve"
+          "one_line": "Fix equal real central charges $c_L=c_R=c>1$ and set the twist threshold $a=(c-1)/12$."
         }
       ],
       "rising_topics": [
         {
-          "topic": "physics-informed-ml",
-          "count": 14
+          "topic": "astrophysics",
+          "count": 13
+        },
+        {
+          "topic": "condensed-matter",
+          "count": 12
         },
         {
           "topic": "computational-methods",
           "count": 12
         },
         {
-          "topic": "astrophysics",
+          "topic": "physics-informed-ml",
           "count": 12
         },
         {
-          "topic": "condensed-matter",
-          "count": 10
-        },
-        {
-          "topic": "fluid-dynamics",
+          "topic": "statistical-mechanics",
           "count": 10
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning; #2 Complexity of Real-Time Quantum Impurity Dynamics; #3 Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys. Active topics: physics-informed-ml (14), computational-methods (12), astrophysics (12), condensed-matter (10), fluid-dynamics (10).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning; #2 Complexity of Real-Time Quantum Impurity Dynamics; #3 Existential Modular Bootstrap. Active topics: astrophysics (13), condensed-matter (12), computational-methods (12), physics-informed-ml (12), statistical-mechanics (10).",
       "issue_number": 1
     },
     {

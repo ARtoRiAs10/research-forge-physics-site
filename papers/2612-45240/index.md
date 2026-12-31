@@ -4,7 +4,7 @@
 - Authors: Mitra Dowlatabadi, Nicolas Baù, Junfeng Qiao, Andrea Ferretti, Nicola Marzari, Antimo Marrazzo
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3300
+- Rank: #49 · Score: 0.3263
 - Topics: Condensed Matter, Computational Methods
 
 ## Abstract

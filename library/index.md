@@ -2,8 +2,9 @@
 
 ## Datasets mentioned
 
-- MATH (76 papers)
+- MATH (89 papers)
 - CIFAR-10 (1 papers)
+- GLUE (1 papers)
 - MNIST (1 papers)
 - SEM (1 papers)
 - SuperCon-derived (1 papers)

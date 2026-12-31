@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W53 · Papers: 420 · Prototypes: 14 · Topics: 9
+Week: 2026-W53 · Papers: 480 · Prototypes: 16 · Topics: 9
 
 ## Top picks
 
-- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.434
-- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.412
-- [3. Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.395
-- [4. Landau singularities of celestial amplitudes](/research-forge-physics-site/papers/2612-47129/index.md) — score 0.377
-- [5. Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.375
+- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.430
+- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.408
+- [3. Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.402
+- [4. Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](/research-forge-physics-site/papers/2612-49135/index.md) — score 0.401
+- [5. Recursive Integration-By-Parts Reduction and Differential Equations for Schwarzschild Perturbations at Arbitrary Order](/research-forge-physics-site/papers/2612-48926/index.md) — score 0.396
 
 ## Pages
 

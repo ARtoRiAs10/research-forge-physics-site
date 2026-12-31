@@ -4,7 +4,7 @@
 - Authors: Omkar Bait, Biny Sebastian, Eric J. Murphy, Brian Mason
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3300
+- Rank: #50 · Score: 0.3263
 - Topics: Astrophysics, Optics & Photonics
 
 ## Abstract

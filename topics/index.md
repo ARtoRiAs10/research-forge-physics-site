@@ -1,11 +1,11 @@
 # Topics — Physics
 
 - [Quantum Computing & Simulation](/research-forge-physics-site/topics/quantum-computing-simulation/index.md) — 30 papers. Quantum circuits, algorithms, open quantum systems, quantum simulation.
-- [Condensed Matter](/research-forge-physics-site/topics/condensed-matter/index.md) — 32 papers. Solid-state, strongly correlated systems, magnetism, superconductivity.
-- [Fluid Dynamics](/research-forge-physics-site/topics/fluid-dynamics/index.md) — 23 papers. Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
-- [Plasma & Fusion](/research-forge-physics-site/topics/plasma-fusion/index.md) — 16 papers. Plasma physics, fusion confinement, kinetic and MHD models.
-- [Computational Methods](/research-forge-physics-site/topics/computational-methods/index.md) — 41 papers. Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
-- [Astrophysics](/research-forge-physics-site/topics/astrophysics/index.md) — 31 papers. Cosmology, galaxies, gravitational dynamics, compact objects.
-- [Statistical Mechanics](/research-forge-physics-site/topics/statistical-mechanics/index.md) — 31 papers. Ising models, phase transitions, entropy, non-equilibrium.
-- [Physics-Informed ML](/research-forge-physics-site/topics/physics-informed-ml/index.md) — 33 papers. PINNs, neural operators, symmetry-preserving and conservation-aware ML.
-- [Optics & Photonics](/research-forge-physics-site/topics/optics-photonics/index.md) — 17 papers. Electromagnetics, photonics, optical cavities, imaging.
+- [Condensed Matter](/research-forge-physics-site/topics/condensed-matter/index.md) — 36 papers. Solid-state, strongly correlated systems, magnetism, superconductivity.
+- [Fluid Dynamics](/research-forge-physics-site/topics/fluid-dynamics/index.md) — 25 papers. Navier-Stokes, turbulence, multiphase flow, plasma fluid models.
+- [Plasma & Fusion](/research-forge-physics-site/topics/plasma-fusion/index.md) — 18 papers. Plasma physics, fusion confinement, kinetic and MHD models.
+- [Computational Methods](/research-forge-physics-site/topics/computational-methods/index.md) — 45 papers. Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
+- [Astrophysics](/research-forge-physics-site/topics/astrophysics/index.md) — 34 papers. Cosmology, galaxies, gravitational dynamics, compact objects.
+- [Statistical Mechanics](/research-forge-physics-site/topics/statistical-mechanics/index.md) — 35 papers. Ising models, phase transitions, entropy, non-equilibrium.
+- [Physics-Informed ML](/research-forge-physics-site/topics/physics-informed-ml/index.md) — 37 papers. PINNs, neural operators, symmetry-preserving and conservation-aware ML.
+- [Optics & Photonics](/research-forge-physics-site/topics/optics-photonics/index.md) — 18 papers. Electromagnetics, photonics, optical cavities, imaging.

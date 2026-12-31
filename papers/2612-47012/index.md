@@ -4,7 +4,7 @@
 - Authors: David Turton, Alexander Tyukov
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3455
+- Rank: #22 · Score: 0.3417
 - Topics: Condensed Matter
 
 ## Abstract

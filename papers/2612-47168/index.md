@@ -4,7 +4,7 @@
 - Authors: Riddhipratim Basu, Abhishek Dhar, Gady Kozma, Priyadharshini Velusamy
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3323
+- Rank: #43 · Score: 0.3285
 - Topics: Astrophysics
 
 ## Abstract

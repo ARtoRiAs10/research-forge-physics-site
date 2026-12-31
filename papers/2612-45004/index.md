@@ -4,7 +4,7 @@
 - Authors: Nadav Drukker
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3309
+- Rank: #48 · Score: 0.3272
 - Topics: Physics-Informed ML
 
 ## Abstract

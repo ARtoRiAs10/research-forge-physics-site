@@ -4,7 +4,7 @@
 - Authors: M. Sharma, M. Stefanon, I. Labbé, N. S. Martis, R. J. Bouwens, D. Marchesini, A. Muzzin, P. A. Oesch, K. A. Suess
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3363
+- Rank: #34 · Score: 0.3326
 - Topics: Astrophysics, Optics & Photonics
 
 ## Abstract

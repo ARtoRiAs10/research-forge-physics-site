@@ -4,7 +4,7 @@
 - Authors: Rishabh Bhardwaj, Cianan Conefrey-Shinozaki, Alexander Kunitsa, Diksha Dhawan, Torin F. Stetina, John Golden
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3467
+- Rank: #20 · Score: 0.3429
 - Topics: Quantum Computing & Simulation, Computational Methods, Physics-Informed ML
 
 ## Abstract

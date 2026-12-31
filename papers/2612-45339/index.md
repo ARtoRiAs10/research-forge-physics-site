@@ -4,7 +4,7 @@
 - Authors: Yassine Hamoudi, Frédéric Magniez, Thomas Vidick, Pei Wu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4339
+- Rank: #1 · Score: 0.4302
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

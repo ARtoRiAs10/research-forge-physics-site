@@ -4,7 +4,7 @@
 - Authors: Hongliang Jiang
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3385
+- Rank: #30 · Score: 0.3348
 - Topics: Astrophysics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yunxi Jiang, Giovanni Manfredi
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3333
+- Rank: #40 · Score: 0.3295
 - Topics: Physics-Informed ML
 
 ## Abstract

@@ -4,10 +4,14 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 76
+        "count": 89
       },
       {
         "name": "CIFAR-10",
+        "count": 1
+      },
+      {
+        "name": "GLUE",
         "count": 1
       },
       {
