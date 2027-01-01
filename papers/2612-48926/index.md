@@ -4,7 +4,7 @@
 - Authors: Jiaqi Chen, Yu-Cun Xie
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3960
+- Rank: #7 · Score: 0.3922
 - Topics: Astrophysics
 
 ## Abstract

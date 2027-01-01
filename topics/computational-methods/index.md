@@ -33,17 +33,19 @@ Numerical algorithms, PDE solvers, monte carlo, ML for simulation.
 - [Quantum Fourier Transforms over Unitary Groups](/research-forge-physics-site/papers/2612-37677/index.md) — score 0.314
 - [Tracking String Theory across Dimensions](/research-forge-physics-site/papers/2612-37743/index.md) — score 0.307
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-physics-site/papers/2612-39471/index.md) — score 0.314
-- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.360
+- [Machine learning holomorphic modular forms via eta products](/research-forge-physics-site/papers/2612-39526/index.md) — score 0.357
 - [Polydispersity sets the yield threshold as activity carries it from glass to jamming](/research-forge-physics-site/papers/2612-39700/index.md) — score 0.318
-- [Twelve long-period black hole binaries from Gaia DR4 and archival astrometry](/research-forge-physics-site/papers/2612-41239/index.md) — score 0.347
+- [Twelve long-period black hole binaries from Gaia DR4 and archival astrometry](/research-forge-physics-site/papers/2612-41239/index.md) — score 0.344
 - [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-physics-site/papers/2612-41369/index.md) — score 0.322
-- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.391
-- [Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code](/research-forge-physics-site/papers/2612-45032/index.md) — score 0.338
+- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.388
+- [Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code](/research-forge-physics-site/papers/2612-45032/index.md) — score 0.334
 - [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-physics-site/papers/2612-45240/index.md) — score 0.326
 - [Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates](/research-forge-physics-site/papers/2612-47042/index.md) — score 0.327
 - [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](/research-forge-physics-site/papers/2612-47067/index.md) — score 0.329
-- [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](/research-forge-physics-site/papers/2612-47183/index.md) — score 0.343
-- [A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference](/research-forge-physics-site/papers/2612-49034/index.md) — score 0.393
-- [A Toda for massive IIA](/research-forge-physics-site/papers/2612-49071/index.md) — score 0.343
-- [The AdS$_3$ Mixed-Flux Quantum Spectral Curve](/research-forge-physics-site/papers/2612-49092/index.md) — score 0.343
-- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.342
+- [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](/research-forge-physics-site/papers/2612-47183/index.md) — score 0.339
+- [A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference](/research-forge-physics-site/papers/2612-49034/index.md) — score 0.389
+- [A Toda for massive IIA](/research-forge-physics-site/papers/2612-49071/index.md) — score 0.339
+- [The AdS$_3$ Mixed-Flux Quantum Spectral Curve](/research-forge-physics-site/papers/2612-49092/index.md) — score 0.339
+- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.338
+- [The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.433
+- [Discrete teleparallel quantum cosmology](/research-forge-physics-site/papers/2612-51003/index.md) — score 0.357

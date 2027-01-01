@@ -4,7 +4,7 @@
 - Authors: Yang Li
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3733
+- Rank: #12 · Score: 0.3696
 - Topics: Physics-Informed ML
 
 ## Abstract

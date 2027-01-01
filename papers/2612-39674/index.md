@@ -4,7 +4,7 @@
 - Authors: Aaron Trowbridge
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4083
+- Rank: #4 · Score: 0.4049
 - Topics: Condensed Matter, Statistical Mechanics
 
 ## Abstract

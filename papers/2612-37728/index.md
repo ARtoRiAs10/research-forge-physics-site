@@ -4,7 +4,7 @@
 - Authors: Ilmar Gahramanov, Ali Pazarci
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3398
+- Rank: #31 · Score: 0.3365
 - Topics: Physics-Informed ML, Fluid Dynamics
 
 ## Abstract

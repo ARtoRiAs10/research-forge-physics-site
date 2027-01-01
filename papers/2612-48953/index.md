@@ -4,7 +4,7 @@
 - Authors: Peng Cheng, Cyril Closset, Raquel Izquierdo Garcia, Adam Keyes
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3447
+- Rank: #23 · Score: 0.3410
 - Topics: Physics-Informed ML, Statistical Mechanics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Qicheng Tang, Liangdong Hu, Naixu Guo, Wei Zhu, Jiaqi Cai
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3418
+- Rank: #28 · Score: 0.3380
 - Topics: Condensed Matter, Computational Methods, Plasma & Fusion
 
 ## Abstract

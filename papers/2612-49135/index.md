@@ -4,7 +4,7 @@
 - Authors: Hewei Frederic Jia
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.4006
+- Rank: #6 · Score: 0.3969
 - Topics: Plasma & Fusion
 
 ## Abstract

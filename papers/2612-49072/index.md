@@ -4,7 +4,7 @@
 - Authors: Simeon Hellerman, Sage Xu
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.4022
+- Rank: #5 · Score: 0.3985
 - Topics: Statistical Mechanics
 
 ## Abstract

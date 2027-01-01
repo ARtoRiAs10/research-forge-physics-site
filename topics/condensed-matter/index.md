@@ -20,7 +20,7 @@ Solid-state, strongly correlated systems, magnetism, superconductivity.
 - [Tracing fragmentation and precursors of chemical complexity in two molecular cores](/research-forge-physics-site/papers/2612-37474/index.md) — score 0.310
 - [Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers](/research-forge-physics-site/papers/2612-37498/index.md) — score 0.311
 - [Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems](/research-forge-physics-site/papers/2612-37557/index.md) — score 0.319
-- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.372
+- [Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation](/research-forge-physics-site/papers/2612-37649/index.md) — score 0.368
 - [Quantum Fourier Transforms over Unitary Groups](/research-forge-physics-site/papers/2612-37677/index.md) — score 0.314
 - [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](/research-forge-physics-site/papers/2612-37680/index.md) — score 0.328
 - [Local determination of low-energy states and gap stability in quantum spin chains](/research-forge-physics-site/papers/2612-37712/index.md) — score 0.315
@@ -28,13 +28,18 @@ Solid-state, strongly correlated systems, magnetism, superconductivity.
 - [Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth](/research-forge-physics-site/papers/2612-39505/index.md) — score 0.316
 - [Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](/research-forge-physics-site/papers/2612-39546/index.md) — score 0.328
 - [Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect](/research-forge-physics-site/papers/2612-39561/index.md) — score 0.322
-- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.408
-- [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/papers/2612-41418/index.md) — score 0.333
+- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.405
+- [Worldsheet constructions and multiplet splitting in MSW theory](/research-forge-physics-site/papers/2612-41418/index.md) — score 0.329
 - [Multiscale First-Principles Framework for Superconductivity at Finite Temperature](/research-forge-physics-site/papers/2612-45240/index.md) — score 0.326
 - [Thermoelastic Mayer's Relation: Exact Isobaric-to-Isochoric Transformation in Rubber Elasticity](/research-forge-physics-site/papers/2612-46891/index.md) — score 0.330
-- [Four-point correlators with a double-particle operator from bubbling geometries](/research-forge-physics-site/papers/2612-47012/index.md) — score 0.342
+- [Four-point correlators with a double-particle operator from bubbling geometries](/research-forge-physics-site/papers/2612-47012/index.md) — score 0.338
 - [How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures](/research-forge-physics-site/papers/2612-47067/index.md) — score 0.329
-- [Giant graviton expansions for tubular D3-branes from correlated residues](/research-forge-physics-site/papers/2612-48984/index.md) — score 0.338
-- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-physics-site/papers/2612-48995/index.md) — score 0.390
-- [BPS States and the Flow of Renormalization](/research-forge-physics-site/papers/2612-49049/index.md) — score 0.357
-- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.342
+- [Giant graviton expansions for tubular D3-branes from correlated residues](/research-forge-physics-site/papers/2612-48984/index.md) — score 0.334
+- [A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system](/research-forge-physics-site/papers/2612-48995/index.md) — score 0.386
+- [BPS States and the Flow of Renormalization](/research-forge-physics-site/papers/2612-49049/index.md) — score 0.353
+- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.338
+- [Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.411
+- [Discrete teleparallel quantum cosmology](/research-forge-physics-site/papers/2612-51003/index.md) — score 0.357
+- [Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids](/research-forge-physics-site/papers/2612-51077/index.md) — score 0.361
+- [Krylov-Complexity in Top-Down Holographic $\mathcal{M}$-theory inspired-QCD](/research-forge-physics-site/papers/2612-51105/index.md) — score 0.337
+- [Supervised extrapolation of quantum many-body eigenstates with neural networks](/research-forge-physics-site/papers/2612-51148/index.md) — score 0.332

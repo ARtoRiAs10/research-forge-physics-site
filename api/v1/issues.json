@@ -4,9 +4,11 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
+        "2612.50994",
         "2612.45339",
+        "2612.50918",
         "2612.39674",
         "2612.49072",
         "2612.49135",
@@ -17,102 +19,102 @@
         "2612.49138",
         "2612.47129",
         "2612.37649",
+        "2612.51078",
+        "2612.51077",
+        "2612.51080",
+        "2612.51003",
         "2612.39526",
         "2612.49049",
         "2612.35386",
         "2612.31208",
         "2612.41239",
         "2612.48953",
+        "2612.50957",
         "2612.49071",
         "2612.49092",
         "2612.47183",
         "2612.49146",
         "2612.47012",
+        "2612.51105",
         "2612.37728",
+        "2612.51188",
         "2612.47151",
         "2612.45032",
         "2612.48984",
         "2612.49063",
         "2612.45311",
+        "2612.51148",
+        "2612.51144",
         "2612.46996",
+        "2612.51112",
         "2612.47014",
         "2612.49020",
-        "2612.45218",
         "2612.41418",
+        "2612.45218",
         "2612.47134",
         "2612.45253",
         "2612.47189",
-        "2612.47155",
         "2612.31147",
-        "2612.46891",
-        "2612.46908",
-        "2612.35380",
-        "2612.47107",
-        "2612.47168",
-        "2612.47141",
-        "2612.37680",
-        "2612.39546",
-        "2612.47042",
-        "2612.45004",
-        "2612.45240",
-        "2612.46976"
+        "2612.47155"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.45339",
+          "paper_id": "2612.50994",
           "rank": 1,
+          "title": "The mathematics of jamming: A tutorial",
+          "score": 0.432582,
+          "topics": [
+            "computational-methods",
+            "statistical-mechanics"
+          ],
+          "one_line": "For an isotropic random network in three dimensions the calculation gives $G=(N/V)κR_0^2(z-6)/30$ [A."
+        },
+        {
+          "paper_id": "2612.45339",
+          "rank": 2,
           "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
-          "score": 0.430209,
+          "score": 0.42656,
           "topics": [
             "quantum-computing-simulation"
           ],
           "one_line": "We study the problem of learning an unknown string $x\\in\\mathbb{F}_2^n$ from a stream of classical samples, each a random linear equation $a\\cdot x=b$ satisfied by $x$."
         },
         {
-          "paper_id": "2612.39674",
-          "rank": 2,
-          "title": "Complexity of Real-Time Quantum Impurity Dynamics",
-          "score": 0.408258,
-          "topics": [
-            "condensed-matter",
-            "statistical-mechanics"
-          ],
-          "one_line": "For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+β)/δ))}$-time algorithm at all temperatures (including driven models) and an $Ω(\\log^2)$ gapless $T=0$ mode lower bo"
-        },
-        {
-          "paper_id": "2612.49072",
+          "paper_id": "2612.50918",
           "rank": 3,
-          "title": "Existential Modular Bootstrap",
-          "score": 0.402219,
+          "title": "Capabilities and limits of AI agents in optical research",
+          "score": 0.410608,
           "topics": [
-            "statistical-mechanics"
+            "optics-photonics",
+            "condensed-matter",
+            "plasma-fusion"
           ],
-          "one_line": "Fix equal real central charges $c_L=c_R=c>1$ and set the twist threshold $a=(c-1)/12$."
+          "one_line": "We evaluate ten AI agent systems on 40 research problems drawn from published studies across eight major areas of optics, independently verifying each submission."
         }
       ],
       "rising_topics": [
         {
-          "topic": "astrophysics",
+          "topic": "condensed-matter",
           "count": 13
         },
         {
-          "topic": "condensed-matter",
+          "topic": "statistical-mechanics",
+          "count": 12
+        },
+        {
+          "topic": "astrophysics",
           "count": 12
         },
         {
           "topic": "computational-methods",
-          "count": 12
+          "count": 11
         },
         {
           "topic": "physics-informed-ml",
-          "count": 12
-        },
-        {
-          "topic": "statistical-mechanics",
-          "count": 10
+          "count": 9
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning; #2 Complexity of Real-Time Quantum Impurity Dynamics; #3 Existential Modular Bootstrap. Active topics: astrophysics (13), condensed-matter (12), computational-methods (12), physics-informed-ml (12), statistical-mechanics (10).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 The mathematics of jamming: A tutorial; #2 Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning; #3 Capabilities and limits of AI agents in optical research. Active topics: condensed-matter (13), statistical-mechanics (12), astrophysics (12), computational-methods (11), physics-informed-ml (9).",
       "issue_number": 1
     },
     {

@@ -4,7 +4,7 @@
 - Authors: Michele Del Zotto, Robert Moscrop
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3570
+- Rank: #19 · Score: 0.3532
 - Topics: Fluid Dynamics, Condensed Matter, Physics-Informed ML, Statistical Mechanics
 
 ## Abstract

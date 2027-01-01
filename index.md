@@ -2,15 +2,15 @@
 
 > Computational and theoretical physics: quantum computing and simulation, condensed matter, fluid dynamics, plasma and fusion, computational methods, astrophysics, statistical mechanics, physics-informed machine learning, optics and photonics.
 
-Week: 2026-W53 · Papers: 480 · Prototypes: 16 · Topics: 9
+Week: 2026-W53 · Papers: 540 · Prototypes: 18 · Topics: 9
 
 ## Top picks
 
-- [1. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.430
-- [2. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.408
-- [3. Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.402
-- [4. Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](/research-forge-physics-site/papers/2612-49135/index.md) — score 0.401
-- [5. Recursive Integration-By-Parts Reduction and Differential Equations for Schwarzschild Perturbations at Arbitrary Order](/research-forge-physics-site/papers/2612-48926/index.md) — score 0.396
+- [1. The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.433
+- [2. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.427
+- [3. Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.411
+- [4. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.405
+- [5. Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.398
 
 ## Pages
 

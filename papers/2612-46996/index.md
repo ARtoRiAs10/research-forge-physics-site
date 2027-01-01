@@ -4,7 +4,7 @@
 - Authors: Sudip Chakrabarty, Amit Kundu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3354
+- Rank: #40 · Score: 0.3317
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

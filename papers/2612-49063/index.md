@@ -4,7 +4,7 @@
 - Authors: Felipe Figueroa, Henrik Johansson, Alexander Ochirov, Evgeny Skvortsov
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3371
+- Rank: #36 · Score: 0.3333
 - Topics: Astrophysics
 
 ## Abstract

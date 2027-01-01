@@ -25,10 +25,12 @@ Quantum circuits, algorithms, open quantum systems, quantum simulation.
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-physics-site/papers/2612-39471/index.md) — score 0.314
 - [Two-dimensional brickwork circuits form approximate unitary 2-designs in logarithmic depth](/research-forge-physics-site/papers/2612-39505/index.md) — score 0.316
 - [Quantum theory from correlations](/research-forge-physics-site/papers/2612-41279/index.md) — score 0.317
-- [Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions](/research-forge-physics-site/papers/2612-45218/index.md) — score 0.333
-- [Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.430
-- [Quantum Networks in Time](/research-forge-physics-site/papers/2612-46996/index.md) — score 0.335
+- [Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions](/research-forge-physics-site/papers/2612-45218/index.md) — score 0.329
+- [Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.427
+- [Quantum Networks in Time](/research-forge-physics-site/papers/2612-46996/index.md) — score 0.332
 - [Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates](/research-forge-physics-site/papers/2612-47042/index.md) — score 0.327
 - [Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement](/research-forge-physics-site/papers/2612-47141/index.md) — score 0.328
-- [Page entanglement without ergodicity: exact results for sparse and multifractal random states](/research-forge-physics-site/papers/2612-47155/index.md) — score 0.332
-- [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](/research-forge-physics-site/papers/2612-47183/index.md) — score 0.343
+- [Page entanglement without ergodicity: exact results for sparse and multifractal random states](/research-forge-physics-site/papers/2612-47155/index.md) — score 0.328
+- [Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian](/research-forge-physics-site/papers/2612-47183/index.md) — score 0.339
+- [Comparing Hybrid KEM Combiners Across Component Pairs](/research-forge-physics-site/papers/2612-50957/index.md) — score 0.341
+- [Quantum Schur transform for the partition algebra](/research-forge-physics-site/papers/2612-51078/index.md) — score 0.367
