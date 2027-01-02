@@ -4,7 +4,7 @@
 - Authors: Suchetha Cooray
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3888
+- Rank: #8 · Score: 0.3851
 - Topics: Astrophysics, Optics & Photonics, Computational Methods
 
 ## Abstract

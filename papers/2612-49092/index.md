@@ -4,7 +4,7 @@
 - Authors: Andrea Cavaglià, Simon Ekhammar, Nikolay Gromov, Nicolò Primi, Bogdan Stefański, Charles Thull
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3393
+- Rank: #26 · Score: 0.3356
 - Topics: Computational Methods
 
 ## Abstract

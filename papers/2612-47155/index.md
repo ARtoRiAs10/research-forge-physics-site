@@ -4,7 +4,7 @@
 - Authors: Giuseppe De Tomasi, Ivan M. Khaymovich
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #50 · Score: 0.3279
+- Rank: #50 · Score: 0.3242
 - Topics: Quantum Computing & Simulation, Statistical Mechanics
 
 ## Abstract

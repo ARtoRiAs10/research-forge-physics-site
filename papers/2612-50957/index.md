@@ -4,7 +4,7 @@
 - Authors: Mohammadreza Khellat, Soroosh Nasoori
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3406
+- Rank: #24 · Score: 0.3368
 - Topics: Quantum Computing & Simulation
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Alessio Zaccone
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4326
+- Rank: #1 · Score: 0.4288
 - Topics: Computational Methods, Statistical Mechanics
 
 ## Abstract

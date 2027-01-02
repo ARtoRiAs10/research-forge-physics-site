@@ -4,7 +4,7 @@
 - Authors: Matteo Kevin Crisafio
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3394
+- Rank: #25 · Score: 0.3357
 - Topics: Physics-Informed ML, Computational Methods
 
 ## Abstract

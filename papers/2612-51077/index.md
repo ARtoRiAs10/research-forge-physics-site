@@ -4,7 +4,7 @@
 - Authors: Ya-Cheng Chang, Ruben Verresen, Ramanjit Sohal
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3614
+- Rank: #15 · Score: 0.3576
 - Topics: Condensed Matter, Physics-Informed ML, Statistical Mechanics
 
 ## Abstract

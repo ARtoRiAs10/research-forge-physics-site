@@ -17,7 +17,7 @@ Plasma physics, fusion confinement, kinetic and MHD models.
 - [Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](/research-forge-physics-site/papers/2612-39546/index.md) — score 0.328
 - [Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration](/research-forge-physics-site/papers/2612-39621/index.md) — score 0.316
 - [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-physics-site/papers/2612-41369/index.md) — score 0.322
-- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.388
-- [Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](/research-forge-physics-site/papers/2612-49135/index.md) — score 0.397
-- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.338
-- [Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.411
+- [Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys](/research-forge-physics-site/papers/2612-45008/index.md) — score 0.384
+- [Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges](/research-forge-physics-site/papers/2612-49135/index.md) — score 0.393
+- [Agentic exploration of topological quantum matter](/research-forge-physics-site/papers/2612-49146/index.md) — score 0.334
+- [Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.407

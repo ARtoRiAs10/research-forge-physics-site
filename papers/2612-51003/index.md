@@ -4,7 +4,7 @@
 - Authors: Rudranil Roy, Giovanni Otalora
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3569
+- Rank: #18 · Score: 0.3531
 - Topics: Astrophysics, Condensed Matter, Computational Methods
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Peng Yang, Kilar Zhang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3343
+- Rank: #35 · Score: 0.3306
 - Topics: Condensed Matter
 
 ## Abstract

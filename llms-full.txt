@@ -132,14 +132,6 @@ In our previous study of the $\mathcal{R}(p,q)-$deformed beta functions of the f
 
 Summary: The generating functions of the particle numbers are then ${}_{2}φ_{1}$ hypergeometric series with opposite first parameters: the normalization of the fermions is the Chu-Vandermonde summation, that of the bosons the Gauss summation, and conditioning on the fugacity gives Heine's transformation.
 
-## Discrete teleparallel quantum cosmology
-URL: https://arxiv.org/abs/2612.51003v1
-Page: /papers/2612-51003/index.md
-
-We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\mathrm{T}(4)$. Localized Burgers fluxes through dual faces encode Weitzenböck torsion. In spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) spacetime, the projection of each Burgers vector onto its hinge vanishes. Nevertheless, retaining isotropic inter-hinge cross terms in the squared torsion trace yields a discrete action with the correct classical FLRW normalization. In minisuperspace, the intensive dual-plane Burgers flux is proportional to the canonical momentum conjugate to the extensive hinge area. Polymer regularization of this flux reproduces the form of the effective Friedmann equation of standard loop quantum cosmology without introducing an $\mathrm{SU}(2)$ connection. For ordinary matter, a quantum bounce replaces the Big Bang singularity. To describe local fluctuations beyond the homogeneous vacuum sector of the discrete Wheeler-DeWitt equation, we consider an ensemble of independent simplicial cells with areas uniformly distributed between the Planck area and the square of the present Hubble radius. Averaging zero-point torsion fluctuations over this ensemble suppresses the variance of the local expansion rate by a factor of approximately $10^{-122}$ relative to its value at the bounce. The residual variance scales inversely with the square of the horizon radius and can be of order $Λ/3$, depending on the lattice parameters. A covariant minimal-area regulator preserves vacuum Lorentz invariance at one loop. We estimate that the same coarse-graining suppresses both radiative Lorentz violation and quadratic photon dispersion in the expanding universe to levels well below current observational bounds.
-
-Summary: We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\mathrm{T}(4)$.
-
 ## Machine learning holomorphic modular forms via eta products
 URL: https://arxiv.org/abs/2612.39526v1
 Page: /papers/2612-39526/index.md
@@ -147,6 +139,14 @@ Page: /papers/2612-39526/index.md
 We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.
 
 Summary: We also provide explanations of classical arguments and algorithms for how one can do this exactly in simple cases, although the applicability of this method is soon overtaken by ML methods.
+
+## Discrete teleparallel quantum cosmology
+URL: https://arxiv.org/abs/2612.51003v1
+Page: /papers/2612-51003/index.md
+
+We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\mathrm{T}(4)$. Localized Burgers fluxes through dual faces encode Weitzenböck torsion. In spatially flat Friedmann-Lemaître-Robertson-Walker (FLRW) spacetime, the projection of each Burgers vector onto its hinge vanishes. Nevertheless, retaining isotropic inter-hinge cross terms in the squared torsion trace yields a discrete action with the correct classical FLRW normalization. In minisuperspace, the intensive dual-plane Burgers flux is proportional to the canonical momentum conjugate to the extensive hinge area. Polymer regularization of this flux reproduces the form of the effective Friedmann equation of standard loop quantum cosmology without introducing an $\mathrm{SU}(2)$ connection. For ordinary matter, a quantum bounce replaces the Big Bang singularity. To describe local fluctuations beyond the homogeneous vacuum sector of the discrete Wheeler-DeWitt equation, we consider an ensemble of independent simplicial cells with areas uniformly distributed between the Planck area and the square of the present Hubble radius. Averaging zero-point torsion fluctuations over this ensemble suppresses the variance of the local expansion rate by a factor of approximately $10^{-122}$ relative to its value at the bounce. The residual variance scales inversely with the square of the horizon radius and can be of order $Λ/3$, depending on the lattice parameters. A covariant minimal-area regulator preserves vacuum Lorentz invariance at one loop. We estimate that the same coarse-graining suppresses both radiative Lorentz violation and quadratic photon dispersion in the expanding universe to levels well below current observational bounds.
+
+Summary: We develop a formulation of quantum cosmology based on a simplicial discretization of teleparallel gravity, viewed as a gauge theory of the noncompact translation group $\mathrm{T}(4)$.
 
 ## BPS States and the Flow of Renormalization
 URL: https://arxiv.org/abs/2612.49049v1
@@ -268,13 +268,13 @@ Galaxy-scale strong lenses are commonly approximated by elliptical mass distribu
 
 Summary: The numerical accuracy of both approaches is investigated for the $m=1,3,4$ multipoles, and it is shown explicitly that the amplitudes of the Fourier terms can be constructed in a way that they are fully determined by the axis ratio $q$ and the mass density slope $γ$ of the underlying mass profile.
 
-## Agentic exploration of topological quantum matter
-URL: https://arxiv.org/abs/2612.49146v1
-Page: /papers/2612-49146/index.md
+## Four-point correlators with a double-particle operator from bubbling geometries
+URL: https://arxiv.org/abs/2612.47012v1
+Page: /papers/2612-47012/index.md
 
-Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.
+Holographic correlators with multi-particle operators contain valuable dynamical information about strongly coupled field theories that goes beyond the information in correlators of single-particle operators. We compute four-point correlators in strongly coupled four-dimensional $\mathcal{N}=4$ super Yang-Mills theory in which one operator is a half-BPS double particle, from light probes of Lin-Lunin-Maldacena (LLM) geometries. We do so at cubic order in the deformation of droplets with a single mode. The method requires neither five-point Witten diagrams nor a consistent truncation. We consider two LLM backgrounds, whose respective droplets are an ellipse and a threefold hypotrochoid. We obtain infinite families of supergravity correlators: two families for the ellipse, and five families for the hypotrochoid. In the single-particle basis, one of the ellipse families and four of the hypotrochoid families have non-vanishing Mellin amplitudes. The ellipse correlators agree precisely with a recent bootstrap result. We also verify that the hypotrochoid correlators agree with the double-particle limit of the respective five-point amplitudes, providing a joint test of those amplitudes and our method. In three families, the response of the ten-dimensional dilaton contains a disconnected part, in which one constituent of the double particle propagates freely to the fourth point. It is of the same order in $1/N$ as the connected part, and in two of these families it gives the entire Mellin amplitude. The disconnected part is the difference between the correlators with a single-trace and with a single-particle operator at the fourth point, so in de Donder-Lorentz gauge the dilaton response gives the Mellin amplitude of the correlator with the single-trace operator at that point.
 
-Summary: Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.
+Summary: We compute four-point correlators in strongly coupled four-dimensional $\mathcal{N}=4$ super Yang-Mills theory in which one operator is a half-BPS double particle, from light probes of Lin-Lunin-Maldacena (LLM) geometries.
 
 ## Conifold Cartography and Monodromy Staircases in the Flux Landscape
 URL: https://arxiv.org/abs/2612.31213v1
@@ -284,13 +284,13 @@ We develop scalable methods for constructing flux compactifications of Type IIB 
 
 Summary: Using JAXVacua, we find $251{,}678$ $F$-flat solutions with non-zero three-form flux through the vanishing cycle across $1{,}536$ coni-LCS limits with $h^{1,2}=2,3,4,5$.
 
-## Four-point correlators with a double-particle operator from bubbling geometries
-URL: https://arxiv.org/abs/2612.47012v1
-Page: /papers/2612-47012/index.md
+## Agentic exploration of topological quantum matter
+URL: https://arxiv.org/abs/2612.49146v1
+Page: /papers/2612-49146/index.md
 
-Holographic correlators with multi-particle operators contain valuable dynamical information about strongly coupled field theories that goes beyond the information in correlators of single-particle operators. We compute four-point correlators in strongly coupled four-dimensional $\mathcal{N}=4$ super Yang-Mills theory in which one operator is a half-BPS double particle, from light probes of Lin-Lunin-Maldacena (LLM) geometries. We do so at cubic order in the deformation of droplets with a single mode. The method requires neither five-point Witten diagrams nor a consistent truncation. We consider two LLM backgrounds, whose respective droplets are an ellipse and a threefold hypotrochoid. We obtain infinite families of supergravity correlators: two families for the ellipse, and five families for the hypotrochoid. In the single-particle basis, one of the ellipse families and four of the hypotrochoid families have non-vanishing Mellin amplitudes. The ellipse correlators agree precisely with a recent bootstrap result. We also verify that the hypotrochoid correlators agree with the double-particle limit of the respective five-point amplitudes, providing a joint test of those amplitudes and our method. In three families, the response of the ten-dimensional dilaton contains a disconnected part, in which one constituent of the double particle propagates freely to the fourth point. It is of the same order in $1/N$ as the connected part, and in two of these families it gives the entire Mellin amplitude. The disconnected part is the difference between the correlators with a single-trace and with a single-particle operator at the fourth point, so in de Donder-Lorentz gauge the dilaton response gives the Mellin amplitude of the correlator with the single-trace operator at that point.
+Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.
 
-Summary: We compute four-point correlators in strongly coupled four-dimensional $\mathcal{N}=4$ super Yang-Mills theory in which one operator is a half-BPS double particle, from light probes of Lin-Lunin-Maldacena (LLM) geometries.
+Summary: Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.
 
 ## An Applicability Criterion for Relativistic Fluids: From Multipole Dynamics to Neutrino Decoupling
 URL: https://arxiv.org/abs/2612.31233v1
@@ -476,14 +476,6 @@ Variational compression with matrix product operators (MPOs) is an established w
 
 Summary: Variational compression with matrix product operators (MPOs) is an established way to reduce depth in one-dimensional (1D) quantum circuits, but quasi-1D methods do not carry over at scale in two-dimensional (2D) circuits.
 
-## Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble
-URL: https://arxiv.org/abs/2612.45311v1
-Page: /papers/2612-45311/index.md
-
-We introduce a gauge-invariant return diagnostic for a one-dimensional random ensemble of chiral-current flavours. Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \(\mathcal R_{\rm c}=(I-P+Π)^{-1}-Π\). For the power-law profile \(w(r)=[1+(r/b)^{2α}]^{-1}\), the integrated connected return stays bounded for \(1/2<α<1\), grows as \(\ln M\) at \(α=1\), and grows as a power of \(M\) for \(α>1\). Direct diagonalization independently shows a flow from Gaussian-unitary level statistics and extended eigenvectors toward Poisson statistics and localization. A coherent Krylov resolvent detects loop phases discarded by the intensity kernel, and the time-averaged local quantum return gives the mean inverse participation ratio. We also relate the kernel's relaxation spectrum to a Markov reference for slow-drive Fisher information. For a weak, gauge-invariant density interaction, we derive an antisymmetrized orbital overlap tensor and show that its disjoint pair-transfer matrix elements set the initial slopes of the corresponding four-point Wick residuals. A four-mode benchmark separates phase-insensitive convolution non-Gaussianity from stabilizer purity in a fixed occupation frame. In the one-particle sector the ensemble-averaged stabilizer purity is \(6\E[I_2^2]-5\E[I_4]\). The second moment of the intensity resolvent starts to diverge at \(α=3/4\), within the extended regime.
-
-Summary: Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \(\mathcal R_{\rm c}=(I-P+Π)^{-1}-Π\).
-
 ## How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures
 URL: https://arxiv.org/abs/2612.47067v1
 Page: /papers/2612-47067/index.md
@@ -491,6 +483,14 @@ Page: /papers/2612-47067/index.md
 Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc
 
 Summary: We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported.
+
+## Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble
+URL: https://arxiv.org/abs/2612.45311v1
+Page: /papers/2612-45311/index.md
+
+We introduce a gauge-invariant return diagnostic for a one-dimensional random ensemble of chiral-current flavours. Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \(\mathcal R_{\rm c}=(I-P+Π)^{-1}-Π\). For the power-law profile \(w(r)=[1+(r/b)^{2α}]^{-1}\), the integrated connected return stays bounded for \(1/2<α<1\), grows as \(\ln M\) at \(α=1\), and grows as a power of \(M\) for \(α>1\). Direct diagonalization independently shows a flow from Gaussian-unitary level statistics and extended eigenvectors toward Poisson statistics and localization. A coherent Krylov resolvent detects loop phases discarded by the intensity kernel, and the time-averaged local quantum return gives the mean inverse participation ratio. We also relate the kernel's relaxation spectrum to a Markov reference for slow-drive Fisher information. For a weak, gauge-invariant density interaction, we derive an antisymmetrized orbital overlap tensor and show that its disjoint pair-transfer matrix elements set the initial slopes of the corresponding four-point Wick residuals. A four-mode benchmark separates phase-insensitive convolution non-Gaussianity from stabilizer purity in a fixed occupation frame. In the one-particle sector the ensemble-averaged stabilizer purity is \(6\E[I_2^2]-5\E[I_4]\). The second moment of the intensity resolvent starts to diverge at \(α=3/4\), within the extended regime.
+
+Summary: Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \(\mathcal R_{\rm c}=(I-P+Π)^{-1}-Π\).
 
 ## Statistical and numerical precision for scaling classical IQP training on GPUs
 URL: https://arxiv.org/abs/2612.35464v1
@@ -532,13 +532,13 @@ Near first-order dissipative phase transitions, rare switching between metastabl
 
 Summary: Parity symmetry suppresses the response linear in coherent displacements, giving rise to a quantum advantage: at fixed atomic inversion, the minimum initial photon number required for a small correction of the slow-mode amplitude scales quadratically with the correction for quantum states but linearly for classical states.
 
-## Supervised extrapolation of quantum many-body eigenstates with neural networks
-URL: https://arxiv.org/abs/2612.51148v1
-Page: /papers/2612-51148/index.md
+## Quantum Networks in Time
+URL: https://arxiv.org/abs/2612.46996v1
+Page: /papers/2612-46996/index.md
 
-Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.
+Quantum theory predicts correlations that no classical model can explain, both between distant particles and between measurements on one particle at different times. For distant particles, network nonlocality has shown that such correlations become far more constraining when independent sources are connected through joint measurements. For measurements in time, no comparable network picture exists. Here we introduce networks whose links run through time. Independent particles are measured once, stored, and later measured together, so that each particle carries information from the first measurement to the second. We show that the correlations of these temporal networks are determined by Jordan products of observables and states. Biased outcomes of the first measurements act as classical messages sent forward in time. When the outcomes are unbiased, temporal qubit links reproduce exactly the correlators of maximally entangled pairs, so that for qubits time by itself offers nothing beyond space. Assuming only the dimension of the stored particles and the independence of the devices, and without assuming noninvasive measurements, temporal networks certify that the stored particles held information in states that no classical memory of the same dimension can imitate. For two-level memories read with one fixed joint measurement, the standard star-network witness sees the quantum memories only in pairs, whereas the full statistics count them exactly. In small stars, a suitable fixed measurement reveals every qubit memory at any nonzero visibility of the links. Explicit bounds for biased, drifting and leaking devices make the certificates directly testable. Networks in time thus offer a natural way to certify that stored particles carry quantum information.
 
-Summary: As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.
+Summary: Networks in time thus offer a natural way to certify that stored particles carry quantum information.
 
 ## Photon-scattering suppression in fast multi-atom tweezer imaging
 URL: https://arxiv.org/abs/2612.45120v1
@@ -588,14 +588,6 @@ We investigate how static and spherically symmetric, asymptotically flat regular
 
 Summary: We investigate how static and spherically symmetric, asymptotically flat regular black holes with Minkowski core and $g_{tt}g_{rr}=-1$ violate the hypothesis of the Hawking--Penrose singularity theorem on convergence conditions.
 
-## A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data
-URL: https://arxiv.org/abs/2612.51144v1
-Page: /papers/2612-51144/index.md
-
-We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \mathrm{arcmin}^2$ with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the deficit of hot dust emission that most crucially distinguish LRDs from dust-reddened active galactic nuclei. Using spectroscopic coverage from Roman prism and grism, JWST NIRCam WFSS and NIRSpec PRISM, and Euclid NISP grism, we confirm redshifts for 14 of the 18 candidates. Four LRD candidates show evidence of broad H$α$ emission, while the remaining candidates are either too faint or lack H$α$ coverage for broad-line identification. At cosmic noon ($1<z<3$), the depth of the JWST NIRCam imaging allows us to trace the rest-frame optical luminosity function down to $M_{5500}=-19$ mag. For sources brighter than this limit, we measure preliminary completeness-corrected comoving number densities of $1.13^{+2.60}_{-0.94}\times10^{-6}$ $\mathrm{cMpc}^{-3}$ at $1\leq z<2$ and $11.28^{+6.37}_{-4.46}\times10^{-6}$ $\mathrm{cMpc}^{-3}$ at $2\leq z<3$. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.
-
-Summary: We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru.
-
 ## Thermoelastic Mayer's Relation: Exact Isobaric-to-Isochoric Transformation in Rubber Elasticity
 URL: https://arxiv.org/abs/2612.46891v1
 Page: /papers/2612-46891/index.md
@@ -603,6 +595,14 @@ Page: /papers/2612-46891/index.md
 Separating the entropic and energetic contributions to rubber elasticity requires the temperature derivative of the force at constant volume, whereas measurements are performed at constant pressure. We formulate the transformation between these conditions within macroscopic thermodynamics as a thermoelastic counterpart of Mayer's relation. The required correction obeys an exact closure relation with the differences between the isobaric and isochoric heat capacities and tangent stiffnesses, which fixes its magnitude but not its sign. Near the undeformed state, the sign is fixed by thermal expansion, making thermoelastic inversion compatible with purely entropic elasticity. Beyond isobaric data, the correction requires only the volume dependence of the force, expressed by a single exponent, equal to 1/3 in the classical Gaussian-network correction. We derive explicit formulas, exact at finite compressibility, for the neo-Hookean, Mooney--Rivlin, Yeoh, and Gent models. A reanalysis of the classical data of Anthony et al. for natural rubber removes the inversion and, for the volume dependence implied by the Yeoh model, yields a larger energetic fraction at large deformations than the conventional corrections.
 
 Summary: Beyond isobaric data, the correction requires only the volume dependence of the force, expressed by a single exponent, equal to 1/3 in the classical Gaussian-network correction.
+
+## Supervised extrapolation of quantum many-body eigenstates with neural networks
+URL: https://arxiv.org/abs/2612.51148v1
+Page: /papers/2612-51148/index.md
+
+Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.
+
+Summary: As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.
 
 ## Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories
 URL: https://arxiv.org/abs/2612.37571v1
@@ -652,14 +652,6 @@ We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PA
 
 Summary: We present a JWST/NIRCam imaging study of near-IR Br$α$, [Fe II], H$_2$, and PAH emission from the much-scrutinized multipolar planetary nebula (PN) NGC 2440.
 
-## Quantum Networks in Time
-URL: https://arxiv.org/abs/2612.46996v1
-Page: /papers/2612-46996/index.md
-
-Quantum theory predicts correlations that no classical model can explain, both between distant particles and between measurements on one particle at different times. For distant particles, network nonlocality has shown that such correlations become far more constraining when independent sources are connected through joint measurements. For measurements in time, no comparable network picture exists. Here we introduce networks whose links run through time. Independent particles are measured once, stored, and later measured together, so that each particle carries information from the first measurement to the second. We show that the correlations of these temporal networks are determined by Jordan products of observables and states. Biased outcomes of the first measurements act as classical messages sent forward in time. When the outcomes are unbiased, temporal qubit links reproduce exactly the correlators of maximally entangled pairs, so that for qubits time by itself offers nothing beyond space. Assuming only the dimension of the stored particles and the independence of the devices, and without assuming noninvasive measurements, temporal networks certify that the stored particles held information in states that no classical memory of the same dimension can imitate. For two-level memories read with one fixed joint measurement, the standard star-network witness sees the quantum memories only in pairs, whereas the full statistics count them exactly. In small stars, a suitable fixed measurement reveals every qubit memory at any nonzero visibility of the links. Explicit bounds for biased, drifting and leaking devices make the certificates directly testable. Networks in time thus offer a natural way to certify that stored particles carry quantum information.
-
-Summary: Networks in time thus offer a natural way to certify that stored particles carry quantum information.
-
 ## Temperature-gradient-driven domain walls: statistical fluctuations near the Curie temperature
 URL: https://arxiv.org/abs/2612.46908v1
 Page: /papers/2612-46908/index.md
@@ -667,6 +659,14 @@ Page: /papers/2612-46908/index.md
 We simulate thermally-driven domain wall (DW) motion in a cobalt nanowire using a stochastic Landau--Lifshitz--Gilbert equation in which the bath temperature is rescaled to correct for the finite cell size. We show that this model allows us to explore the DW dynamical properties near the Curie temperature, within a single theoretical framework and with fixed material parameters. The observed DW displacement varies approximately linearly with the temperature gradient at fixed mean temperature and depends on the Gilbert damping. Thanks to the temperature-rescaled model, we further explore the statistical distribution of the DW displacements. Its spread depends weakly on the temperature gradient and increases with the damping. Interestingly, it presents a nonmonotonic behavior with the nanowire width $w$, with a minimum near $w \approx 20\,\mathrm{nm}$. Finally, in wider wires, the DW first moves toward the cold end and then drifts toward the hot end. This transient coldward motion results from the torque exerted by the demagnetizing field.
 
 Summary: Its spread depends weakly on the temperature gradient and increases with the damping.
+
+## A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data
+URL: https://arxiv.org/abs/2612.51144v1
+Page: /papers/2612-51144/index.md
+
+We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \mathrm{arcmin}^2$ with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the deficit of hot dust emission that most crucially distinguish LRDs from dust-reddened active galactic nuclei. Using spectroscopic coverage from Roman prism and grism, JWST NIRCam WFSS and NIRSpec PRISM, and Euclid NISP grism, we confirm redshifts for 14 of the 18 candidates. Four LRD candidates show evidence of broad H$α$ emission, while the remaining candidates are either too faint or lack H$α$ coverage for broad-line identification. At cosmic noon ($1<z<3$), the depth of the JWST NIRCam imaging allows us to trace the rest-frame optical luminosity function down to $M_{5500}=-19$ mag. For sources brighter than this limit, we measure preliminary completeness-corrected comoving number densities of $1.13^{+2.60}_{-0.94}\times10^{-6}$ $\mathrm{cMpc}^{-3}$ at $1\leq z<2$ and $11.28^{+6.37}_{-4.46}\times10^{-6}$ $\mathrm{cMpc}^{-3}$ at $2\leq z<3$. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.
+
+Summary: We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru.
 
 ## Clifford(11,1) String Theory I: Geometry
 URL: https://arxiv.org/abs/2612.45301v1
@@ -724,14 +724,6 @@ A population of non-relativistic particles in the early universe may be expected
 
 Summary: Once a tower is populated, the challenge may thus be to end stasis.
 
-## The Thermodynamic Wheel
-URL: https://arxiv.org/abs/2612.51112v1
-Page: /papers/2612-51112/index.md
-
-We present a projective unification of equilibrium statistical thermodynamics based on Carlström's wheel algebra. For quantum systems with a finite, discrete energy spectrum, the physical manifold of canonical Gibbs states passes smoothly from positive to negative absolute temperatures across the infinite-temperature limit, where the real-valued temperature $T \in \mathbb{R}$ jumps discontinuously from $+\infty$ to $-\infty$. While switching to inverse temperature $β= 1/T$ removes this discontinuity, standard real arithmetic still leaves division by zero and indeterminate ratios such as $0/0$ and $\infty/\infty$ outside the algebraic formalism. Here we reformulate statistical thermodynamics on the real wheel $\mathbb{W}_{\mathbb{R}} = \mathbb{R} \cup \{\infty, \bot\}$, formed by taking the one-point (projective) compactification $S^{1} = \mathbb{R} \cup \{\infty\}$ of the real number line (``Bazarov's temperature circle,'' in the thermodynamical context) and adjoining an absorbing nullity element $\bot = 0/0$. In this structure, temperature and inverse temperature are involutive duals $β= /T$ and $T = /β$ (not to be confused with the usual multiplicative inverses $T^{-1}$ and $β^{-1}$) on a total algebra in which division is everywhere defined. The proposed formalism is illustrated on an interacting two-spin Ising dimer, and its algebraic limitations and extensions to complex temperatures are also discussed.
-
-Summary: While switching to inverse temperature $β= 1/T$ removes this discontinuity, standard real arithmetic still leaves division by zero and indeterminate ratios such as $0/0$ and $\infty/\infty$ outside the algebraic formalism.
-
 ## The Cost of Local Readout in Amplitude-Encoded Quantum Simulations
 URL: https://arxiv.org/abs/2612.35380v1
 Page: /papers/2612-35380/index.md
@@ -739,6 +731,14 @@ Page: /papers/2612-35380/index.md
 Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PDEs). However, extracting quantities of interest without reconstructing the complete solution remains a central challenge, as readout costs may diminish the potential quantum advantage. In this work, we formulate the local readout problem as the estimation of aggregated probability mass over a prescribed region of an amplitude-encoded quantum solution. We provide a theoretical and quantitative cost comparison of classical sampling, oracle-based probability aggregation, quantum amplitude estimation, and iterative quantum amplitude estimation with respect to prescribed accuracy $\varepsilon$ and confidence $1-δ$. The theoretical analysis establishes an improvement in the accuracy dependence from $\mathcal{O}(\varepsilon^{-2}\ln(2/δ))$ for sampling-based methods to $\mathcal{O}(\varepsilon^{-1}\ln(2/δ))$ for amplitude-estimation methods. To further investigate these costs, we implement a quantum transport solver in Qrisp and verify its behavior through state-vector simulations. Numerical experiments confirm the predicted scaling of the readout costs, while circuit-resource estimates account for the complete solver--readout workflow. The resulting execution-time estimates are compared with representative coherence times of superconducting quantum hardware. Our results highlight that improved asymptotic query complexity comes at the cost of increasingly deep coherent circuits and therefore does not necessarily imply a practical execution advantage.
 
 Summary: We provide a theoretical and quantitative cost comparison of classical sampling, oracle-based probability aggregation, quantum amplitude estimation, and iterative quantum amplitude estimation with respect to prescribed accuracy $\varepsilon$ and confidence $1-δ$.
+
+## The Thermodynamic Wheel
+URL: https://arxiv.org/abs/2612.51112v1
+Page: /papers/2612-51112/index.md
+
+We present a projective unification of equilibrium statistical thermodynamics based on Carlström's wheel algebra. For quantum systems with a finite, discrete energy spectrum, the physical manifold of canonical Gibbs states passes smoothly from positive to negative absolute temperatures across the infinite-temperature limit, where the real-valued temperature $T \in \mathbb{R}$ jumps discontinuously from $+\infty$ to $-\infty$. While switching to inverse temperature $β= 1/T$ removes this discontinuity, standard real arithmetic still leaves division by zero and indeterminate ratios such as $0/0$ and $\infty/\infty$ outside the algebraic formalism. Here we reformulate statistical thermodynamics on the real wheel $\mathbb{W}_{\mathbb{R}} = \mathbb{R} \cup \{\infty, \bot\}$, formed by taking the one-point (projective) compactification $S^{1} = \mathbb{R} \cup \{\infty\}$ of the real number line (``Bazarov's temperature circle,'' in the thermodynamical context) and adjoining an absorbing nullity element $\bot = 0/0$. In this structure, temperature and inverse temperature are involutive duals $β= /T$ and $T = /β$ (not to be confused with the usual multiplicative inverses $T^{-1}$ and $β^{-1}$) on a total algebra in which division is everywhere defined. The proposed formalism is illustrated on an interacting two-spin Ising dimer, and its algebraic limitations and extensions to complex temperatures are also discussed.
+
+Summary: While switching to inverse temperature $β= 1/T$ removes this discontinuity, standard real arithmetic still leaves division by zero and indeterminate ratios such as $0/0$ and $\infty/\infty$ outside the algebraic formalism.
 
 ## Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4
 URL: https://arxiv.org/abs/2612.35461v1
@@ -788,14 +788,6 @@ hBN is a promising surface for hosting single emitters, particularly for quantum
 
 Summary: Finally, the observation of a modification in the vibronic coupling of graphene quantum dots at specific surface sites paves the way to engineering their optical properties by controlling hBN defects.
 
-## Higgsless Argyres-Douglas SCFTs and non-rational VOAs
-URL: https://arxiv.org/abs/2612.47014v1
-Page: /papers/2612-47014/index.md
-
-We study the two-parameter family of four-dimensional $\mathcal N=2$ Argyres-Douglas (AD) theories $(A_{2s}, D_{(2s+1)m+1})$, which have trivial Higgs branches. We propose that their associated vertex operator algebras (VOAs) are given by the higher-rank generalizations of the doublet algebra, denoted $\mathcal A(C_s, 4m+2)$. We support this proposal by matching both types of central charges on the two sides and proving the exact equality between the proposed VOA vacuum supercharacter and the 4d Schur index computed from the $\mathcal N=1$ Lagrangian realization of $(A_{2s}, D_{(2s+1)m+1})$. We further propose closed-form candidate characters for the non-vacuum modules, encompassing both ordinary and logarithmic characters, and test them using modular linear differential equations. We also conjecture a closed-form expression for the Macdonald index and verify that it agrees with the result obtained from the $\mathcal N=1$ Lagrangian gauge integral. Our study of Higgsless Argyres-Douglas theories complements the Lagrangian case, with both pointing toward a potential unified framework for understanding Higgsless SCFTs.
-
-Summary: We study the two-parameter family of four-dimensional $\mathcal N=2$ Argyres-Douglas (AD) theories $(A_{2s}, D_{(2s+1)m+1})$, which have trivial Higgs branches.
-
 ## Anisotropic planetary fluids
 URL: https://arxiv.org/abs/2612.47107v1
 Page: /papers/2612-47107/index.md
@@ -803,6 +795,14 @@ Page: /papers/2612-47107/index.md
 We develop mathematical models of planetary fluids based on rational continuum mechanics. To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$. We derive thermodynamically consistent anisotropic viscous stress tensors and heat fluxes for both incompressible and compressible fluids, and we identify novel viscosity mechanisms not present in the ad hoc modifications. We then use the resulting anisotropic fluid models to formulate free boundary problems with shallow layers of fluid lying above a rigid rotating planetary body, with shallowness measured by a dimensionless parameter $\varepsilon >0$. To evaluate formal asymptotic limits as $\varepsilon\to 0$, we pull the free boundary problems back to a fixed vector bundle over an $\varepsilon$-independent domain. The limits split into three distinct regimes. Regimes (I) and (II) yield geometric PDE systems governed by covariant differential operators over the curved planetary surface: (I) an $O(1)$ gravity limit produces a system in which the free surface does not contribute a hydrostatic bulk force, while (II) an $O(\varepsilon^{-1})$ gravity limit over a gravitational equipotential restores this bulk contribution. Regime (III) executes a localized expanding-geometry limit over an effective geopotential surface, collapsing the geometric operators to recover a generalized Euclidean primitive system with an $f$-plane Coriolis approximation. Across all three limits, the free boundary formulation avoids the depth-integrated horizontal constraints and nonlocal Lagrange multipliers inherent to rigid lid models.
 
 Summary: To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$.
+
+## Higgsless Argyres-Douglas SCFTs and non-rational VOAs
+URL: https://arxiv.org/abs/2612.47014v1
+Page: /papers/2612-47014/index.md
+
+We study the two-parameter family of four-dimensional $\mathcal N=2$ Argyres-Douglas (AD) theories $(A_{2s}, D_{(2s+1)m+1})$, which have trivial Higgs branches. We propose that their associated vertex operator algebras (VOAs) are given by the higher-rank generalizations of the doublet algebra, denoted $\mathcal A(C_s, 4m+2)$. We support this proposal by matching both types of central charges on the two sides and proving the exact equality between the proposed VOA vacuum supercharacter and the 4d Schur index computed from the $\mathcal N=1$ Lagrangian realization of $(A_{2s}, D_{(2s+1)m+1})$. We further propose closed-form candidate characters for the non-vacuum modules, encompassing both ordinary and logarithmic characters, and test them using modular linear differential equations. We also conjecture a closed-form expression for the Macdonald index and verify that it agrees with the result obtained from the $\mathcal N=1$ Lagrangian gauge integral. Our study of Higgsless Argyres-Douglas theories complements the Lagrangian case, with both pointing toward a potential unified framework for understanding Higgsless SCFTs.
+
+Summary: We study the two-parameter family of four-dimensional $\mathcal N=2$ Argyres-Douglas (AD) theories $(A_{2s}, D_{(2s+1)m+1})$, which have trivial Higgs branches.
 
 ## Conformal bootstrap for Conformal Loop Ensembles
 URL: https://arxiv.org/abs/2612.41188v1
@@ -860,14 +860,6 @@ Given a positive integer r and a bipartite pure quantum state $|v\rangle$, we st
 
 Summary: An optimal approximant is obtained by truncating and then renormalizing the Schmidt decomposition when r = 1 or when the norm used to measure distance is the Euclidean norm.
 
-## Bows for bad theories: strata, frames, and impurity walls
-URL: https://arxiv.org/abs/2612.49020v1
-Page: /papers/2612-49020/index.md
-
-The Coulomb branch of a good three-dimensional $\mathcal{N}=4$ theory is a cone, and its strata tell us which theory governs each vacuum. For a bad theory the cone is lost, and the sphere partition function becomes a distribution: a sum of frames, each carrying Dirac delta functions. We argue that Cherkis bow varieties are the natural setting in which to understand both facts, for unitary quivers of type $A$. A bow is a configuration of three-branes suspended between five-branes, which act on four-dimensional $\mathcal{N}=4$ super-Yang--Mills as impurity walls. The three-dimensional theory is what the walls fuse into at low energies, and its moduli space is well defined whether or not the theory is good. The strata of a bow variety, known from the work of Nakajima--Takayama, identify the good theory that governs each vacuum and reproduce the decay of a bad quiver into good ones. We conjecture that the frames are the orbits of the global symmetry along which it is least broken, within each stratum. Physically, such an orbit is a family of vacua swept out by Goldstone modes, whose contributions are the delta functions. We verify the conjecture for the identity wall, for SQCD with any number of flavors (from good to evil), and for a sphere with three punctures in class $\mathcal{S}$.
-
-Summary: The Coulomb branch of a good three-dimensional $\mathcal{N}=4$ theory is a cone, and its strata tell us which theory governs each vacuum.
-
 ## On the First Return Time of the Linearly Edge Reinforced Random Walk
 URL: https://arxiv.org/abs/2612.47168v1
 Page: /papers/2612-47168/index.md
@@ -875,6 +867,14 @@ Page: /papers/2612-47168/index.md
 For the linearly edge reinforced random walk on $\mathbb{Z}^d$, we study the tail of the first return time distribution. We show that on $\mathbb{Z}$, the probability of no return to the starting point by time $n$ decays as $Θ(n^{-1/2})$, with the exponent independent of the initial edge weight $a>0$. It is well known that the linearly edge reinforced random walk can be represented as an annealed random walk in a random environment; our proof is based on a large-deviation analysis of the independent random environment for $\mathbb Z$. We also show that on $\mathbb{Z}^d, d \ge 2$, the probability of no return by time $n$ is upper bounded by $n^{-1/2 + o(1)}$ at small $a$.
 
 Summary: We show that on $\mathbb{Z}$, the probability of no return to the starting point by time $n$ decays as $Θ(n^{-1/2})$, with the exponent independent of the initial edge weight $a>0$.
+
+## Bows for bad theories: strata, frames, and impurity walls
+URL: https://arxiv.org/abs/2612.49020v1
+Page: /papers/2612-49020/index.md
+
+The Coulomb branch of a good three-dimensional $\mathcal{N}=4$ theory is a cone, and its strata tell us which theory governs each vacuum. For a bad theory the cone is lost, and the sphere partition function becomes a distribution: a sum of frames, each carrying Dirac delta functions. We argue that Cherkis bow varieties are the natural setting in which to understand both facts, for unitary quivers of type $A$. A bow is a configuration of three-branes suspended between five-branes, which act on four-dimensional $\mathcal{N}=4$ super-Yang--Mills as impurity walls. The three-dimensional theory is what the walls fuse into at low energies, and its moduli space is well defined whether or not the theory is good. The strata of a bow variety, known from the work of Nakajima--Takayama, identify the good theory that governs each vacuum and reproduce the decay of a bad quiver into good ones. We conjecture that the frames are the orbits of the global symmetry along which it is least broken, within each stratum. Physically, such an orbit is a family of vacua swept out by Goldstone modes, whose contributions are the delta functions. We verify the conjecture for the identity wall, for SQCD with any number of flavors (from good to evil), and for a sphere with three punctures in class $\mathcal{S}$.
+
+Summary: The Coulomb branch of a good three-dimensional $\mathcal{N}=4$ theory is a cone, and its strata tell us which theory governs each vacuum.
 
 ## Conformal reconstructions of scalar-tensor gravity
 URL: https://arxiv.org/abs/2612.41415v1
@@ -932,14 +932,6 @@ The agreement between the spectral correlations of a dynamical system and those 
 
 Summary: Our results demonstrate that random-ensemble spectral universality can emerge entirely within local, reversible classical many-body dynamics and establish spectral chaos as a universal chaos quantifier in systems with discrete phase space.
 
-## Worldsheet constructions and multiplet splitting in MSW theory
-URL: https://arxiv.org/abs/2612.41418v1
-Page: /papers/2612-41418/index.md
-
-An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states. We construct compact $(0,4)$ worldsheet models whose protected traces reproduce this genus for one unit of D4 charge on the quintic, sextic, octic and decantic. Locally the harmonic fields split into a universal multiplet, one hypermultiplet per complex deformation of the hyperplane, and left-moving chiral bosons. An auxiliary level-one current algebra keeps track of the integral fluxes that couple these sectors, and branching this current recovers the components of the genus at fixed D2 charge. The MSW string of decantic model is obtained from the degree-one F-theory string on $X_{18}$ by a $\mathbb{Z}_{2}$ gauging that is determined by a bisection. The sextic and octic strings are different finite quotients of one parent theory, while the trace of the quintic string contains a junction of Wilson lines. We select the finite actions by comparison with the polar terms and then prove the character identities by modularity. As a cross-check we expand the traces and use wall-crossing to recover higher-genus Gopakumar--Vafa invariants up to genus 111. Geometric transitions relate the field contents of the four strings. The decomposition of currents through topological modular form is also discussed.
-
-Summary: An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states.
-
 ## Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement
 URL: https://arxiv.org/abs/2612.47141v1
 Page: /papers/2612-47141/index.md
@@ -947,6 +939,14 @@ Page: /papers/2612-47141/index.md
 When unentangled parties repeat a test or a sender reuses a channel, entangling inputs across copies breaks multiplicativity of acceptance probabilities and additivity of output entropies. Pairing a channel or operator with its complex conjugate yields the strongest known violations, yet we prove that the separable support function $h_{\mathrm{sep}}$, the maximum separable expectation, is multiplicative across conjugate test pairs. For multipartite tests, this gives weak multiplicativity of $h_{\mathrm{sep}}$ with sharp exponent $1/2$, optimal threshold repetition, and direct $\mathsf{QMA}(k)$ amplification without a product test. Via integer output moments and interpolation, we settle Montanaro's question by establishing weak multiplicativity of maximum output Schatten $p$-norms and, equivalently, weak superadditivity of minimum output Rényi entropies for all $1<p\le\infty$. On conjugate channel pairs $\mathcal{N} \otimes \overline{\mathcal{N}}$, minimum output Rényi entropy is additive at integers $p \ge 2$ and infinity, while at and near $p = 1$ we disprove Hastings' two-letter conjecture with unbounded two-copy violations. Through complex interpolation, paired multiplicativity gives a lower bound on conditional entanglement of multipartite information (CEMI). This resolves Lancien and Winter's conjecture for any number of parties, bounding CEMI below by $1/4$ of the squared trace distance to separable states and separating it from squashed entanglement on antisymmetric states by a factor linear in dimension. Regularizing this bound gives an additive, strongly superadditive measure $B$, non-lockable on bipartite states, between CEMI and half the regularized relative entropy of entanglement. Random real projectors show that half the binary relative entropy gives both the optimal repetition exponent and the exact minimum of these measures at fixed acceptance.
 
 Summary: For multipartite tests, this gives weak multiplicativity of $h_{\mathrm{sep}}$ with sharp exponent $1/2$, optimal threshold repetition, and direct $\mathsf{QMA}(k)$ amplification without a product test.
+
+## Worldsheet constructions and multiplet splitting in MSW theory
+URL: https://arxiv.org/abs/2612.41418v1
+Page: /papers/2612-41418/index.md
+
+An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states. We construct compact $(0,4)$ worldsheet models whose protected traces reproduce this genus for one unit of D4 charge on the quintic, sextic, octic and decantic. Locally the harmonic fields split into a universal multiplet, one hypermultiplet per complex deformation of the hyperplane, and left-moving chiral bosons. An auxiliary level-one current algebra keeps track of the integral fluxes that couple these sectors, and branching this current recovers the components of the genus at fixed D2 charge. The MSW string of decantic model is obtained from the degree-one F-theory string on $X_{18}$ by a $\mathbb{Z}_{2}$ gauging that is determined by a bisection. The sextic and octic strings are different finite quotients of one parent theory, while the trace of the quintic string contains a junction of Wilson lines. We select the finite actions by comparison with the polar terms and then prove the character identities by modularity. As a cross-check we expand the traces and use wall-crossing to recover higher-genus Gopakumar--Vafa invariants up to genus 111. Geometric transitions relate the field contents of the four strings. The decomposition of currents through topological modular form is also discussed.
+
+Summary: An M5-brane wrapped on a four-dimensional hyperplane section of a Calabi--Yau threefold gives a string whose modified elliptic genus counts D4--D2--D0 bound states.
 
 ## Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures
 URL: https://arxiv.org/abs/2612.41369v1
@@ -1004,14 +1004,6 @@ The gravitational crossed product is a hyperfinite type II factor, which represe
 
 Summary: We present an argument based on the limitations of time keeping in the presence of gravity, and derive a toy model of a sequence $N$ energy level clocks, playing the role of reference frames, where we argue for the heuristic bound $N\lesssim \frac1{\sqrt G}$.
 
-## Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions
-URL: https://arxiv.org/abs/2612.45218v1
-Page: /papers/2612-45218/index.md
-
-Understanding the physical and mathematical origins of entanglement is a fundamental problem in the foundations of quantum theory. We show that, within the framework of general probabilistic theories, any pair of non-classical systems admits entanglement, even in infinite dimensions. More precisely, for two Archimedean order unit spaces, the minimal and maximal tensor products coincide if and only if at least one of the two state spaces is a Choquet simplex. Mathematically, this statement is known as Barker's conjecture, which had previously been settled only in finite dimensions by Aubrun, Lami, Palazuelos and Plávala. We prove it in full generality. Moreover, entanglement can always be detected by an entangled effect and an entangled state, both of rank 3. Taking one of the systems to be a finite-dimensional quantum system, we also show that the minimal and maximal operator system structures (OMIN and OMAX) on an Archimedean order unit space coincide only when its state space is a Choquet simplex, which answers an open question in operator system theory. The proof rests on two ingredients: the non-additivity of the Riesz--Kantorovich formula when extended to general ordered vector spaces, and the existence of the nonlocal phenomenon of steering in a generalized form that allows post-selection.
-
-Summary: Moreover, entanglement can always be detected by an entangled effect and an entangled state, both of rank 3.
-
 ## Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story
 URL: https://arxiv.org/abs/2612.37680v1
 Page: /papers/2612-37680/index.md
@@ -1019,6 +1011,14 @@ Page: /papers/2612-37680/index.md
 We revisit the wave function transformation relating the holomorphic limits of the topological string partition function in different frames. Working in the big moduli space, we formulate it rigorously as an operation on formal power series, and recast the perturbative solution of the holomorphic anomaly equations in this framework. In the non-perturbative sector, we show that the differential operator conjectured in previous works to realize the action of the pointed alien derivative is covariant with regard to the wave function transformation. Introducing a class of resurgent series depending on parameters in a locally uniform manner, we furthermore show that for this class, the pointed alien derivative commutes with the wave function transformation. These results together, assuming the topological string partition function lies in this class, imply that if the pointed alien derivative of the partition function is given by this differential operator in one frame, then this is the case in every frame. This reduces the conjectured resurgent structure to its form in a frame adapted to the singularity, in which the operator acts by multiplication. A corollary of our result, under the same assumptions, is that the location of the singularities in the Borel plane, and the associated Stokes constants, coincide for the non-holomorphic partition function, for each of its holomorphic limits, and even for the generating function of the holomorphic ambiguities.
 
 Summary: This reduces the conjectured resurgent structure to its form in a frame adapted to the singularity, in which the operator acts by multiplication.
+
+## Every pair of non-classical systems is entangleable: Barker's conjecture in infinite dimensions
+URL: https://arxiv.org/abs/2612.45218v1
+Page: /papers/2612-45218/index.md
+
+Understanding the physical and mathematical origins of entanglement is a fundamental problem in the foundations of quantum theory. We show that, within the framework of general probabilistic theories, any pair of non-classical systems admits entanglement, even in infinite dimensions. More precisely, for two Archimedean order unit spaces, the minimal and maximal tensor products coincide if and only if at least one of the two state spaces is a Choquet simplex. Mathematically, this statement is known as Barker's conjecture, which had previously been settled only in finite dimensions by Aubrun, Lami, Palazuelos and Plávala. We prove it in full generality. Moreover, entanglement can always be detected by an entangled effect and an entangled state, both of rank 3. Taking one of the systems to be a finite-dimensional quantum system, we also show that the minimal and maximal operator system structures (OMIN and OMAX) on an Archimedean order unit space coincide only when its state space is a Choquet simplex, which answers an open question in operator system theory. The proof rests on two ingredients: the non-additivity of the Riesz--Kantorovich formula when extended to general ordered vector spaces, and the existence of the nonlocal phenomenon of steering in a generalized form that allows post-selection.
+
+Summary: Moreover, entanglement can always be detected by an entangled effect and an entangled state, both of rank 3.
 
 ## New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes
 URL: https://arxiv.org/abs/2612.47182v1
@@ -1076,14 +1076,6 @@ Heralding the arrival of photonic qubits at remote quantum memories is a crucial
 
 Summary: For a four-link repeater with 32 dB loss per arm and a pair generation probability of 0.02 per trial, we find that a false herald probability of $10^{-3}$ reduces the detected rate by nearly five orders of magnitude, even with unlimited memory capacity and no retrieval decay.
 
-## Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\mathrm{spec} \sim 7.5-14.5$ from full-depth JWST/MIRI imaging
-URL: https://arxiv.org/abs/2612.47134v1
-Page: /papers/2612-47134/index.md
-
-We characterise the stellar mass assembly of galaxies during the first $\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\mathrm{UV}$). The spectroscopic redshifts prevent a single photometric band from mixing line dominated and continuum only measurements, ensuring the correct interpretation of the observed colours. We find that the normalisation of the $M_*-M_\mathrm{UV}$ relation shows no significant evolution across $z \sim 7.5-14.5$ and lies up to $\sim 1.0$ dex below the published JWST relations that reach $M_\mathrm{UV} = -20$. Adding archival NIRSpec H$β$ and [OIII]$λλ$4959,5007 fluxes to our stacked spectral energy distribution fits at $z \lesssim 9$ reduces the spread in stellar mass at $M_\mathrm{UV} = -20$ across star-formation histories (SFHs) by $\sim 25-45$%. At these redshifts, the $M_*-L_\mathrm{UV}$ slopes of the stacks remain within $1σ$ of unity under four SFHs, with or without line constraints. The dust-corrected UV-based specific star-formation rate shows no significant evolution with cosmic time at $\sim 33\,\mathrm{Gyr}^{-1}$ and is higher than the specific halo mass accretion rate at $z \lesssim 10$. These results suggest that the stellar mass per unit UV luminosity of early galaxies is established by $z \sim 14$ within the uncertainties, and more securely by $z \sim 10$, with young, bursty star formation dominating the observed light, although outshining allows an older underlying component.
-
-Summary: We characterise the stellar mass assembly of galaxies during the first $\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields.
-
 ## Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d
 URL: https://arxiv.org/abs/2612.39546v1
 Page: /papers/2612-39546/index.md
@@ -1091,6 +1083,14 @@ Page: /papers/2612-39546/index.md
 We construct a Fradkin--Kadanoff map for $(2+1)$d clock models with $\mathbb Z_N$ row and column symmetries. The row-wise map $\mathrm{FK}_x$ parafermionizes the row symmetries and leaves the column symmetries bosonic. Exchanging the axes gives $\mathrm{FK}_y$. On a finite spatial torus, $\mathrm{FK}_x$ preserves the charges and the column twist differences, while neighboring row charges shift the row twist differences. The matched sectors have equal partition functions. With flat subsystem backgrounds, the parafermionic partition function is a weighted sum of bosonic partition functions. Its phase is a sum of $(1+1)$d phases, one per row, on the holonomies allowed by the global subsystem constraints. We then study the Kramers--Wannier duality obtained by gauging the row and column subsystem symmetries and derive the fusion rules of its non-invertible operators and defects. We apply these constructions to plaquette clock and quartic parafermion models and analyze the self-duality of the latter. At the self-dual point of the plaquette clock model, the lowest charged gap equals the minimum cost of a nonzero twist. If this sector exchange persists in the infrared, a gapped phase with invertible response cannot preserve the subsystem symmetries, Kramers--Wannier duality and site-centered inversion together on a torus with an even side. In the subsystem symmetry topological field theory, Kramers--Wannier duality changes the symmetry boundary. With the physical boundary fixed, the Fradkin--Kadanoff boundary states reproduce the lattice partition-function relation.
 
 Summary: We construct a Fradkin--Kadanoff map for $(2+1)$d clock models with $\mathbb Z_N$ row and column symmetries.
+
+## Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\mathrm{spec} \sim 7.5-14.5$ from full-depth JWST/MIRI imaging
+URL: https://arxiv.org/abs/2612.47134v1
+Page: /papers/2612-47134/index.md
+
+We characterise the stellar mass assembly of galaxies during the first $\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\mathrm{UV}$). The spectroscopic redshifts prevent a single photometric band from mixing line dominated and continuum only measurements, ensuring the correct interpretation of the observed colours. We find that the normalisation of the $M_*-M_\mathrm{UV}$ relation shows no significant evolution across $z \sim 7.5-14.5$ and lies up to $\sim 1.0$ dex below the published JWST relations that reach $M_\mathrm{UV} = -20$. Adding archival NIRSpec H$β$ and [OIII]$λλ$4959,5007 fluxes to our stacked spectral energy distribution fits at $z \lesssim 9$ reduces the spread in stellar mass at $M_\mathrm{UV} = -20$ across star-formation histories (SFHs) by $\sim 25-45$%. At these redshifts, the $M_*-L_\mathrm{UV}$ slopes of the stacks remain within $1σ$ of unity under four SFHs, with or without line constraints. The dust-corrected UV-based specific star-formation rate shows no significant evolution with cosmic time at $\sim 33\,\mathrm{Gyr}^{-1}$ and is higher than the specific halo mass accretion rate at $z \lesssim 10$. These results suggest that the stellar mass per unit UV luminosity of early galaxies is established by $z \sim 14$ within the uncertainties, and more securely by $z \sim 10$, with young, bursty star formation dominating the observed light, although outshining allows an older underlying component.
+
+Summary: We characterise the stellar mass assembly of galaxies during the first $\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $μ$m, combining all publicly available observations and 1.1-4.4 $μ$m NIRCam imaging across six legacy fields.
 
 ## Sensitivity of transverse-momentum-differential radial-flow fluctuations to partonic scattering dynamics
 URL: https://arxiv.org/abs/2612.45287v1
@@ -1148,14 +1148,6 @@ We construct the primitive gates for simulations of pure SU(3) gauge theory with
 
 Summary: We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $Σ(36\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$).
 
-## Correlators in Two Holographic Ensembles
-URL: https://arxiv.org/abs/2612.45253v1
-Page: /papers/2612-45253/index.md
-
-We study how the choice of holographic ensemble, fixing either the flux quantum $N$ or its conjugate holonomy $μ$, affects local correlators. On $\mathrm{AdS}_4\times S^7/\mathbb Z_k$ we compute the two-point function of metric fluctuations, corresponding on the boundary to the stress-tensor two-point function in the canonical and grand canonical ensemble. In this case the difference between ensembles comes at order $(L/\ell_p)^0$, and arises from two one-loop diagrams involving a collective holonomy mode. The same diagrams correct the cubic graviton vertex. We reproduce the first two subleading corrections from the bulk in agreement with ABJM localization. Connected four-point functions distinguish the ensembles already at tree level, when a single holonomy line can join two quadratic vertices. At fixed $μ$, rank fluctuations lead to a violation of cluster decomposition. Requiring cluster decomposition at fixed $N$ imposes nontrivial constraints on the grand canonical correlators. We show that the ensemble differences at the orders studied here leave the eleven-dimensional flat-space amplitude unchanged.
-
-Summary: On $\mathrm{AdS}_4\times S^7/\mathbb Z_k$ we compute the two-point function of metric fluctuations, corresponding on the boundary to the stress-tensor two-point function in the canonical and grand canonical ensemble.
-
 ## Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates
 URL: https://arxiv.org/abs/2612.47042v1
 Page: /papers/2612-47042/index.md
@@ -1163,6 +1155,14 @@ Page: /papers/2612-47042/index.md
 With single-qubit gates and two-qubit controlled gates, exact three-qubit synthesis without ancillas requires at least 11 entangling steps in the worst case. We show that eight entangling steps suffice when the three pairwise $ZZ$ couplings can act simultaneously with independently tunable angles. Our Coplanar-$ZZ$ Decomposition (CZZD) realizes every $U\in\mathrm{SU}(8)$ exactly without ancillas. By choosing suitable bases and coplanar rotation axes, we fold one two-qubit rotation from each outer block of the cosine--sine decomposition into the middle block. The fixed circuit uses 63 real parameters, matching the dimension of $\mathrm{SU}(8)$. Given a sufficiently accurate $O(p)$-bit input, our deterministic compiler attains an operator-norm error below $2^{-p}$ in $\widetilde O(p)$ bit operations without numerical optimization. The encoding uses $63p+O(\log(p+1))$ bits, with an optimal leading term. For $n\ge3$, recursive synthesis uses at most $4^{n-1}-2^n$ calls to a three-qubit parallel-$ZZ$ layer. We simulated Haar-random three-qubit targets at a reference two-qubit error rate of $0.5\%$. Compared with serial Block-ZXZ, CZZD reduced the median average gate infidelity by $41.32\%$ for trapped ions and $20.26\%$ for neutral atoms.
 
 Summary: With single-qubit gates and two-qubit controlled gates, exact three-qubit synthesis without ancillas requires at least 11 entangling steps in the worst case.
+
+## SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits
+URL: https://arxiv.org/abs/2612.31147v1
+Page: /papers/2612-31147/index.md
+
+We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program. Both $L_\mathrm{[CII]}$ and $L_\mathrm{[OIII]}$ increase with the total (UV+infrared) star formation rate (SFR), but fall below the extrapolations of the local relations at $\mathrm{SFR}\gtrsim100\ M_\odot\ \mathrm{yr^{-1}}$, which corresponds to the FIR line deficits seen in luminous galaxies. No such flattening is seen against SFRs derived from UV luminosities alone, supporting the scenario that the dust absorbs the UV photons in obscured star-forming regions, resulting in line deficits. The $L_\mathrm{[OIII]}/L_\mathrm{[CII]}$ ratios of the high-redshift galaxies are systematically higher than those of the local galaxies at a given SFR, and clearly anti-correlate with SFR. For the three brightest targets, we further observe [OI]145$μ$m, [NII]122$μ$m, [NII]205$μ$m, and CO, detecting [OI]145$μ$m in two of them and two CO transitions in one. Using scaling relations between the SFR, stellar mass, metallicity, and ionization parameter from recent JWST observations, we find that the redshift evolution of the $L_\mathrm{[OIII]}/L_\mathrm{[CII]}$ ratio at a given SFR can be explained mainly by the increase of the ionization parameter, with minor contributions from metallicity and C/O. The anti-correlation with SFR is also reproduced by the SFR dependence of the ionization parameter, consistent with the anti-correlation between $L_\mathrm{[OIII]}/L_\mathrm{[OI]145}$ and SFR.
+
+Summary: We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program.
 
 ## M2/M5-brane indices on orbifolds
 URL: https://arxiv.org/abs/2612.41172v1
@@ -1220,14 +1220,6 @@ MeerKAT surveys of the atomic hydrogen (HI) content of galaxies, such as the Mee
 
 Summary: Using published MIGHTEE-HI catalogues, we create mock samples of HI galaxies from the Simba and Simba-C high-resolution and 100 $h^{-1}$Mpc boxes, and the COLIBRE L200m6 simulation box, and construct mock spectral-line 21-cm data cubes with the Mock Observation Cubes of HI (MOCHI) tool.
 
-## Wall Crossing and Refined Kontsevich-Soibelman Operator
-URL: https://arxiv.org/abs/2612.47189v1
-Page: /papers/2612-47189/index.md
-
-In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\CN=2$ superconformal field theories which admit a source/sink chamber. The trace of the refinement was shown to correctly reproduce the Macdonald index for a large class of theories. In this paper, we propose a refinement in any chamber of a theory which admits a source/sink chamber. We show that it is invariant under crossing walls of marginal stability given that no BPS rays cross the half-plane in complex $Z_u(γ)$ plane corresponding to the source/sink BPS quiver as we cross the wall. This provides evidence in favor of the claim that the refined Kontsevich-Soibelman operator, if it exists, is a wall-crossing invariant. As a corollary we conjecture new formulas for Macdonald index of $(A_1,\mathfrak{g})$ Argyres-Douglas theories. We also demonstrate the invariance of the refined Kontsevich-Soibelman operator for many nonconformal Lagrangian theories.
-
-Summary: In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\CN=2$ superconformal field theories which admit a source/sink chamber.
-
 ## The Spectrum of Strings on $AdS_5\times S^5$
 URL: https://arxiv.org/abs/2612.45004v1
 Page: /papers/2612-45004/index.md
@@ -1235,6 +1227,14 @@ Page: /papers/2612-45004/index.md
 We solve the spectral problem of light strings in $AdS_5\times S^5$ in a systematic expansion at large 't Hooft coupling. The quantum spectral curve of planar $\mathcal N=4$ SYM has a strong coupling limit, in which each state is represented by a pair of polynomials$\unicode{x2013}$the limits of Fredholm determinants. The polynomials satisfy a finite set of algebraic equations, their zeros give the energy, and the corrections to both follow order by order from linear equations. We find the dimension of the Konishi operator analytically to tenth order and those of a few thousand other states to fifth order. With angular momentum on $S^5$ the states at each excitation level combine into algebraic curves, and varying also the spin or twist joins these into surfaces, whose slices include the Regge trajectories. A similar formalism applies to strings on $AdS_3\times S^3\times T^4$ and to ABJM theory, and we provide new data on the spectrum of these theories.
 
 Summary: We solve the spectral problem of light strings in $AdS_5\times S^5$ in a systematic expansion at large 't Hooft coupling.
+
+## Correlators in Two Holographic Ensembles
+URL: https://arxiv.org/abs/2612.45253v1
+Page: /papers/2612-45253/index.md
+
+We study how the choice of holographic ensemble, fixing either the flux quantum $N$ or its conjugate holonomy $μ$, affects local correlators. On $\mathrm{AdS}_4\times S^7/\mathbb Z_k$ we compute the two-point function of metric fluctuations, corresponding on the boundary to the stress-tensor two-point function in the canonical and grand canonical ensemble. In this case the difference between ensembles comes at order $(L/\ell_p)^0$, and arises from two one-loop diagrams involving a collective holonomy mode. The same diagrams correct the cubic graviton vertex. We reproduce the first two subleading corrections from the bulk in agreement with ABJM localization. Connected four-point functions distinguish the ensembles already at tree level, when a single holonomy line can join two quadratic vertices. At fixed $μ$, rank fluctuations lead to a violation of cluster decomposition. Requiring cluster decomposition at fixed $N$ imposes nontrivial constraints on the grand canonical correlators. We show that the ensemble differences at the orders studied here leave the eleven-dimensional flat-space amplitude unchanged.
+
+Summary: On $\mathrm{AdS}_4\times S^7/\mathbb Z_k$ we compute the two-point function of metric fluctuations, corresponding on the boundary to the stress-tensor two-point function in the canonical and grand canonical ensemble.
 
 ## Carroll Matter(s)
 URL: https://arxiv.org/abs/2612.45228v1
@@ -1292,14 +1292,6 @@ Weak dephasing can either enhance or suppress the staggered magnetization remain
 
 Summary: After three kicks, the local response at any spin depends on at most 13 sites, so counting boundary and interior neighborhoods yields the exact lattice-size dependence of the spatial mean.
 
-## SERENADE. I. ALMA Census of Far-Infrared Emission Lines at $z=4-14$: Origins of the High [OIII]88$μ$m/[CII]158$μ$m Ratios and the Line Deficits
-URL: https://arxiv.org/abs/2612.31147v1
-Page: /papers/2612-31147/index.md
-
-We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program. Both $L_\mathrm{[CII]}$ and $L_\mathrm{[OIII]}$ increase with the total (UV+infrared) star formation rate (SFR), but fall below the extrapolations of the local relations at $\mathrm{SFR}\gtrsim100\ M_\odot\ \mathrm{yr^{-1}}$, which corresponds to the FIR line deficits seen in luminous galaxies. No such flattening is seen against SFRs derived from UV luminosities alone, supporting the scenario that the dust absorbs the UV photons in obscured star-forming regions, resulting in line deficits. The $L_\mathrm{[OIII]}/L_\mathrm{[CII]}$ ratios of the high-redshift galaxies are systematically higher than those of the local galaxies at a given SFR, and clearly anti-correlate with SFR. For the three brightest targets, we further observe [OI]145$μ$m, [NII]122$μ$m, [NII]205$μ$m, and CO, detecting [OI]145$μ$m in two of them and two CO transitions in one. Using scaling relations between the SFR, stellar mass, metallicity, and ionization parameter from recent JWST observations, we find that the redshift evolution of the $L_\mathrm{[OIII]}/L_\mathrm{[CII]}$ ratio at a given SFR can be explained mainly by the increase of the ionization parameter, with minor contributions from metallicity and C/O. The anti-correlation with SFR is also reproduced by the SFR dependence of the ionization parameter, consistent with the anti-correlation between $L_\mathrm{[OIII]}/L_\mathrm{[OI]145}$ and SFR.
-
-Summary: We present an ALMA census of the [OIII]88$μ$m and/or [CII]158$μ$m emission lines from 74 galaxies at $z=4-14$, including 18 UV-luminous galaxies at $z=5.8-6.3$ newly observed in the SERENADE program.
-
 ## Multiscale First-Principles Framework for Superconductivity at Finite Temperature
 URL: https://arxiv.org/abs/2612.45240v1
 Page: /papers/2612-45240/index.md
@@ -1307,6 +1299,14 @@ Page: /papers/2612-45240/index.md
 Predictive simulations of superconducting heterostructures require reconciling mesoscopic length scales and sub-meV energy resolution with an atomistic description of interfacial electronic structure. Here, we develop a scalable first-principles framework for finite-temperature superconductivity that exploits the exponential localization of Wannier functions to integrate density-functional theory, pairing interactions coarse-grained from Migdal-Eliashberg theory, self-consistent Bogoliubov-de Gennes calculations, and real-space dynamical embedding. This approach enables atomistic simulations of strongly hybridized interfaces coupled to macroscopic superconducting substrates. After validating the method for bulk Nb, we investigate the superconducting proximity effect in heterostructures between Nb and the topological insulator Bi$_2$Te$_3$. We resolve the spatial evolution of induced singlet and triplet correlations and identify distinct superconducting energy scales consistent with the different effective couplings of bulk-derived and topological surface states to the parent superconductor. We further demonstrate that the emergence of extended electronic states upon electron doping can enhance by orders of magnitude proximity-induced superconducting correlations and associated energy scales. Comparison with tunneling spectroscopy experiments provides microscopic insight into the interplay between carrier density, interfacial electronic structure, and thermal broadening in determining the observed superconducting signatures. Our framework extends the reach of microscopic theories of superconductivity to complex heterostructures, enabling predictive, self-consistent simulations across disparate length and energy scales.
 
 Summary: After validating the method for bulk Nb, we investigate the superconducting proximity effect in heterostructures between Nb and the topological insulator Bi$_2$Te$_3$.
+
+## Wall Crossing and Refined Kontsevich-Soibelman Operator
+URL: https://arxiv.org/abs/2612.47189v1
+Page: /papers/2612-47189/index.md
+
+In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\CN=2$ superconformal field theories which admit a source/sink chamber. The trace of the refinement was shown to correctly reproduce the Macdonald index for a large class of theories. In this paper, we propose a refinement in any chamber of a theory which admits a source/sink chamber. We show that it is invariant under crossing walls of marginal stability given that no BPS rays cross the half-plane in complex $Z_u(γ)$ plane corresponding to the source/sink BPS quiver as we cross the wall. This provides evidence in favor of the claim that the refined Kontsevich-Soibelman operator, if it exists, is a wall-crossing invariant. As a corollary we conjecture new formulas for Macdonald index of $(A_1,\mathfrak{g})$ Argyres-Douglas theories. We also demonstrate the invariance of the refined Kontsevich-Soibelman operator for many nonconformal Lagrangian theories.
+
+Summary: In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\CN=2$ superconformal field theories which admit a source/sink chamber.
 
 ## Complex-Plane Resonance Statistics Reveal Hidden Time-Reversal Symmetry Breaking in Open Chaotic Systems
 URL: https://arxiv.org/abs/2612.37557v1
@@ -1364,14 +1364,6 @@ The photon-number fluctuations of bright squeezed vacuum (BSV) can strongly infl
 
 Summary: As the pump bunching increases, the THz second-order intensity correlation function $g_T^{(2)}$ rises from 1.5 to 11.3 and is broadly consistent with predictions from the second- and fourth-order photon-number moments of the pump.
 
-## Page entanglement without ergodicity: exact results for sparse and multifractal random states
-URL: https://arxiv.org/abs/2612.47155v1
-Page: /papers/2612-47155/index.md
-
-In this work, we compute the entanglement of random non-ergodic fractal states, extending the results of [Phys. Rev. Lett. 124, 200602 (2020)]. For sparse random pure states, which are random on a support of $N^D$ out of $N$ configurations, and a generic bipartition, $N_A = N^{1/s}$, the state is almost maximally entangled, as Haar-random states, for $D > 1/s$, i.e. as long as its support is larger than the smaller subsystem, while for $D < 1/s$ its entanglement is bounded by the support. For instance, for a bipartition into two halves, $s = 2$, the Rényi entropies are $S_q \simeq \log N_A - \log C_q/(q-1)$ for $D > 1/2$, where $C_q$ are the Catalan numbers, and $S_q \simeq D \log N - \log q!/(q-1)$ for $D < 1/2$. Correspondingly, the entanglement spectrum crosses over from the Marchenko-Pastur law to an exponential distribution, and the von Neumann entropy from the Page value, $\log N_A - 1/2$, to $\simeq D \log N$, up to a constant set by the distribution of the amplitudes. Above the threshold, the entanglement is universal, i.e. independent of the distribution of the amplitudes, so that fractality is invisible to it. We then generalize these results to multifractal states, characterized by a set of fractal dimensions $D_q$, for which the purity interpolates between the Page value and the inverse participation ratio, $\mathbb{E}\, I_q \simeq C_q N_A^{-(q-1)} + \mathbb{E}\, \mathrm{IPR}_q$, with a threshold at $D_q = 1/2$ for the Rényi entropy of order $q$. Finally, we apply our results to the long-time saturation value of the entanglement of multifractal product states evolved by random permutation circuits.
-
-Summary: 124, 200602 (2020)].
-
 ## Radio and Far-Infrared Properties of Two Green Pea Galaxies: qIR in Local Analogues of High-z Star-Forming Galaxies
 URL: https://arxiv.org/abs/2612.46976v1
 Page: /papers/2612-46976/index.md
@@ -1379,6 +1371,14 @@ Page: /papers/2612-46976/index.md
 Green pea galaxies (GPs) are among the closest analogues of the compact star-forming galaxies that reionized the Universe, yet their radio continuum properties remain poorly characterized. Existing studies report a stacked radio deficit and a general radio suppression, but rely on indirect star-formation calibrations and lack a detailed radio spectral decomposition leading to a gap in the physical mechanisms driving this deficit. We present a well-sampled ($0.15-10$~GHz) radio spectral energy distribution (rc-SED) of the bright GP J0749+33 ($z=0.273$), built from new uGMRT Band-3 ($0.40$~GHz) and Band-5 ($1.25$~GHz) imaging together with LOFAR, legacy GMRT, VLASS, and archival VLA C- and X-band observations. A Bayesian thermal/non-thermal decomposition shows the rc-SED is well described by a single synchrotron power law with a canonical index, $α_\mathrm{nth} = -0.77^{+0.05}_{-0.08}$, and a low thermal fraction ($\lesssim 25\%$ at $1$~GHz; $3σ$). We derive an equipartition magnetic field of $\sim60~μ$G, an order of magnitude above the Milky Way, and a radio-based star-formation rate (SFR $\sim100~M_\odot\,\mathrm{yr^{-1}}$) nearly twice the optical--UV value, indicating that the dust-free radio recovers obscured star formation. Combining the decomposed radio luminosity with a directly measured far-infrared luminosity yields $q_\mathrm{TIR} \approx 2.6$, the first direct far-infrared--radio correlation measurement for a green pea, placing J0749+33 on the local correlation and ruling out both an AGN-powered radio excess and large radio deficit. A second GP, J0926+44, is also star-formation-powered, its flatter spectrum consistent with either a flat synchrotron slope or low-frequency free-free absorption. Our study suggests that in local analogues of reionization-era galaxies with moderate to high-SFR the radio luminosity remains a reliable dust-free SFR tracer.
 
 Summary: We present a well-sampled ($0.15-10$~GHz) radio spectral energy distribution (rc-SED) of the bright GP J0749+33 ($z=0.273$), built from new uGMRT Band-3 ($0.40$~GHz) and Band-5 ($1.25$~GHz) imaging together with LOFAR, legacy GMRT, VLASS, and archival VLA C- and X-band observations.
+
+## Page entanglement without ergodicity: exact results for sparse and multifractal random states
+URL: https://arxiv.org/abs/2612.47155v1
+Page: /papers/2612-47155/index.md
+
+In this work, we compute the entanglement of random non-ergodic fractal states, extending the results of [Phys. Rev. Lett. 124, 200602 (2020)]. For sparse random pure states, which are random on a support of $N^D$ out of $N$ configurations, and a generic bipartition, $N_A = N^{1/s}$, the state is almost maximally entangled, as Haar-random states, for $D > 1/s$, i.e. as long as its support is larger than the smaller subsystem, while for $D < 1/s$ its entanglement is bounded by the support. For instance, for a bipartition into two halves, $s = 2$, the Rényi entropies are $S_q \simeq \log N_A - \log C_q/(q-1)$ for $D > 1/2$, where $C_q$ are the Catalan numbers, and $S_q \simeq D \log N - \log q!/(q-1)$ for $D < 1/2$. Correspondingly, the entanglement spectrum crosses over from the Marchenko-Pastur law to an exponential distribution, and the von Neumann entropy from the Page value, $\log N_A - 1/2$, to $\simeq D \log N$, up to a constant set by the distribution of the amplitudes. Above the threshold, the entanglement is universal, i.e. independent of the distribution of the amplitudes, so that fractality is invisible to it. We then generalize these results to multifractal states, characterized by a set of fractal dimensions $D_q$, for which the purity interpolates between the Page value and the inverse participation ratio, $\mathbb{E}\, I_q \simeq C_q N_A^{-(q-1)} + \mathbb{E}\, \mathrm{IPR}_q$, with a threshold at $D_q = 1/2$ for the Rényi entropy of order $q$. Finally, we apply our results to the long-time saturation value of the entanglement of multifractal product states evolved by random permutation circuits.
+
+Summary: 124, 200602 (2020)].
 
 ## Why the Milky Way-M31 orbit is nearly radial
 URL: https://arxiv.org/abs/2612.35499v1

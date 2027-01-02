@@ -4,7 +4,7 @@
 - Authors: Matthew Heydeman
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3348
+- Rank: #32 · Score: 0.3310
 - Topics: Astrophysics, Statistical Mechanics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Kawèyim Lankpetre, Isiaka Aremua, Joseph Désiré Bukweli Kyemba
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3586
+- Rank: #16 · Score: 0.3548
 - Topics: Statistical Mechanics
 
 ## Abstract

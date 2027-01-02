@@ -7,7 +7,7 @@ Ising models, phase transitions, entropy, non-equilibrium.
 - [Boundary and gate dependence of the dephasing response in kicked Ising circuits](/research-forge-physics-site/papers/2612-31086/index.md) — score 0.276
 - [Compression of 2D quantum circuits with belief propagation](/research-forge-physics-site/papers/2612-31134/index.md) — score 0.285
 - [A random matrix theory of cellular memory](/research-forge-physics-site/papers/2612-31184/index.md) — score 0.288
-- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.348
+- [Complete D3-brane actions at order $(α')^2$](/research-forge-physics-site/papers/2612-31208/index.md) — score 0.344
 - [Conifold Cartography and Monodromy Staircases in the Flux Landscape](/research-forge-physics-site/papers/2612-31213/index.md) — score 0.296
 - [Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature](/research-forge-physics-site/papers/2612-31234/index.md) — score 0.312
 - [One-loop effective potential for the non-local scalar electrodynamics](/research-forge-physics-site/papers/2612-31269/index.md) — score 0.293
@@ -26,19 +26,19 @@ Ising models, phase transitions, entropy, non-equilibrium.
 - [Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story](/research-forge-physics-site/papers/2612-37680/index.md) — score 0.328
 - [Subsystem $\mathbb{Z}_N$ boson--parafermion duality, Arf-type phases, and non-invertible Kramers--Wannier defects in $(2+1)$d](/research-forge-physics-site/papers/2612-39546/index.md) — score 0.328
 - [Compact Objects Supported by Self-Interacting Mass-Dimension-One Spinor Fields](/research-forge-physics-site/papers/2612-39628/index.md) — score 0.318
-- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.405
+- [Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.402
 - [M2/M5-brane indices on orbifolds](/research-forge-physics-site/papers/2612-41172/index.md) — score 0.321
 - [The Candidate Neutron-Star Companion to the sdB Star PG 0812+482: Gaia DR4 Constraints and Evolutionary Origin](/research-forge-physics-site/papers/2612-41210/index.md) — score 0.315
 - [Conformal reconstructions of scalar-tensor gravity](/research-forge-physics-site/papers/2612-41415/index.md) — score 0.322
 - [Exact multiplicativity under conjugate pairing: $\mathsf{QMA}(k)$ parallel repetition, channel norms, and entanglement](/research-forge-physics-site/papers/2612-47141/index.md) — score 0.328
-- [Page entanglement without ergodicity: exact results for sparse and multifractal random states](/research-forge-physics-site/papers/2612-47155/index.md) — score 0.328
+- [Page entanglement without ergodicity: exact results for sparse and multifractal random states](/research-forge-physics-site/papers/2612-47155/index.md) — score 0.324
 - [New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes](/research-forge-physics-site/papers/2612-47182/index.md) — score 0.322
-- [Elliptic Bethe vacua and S-duality](/research-forge-physics-site/papers/2612-48953/index.md) — score 0.341
-- [Bows for bad theories: strata, frames, and impurity walls](/research-forge-physics-site/papers/2612-49020/index.md) — score 0.330
-- [BPS States and the Flow of Renormalization](/research-forge-physics-site/papers/2612-49049/index.md) — score 0.353
-- [Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.398
-- [The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.433
-- [Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids](/research-forge-physics-site/papers/2612-51077/index.md) — score 0.361
-- [$\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\left(\frac{1}{2}\right)$ type: hypergeometric representation, probability distributions and conditional entropies](/research-forge-physics-site/papers/2612-51080/index.md) — score 0.359
-- [The Thermodynamic Wheel](/research-forge-physics-site/papers/2612-51112/index.md) — score 0.331
-- [Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects](/research-forge-physics-site/papers/2612-51188/index.md) — score 0.335
+- [Elliptic Bethe vacua and S-duality](/research-forge-physics-site/papers/2612-48953/index.md) — score 0.337
+- [Bows for bad theories: strata, frames, and impurity walls](/research-forge-physics-site/papers/2612-49020/index.md) — score 0.327
+- [BPS States and the Flow of Renormalization](/research-forge-physics-site/papers/2612-49049/index.md) — score 0.350
+- [Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.395
+- [The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.429
+- [Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids](/research-forge-physics-site/papers/2612-51077/index.md) — score 0.358
+- [$\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\left(\frac{1}{2}\right)$ type: hypergeometric representation, probability distributions and conditional entropies](/research-forge-physics-site/papers/2612-51080/index.md) — score 0.355
+- [The Thermodynamic Wheel](/research-forge-physics-site/papers/2612-51112/index.md) — score 0.328
+- [Deformations of $\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects](/research-forge-physics-site/papers/2612-51188/index.md) — score 0.331

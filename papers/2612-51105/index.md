@@ -4,7 +4,7 @@
 - Authors: Shivam Singh Kushwah
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #30 · Score: 0.3372
+- Rank: #30 · Score: 0.3334
 - Topics: Condensed Matter
 
 ## Abstract

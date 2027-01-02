@@ -4,7 +4,7 @@
 - Authors: Shouvik Sur, Sayan Mitra, Chandan Setty
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.3318
+- Rank: #39 · Score: 0.3280
 - Topics: Condensed Matter
 
 ## Abstract

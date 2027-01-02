@@ -4,7 +4,7 @@
 - Authors: M. Žerjal, N. Vitas, J. Olivares, C. Dominguez-Tagle, S. Tsilia, E. L. Martín, N. Lodieu, R. Tata, B. Riaz, N. Huélamo, S. Muñoz Torres, N. Sedighi, N. Phan-Bao, J. -Y. Zhang
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3346
+- Rank: #33 · Score: 0.3309
 - Topics: Astrophysics
 
 ## Abstract

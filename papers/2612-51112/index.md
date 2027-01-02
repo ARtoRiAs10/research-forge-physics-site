@@ -4,7 +4,7 @@
 - Authors: Andrei Galiautdinov
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #41 · Score: 0.3314
+- Rank: #41 · Score: 0.3276
 - Topics: Statistical Mechanics
 
 ## Abstract

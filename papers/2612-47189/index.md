@@ -4,7 +4,7 @@
 - Authors: Anindya Banerjee, Ranveer Kumar Singh
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #48 · Score: 0.3280
+- Rank: #49 · Score: 0.3243
 - Topics: Optics & Photonics
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Wenhao Li, Yuang Pan, Jincheng Mi, Shuxing Yang, Junyao Wu, Hongsheng Chen, Jiaqi Cai, Yihao Yang
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.4106
+- Rank: #3 · Score: 0.4068
 - Topics: Optics & Photonics, Condensed Matter, Plasma & Fusion
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yong Wei, Hanning Chen, Tej Lamichhane, Lai Wei, Hongyu Yan, Xiuping Tao
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3861
+- Rank: #10 · Score: 0.3824
 - Topics: Condensed Matter
 
 ## Abstract

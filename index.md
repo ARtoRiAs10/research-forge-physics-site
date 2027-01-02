@@ -6,11 +6,11 @@ Week: 2026-W53 · Papers: 540 · Prototypes: 18 · Topics: 9
 
 ## Top picks
 
-- [1. The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.433
-- [2. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.427
-- [3. Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.411
-- [4. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.405
-- [5. Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.398
+- [1. The mathematics of jamming: A tutorial](/research-forge-physics-site/papers/2612-50994/index.md) — score 0.429
+- [2. Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning](/research-forge-physics-site/papers/2612-45339/index.md) — score 0.423
+- [3. Capabilities and limits of AI agents in optical research](/research-forge-physics-site/papers/2612-50918/index.md) — score 0.407
+- [4. Complexity of Real-Time Quantum Impurity Dynamics](/research-forge-physics-site/papers/2612-39674/index.md) — score 0.402
+- [5. Existential Modular Bootstrap](/research-forge-physics-site/papers/2612-49072/index.md) — score 0.395
 
 ## Pages
 
